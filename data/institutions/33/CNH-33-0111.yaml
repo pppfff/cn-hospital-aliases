@@ -1,0 +1,15 @@
+id: CNH-33-0111
+name: 衢州市第二人民医院
+province: 浙江省
+city: 衢州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000181
+  status: filed
+  cfdi_company_id: A7111E43C0A8033312083F4F1E8F8747
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a7111e43c0a8033312083f4f1e8f8747

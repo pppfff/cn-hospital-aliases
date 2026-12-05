@@ -1,0 +1,16 @@
+id: CNH-11-0028
+name: 北京中医药大学东直门医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000276
+  status: filed
+  cfdi_company_id: B463D2BEC0A803336B5465344A9BD2EB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b463d2bec0a803336b5465344a9bd2eb
+  ror: https://ror.org/02yacz525

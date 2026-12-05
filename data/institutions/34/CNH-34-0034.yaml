@@ -1,0 +1,15 @@
+id: CNH-34-0034
+name: 合肥市第三人民医院
+province: 安徽省
+city: 合肥市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000086
+  status: filed
+  cfdi_company_id: 03C28F2AC0A80333185EDAE0E3E1674E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-03c28f2ac0a80333185edae0e3e1674e

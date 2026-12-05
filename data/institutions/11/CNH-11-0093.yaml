@@ -1,0 +1,15 @@
+id: CNH-11-0093
+name: 航空总医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000218
+  status: filed
+  cfdi_company_id: B1B64D9BC0A80333614E542D08BDD76F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b1b64d9bc0a80333614e542d08bdd76f

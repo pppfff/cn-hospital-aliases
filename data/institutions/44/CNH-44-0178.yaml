@@ -1,0 +1,15 @@
+id: CNH-44-0178
+name: 惠阳三和医院（有限合伙）
+province: 广东省
+city: 惠州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000100
+  status: filed
+  cfdi_company_id: 036D0CF0C0A803335C983C2912BCE8AE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-036d0cf0c0a803335c983c2912bce8ae

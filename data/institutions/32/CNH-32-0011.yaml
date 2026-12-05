@@ -1,0 +1,15 @@
+id: CNH-32-0011
+name: 江苏省肿瘤医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000455
+  status: filed
+  cfdi_company_id: 041E5F99C0A803331607B70A8193DB2C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-041e5f99c0a803331607b70a8193db2c

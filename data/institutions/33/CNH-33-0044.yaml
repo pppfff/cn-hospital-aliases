@@ -1,0 +1,15 @@
+id: CNH-33-0044
+name: 诸暨市中医医院
+province: 浙江省
+city: 绍兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000823
+  status: filed
+  cfdi_company_id: 751D3D87C0A8033302A8852714B733F6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-751d3d87c0a8033302a8852714b733f6

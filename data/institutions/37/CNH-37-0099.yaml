@@ -1,0 +1,15 @@
+id: CNH-37-0099
+name: 潍坊市精神卫生中心（潍坊市第三人民医院、潍坊市心理健康服务中心）
+province: 山东省
+city: 潍坊市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000148
+  status: filed
+  cfdi_company_id: EEB0A1CFC0A80333005EDFD614839379
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-eeb0a1cfc0a80333005edfd614839379

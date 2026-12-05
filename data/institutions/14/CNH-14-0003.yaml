@@ -1,0 +1,15 @@
+id: CNH-14-0003
+name: 山西省疾病预防控制中心（国家食品安全风险监测山西中心、山西省预防医学科学院）
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000048
+  status: filed
+  cfdi_company_id: C6AD55C6C0A8033335C2E53AA595867A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c6ad55c6c0a8033335c2e53aa595867a

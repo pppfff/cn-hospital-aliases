@@ -1,0 +1,15 @@
+id: CNH-33-0106
+name: 德清县人民医院
+province: 浙江省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000129
+  status: filed
+  cfdi_company_id: C5C28027C0A803337690DD4E823B0AD5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c5c28027c0a803337690dd4e823b0ad5

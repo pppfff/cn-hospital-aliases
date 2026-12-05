@@ -1,0 +1,34 @@
+id: CNH-41-0030
+name: 漯河市立医院(漯河市骨科医院、漯河医学高等专科学校第二附属医院)
+province: 河南省
+city: 漯河市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000363
+  status: filed
+  cfdi_company_id: 0E2B81D3C0A80333206B457FAFF3F06B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0e2b81d3c0a80333206b457faff3f06b
+aliases:
+- name: 漯河市骨科医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 漯河医学高等专科学校第二附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 漯河市立医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'

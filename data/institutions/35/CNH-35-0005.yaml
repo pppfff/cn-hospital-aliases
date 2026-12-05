@@ -1,0 +1,15 @@
+id: CNH-35-0005
+name: 厦门大学附属厦门眼科中心
+province: 福建省
+city: 厦门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000203
+  status: filed
+  cfdi_company_id: D204CF89C0A80333142BA437F7CADFFD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d204cf89c0a80333142ba437f7cadffd

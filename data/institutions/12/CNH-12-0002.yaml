@@ -1,0 +1,23 @@
+id: CNH-12-0002
+name: 天津医科大学眼科医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000034
+  status: filed
+  cfdi_company_id: 4334524BC0A8033354020BFE4FD76B68
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: Tianjin Medical University Eye Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-4334524bc0a8033354020bfe4fd76b68
+aliases:
+- name: Tianjin Medical University Eye Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://gs.tmu.edu.cn/_upload/article/files/25/92/b1ddeac8440d816796748f7f9544/6b270462-3758-4b0a-85f4-f306c880f31e.pdf
+    accessed: '2026-09-05'

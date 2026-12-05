@@ -1,0 +1,15 @@
+id: CNH-51-0089
+name: 泸州市人民医院
+province: 四川省
+city: 泸州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000239
+  status: filed
+  cfdi_company_id: 27F0EAE2C0A803332CFF3788607E7BDC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-27f0eae2c0a803332cff3788607e7bdc

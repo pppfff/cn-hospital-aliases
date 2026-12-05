@@ -1,0 +1,30 @@
+id: CNH-43-0007
+name: 湖南省肿瘤医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000150
+  status: filed
+  cfdi_company_id: 56DA0C76C0A8033378166121EF596120
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+english_name: Hunan Cancer Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-56da0c76c0a8033378166121ef596120
+  ror: https://ror.org/025020z88
+aliases:
+- name: 中南大学湘雅医学院附属肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.hnca.org.cn
+    accessed: '2026-09-05'
+- name: Hunan Cancer Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://en.csu.edu.cn/About/Overview.htm
+    accessed: '2026-09-05'

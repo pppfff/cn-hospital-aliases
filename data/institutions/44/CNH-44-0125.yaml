@@ -1,0 +1,22 @@
+id: CNH-44-0125
+name: 中山市第三人民医院（中山市心理健康和精神卫生防治中心）
+province: 广东省
+city: 中山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000068
+  status: filed
+  cfdi_company_id: B7D39E7DC0A803332AAF872223FB5CBB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b7d39e7dc0a803332aaf872223fb5cbb
+aliases:
+- name: 中山市第三人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'

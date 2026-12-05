@@ -1,0 +1,15 @@
+id: CNH-21-0033
+name: 大连市公共卫生临床中心(大连市第六人民医院、大连市传染病医院、大连市结核病医院)
+province: 辽宁省
+city: 大连市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000001
+  status: filed
+  cfdi_company_id: EE41BC0CC0A8033301D3BBC95767A0CA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ee41bc0cc0a8033301d3bbc95767a0ca

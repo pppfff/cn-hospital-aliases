@@ -1,0 +1,16 @@
+id: CNH-44-0002
+name: 南方医科大学南方医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000010
+  status: filed
+  cfdi_company_id: 8C9677C6C0A80333732F874986787CB3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8c9677c6c0a80333732f874986787cb3
+  ror: https://ror.org/01eq10738

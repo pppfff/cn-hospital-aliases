@@ -1,0 +1,15 @@
+id: CNH-32-0024
+name: 中国人民解放军东部战区总医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000569
+  status: filed
+  cfdi_company_id: FBB8413AC0A8033338882574E338513D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fbb8413ac0a8033338882574e338513d

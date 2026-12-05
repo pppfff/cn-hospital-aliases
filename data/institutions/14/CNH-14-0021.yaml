@@ -1,0 +1,15 @@
+id: CNH-14-0021
+name: 山西白求恩医院（山西医学科学院）
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000791
+  status: filed
+  cfdi_company_id: 56F2CDB0C0A803332AD472CFB1687C24
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-56f2cdb0c0a803332ad472cfb1687c24

@@ -1,0 +1,15 @@
+id: CNH-33-0069
+name: 乐清市人民医院
+province: 浙江省
+city: 乐清市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000103
+  status: filed
+  cfdi_company_id: EAF63553C0A80333718841FF998E1443
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-eaf63553c0a80333718841ff998e1443

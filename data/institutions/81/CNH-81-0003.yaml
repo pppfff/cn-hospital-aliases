@@ -1,0 +1,15 @@
+id: CNH-81-0003
+name: 香港眼科医院
+province: 中国香港
+city: 香港
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000041
+  status: filed
+  cfdi_company_id: 0CAB0401C0A803336655AE0D2E453024
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0cab0401c0a803336655ae0d2e453024

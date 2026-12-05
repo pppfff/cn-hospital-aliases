@@ -1,0 +1,15 @@
+id: CNH-45-0004
+name: 桂林医科大学第一附属医院
+province: 广西壮族自治区
+city: 桂林市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000170
+  status: filed
+  cfdi_company_id: 8890BE25C0A803335378978E6F0B3780
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8890be25c0a803335378978e6f0b3780

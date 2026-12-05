@@ -1,0 +1,16 @@
+id: CNH-21-0012
+name: 辽宁省人民医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000320
+  status: filed
+  cfdi_company_id: A77F73ACC0A8033351EF676FCBE2692C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a77f73acc0a8033351ef676fcbe2692c
+  ror: https://ror.org/01n3v7c44

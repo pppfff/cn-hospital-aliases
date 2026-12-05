@@ -1,0 +1,15 @@
+id: CNH-14-0056
+name: 朔州市大医院
+province: 山西省
+city: 朔州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000156
+  status: filed
+  cfdi_company_id: D9F524C2C0A803334512A54F83B0E144
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d9f524c2c0a803334512a54f83b0e144

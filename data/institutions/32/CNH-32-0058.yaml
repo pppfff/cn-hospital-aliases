@@ -1,0 +1,15 @@
+id: CNH-32-0058
+name: 泰州市第二人民医院
+province: 江苏省
+city: 泰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000806
+  status: filed
+  cfdi_company_id: 2B0F3E3AC0A803332B68C3E3A809A4F5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-2b0f3e3ac0a803332b68c3e3a809a4f5

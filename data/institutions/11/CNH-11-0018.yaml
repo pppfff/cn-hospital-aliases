@@ -1,0 +1,15 @@
+id: CNH-11-0018
+name: 北京大学国际医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000206
+  status: filed
+  cfdi_company_id: A1628727C0A8033301808771A2EBD203
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a1628727c0a8033301808771a2ebd203

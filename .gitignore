@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
+.ruff_cache/
 .venv/
 build/
 dist/
@@ -11,8 +12,12 @@ dist/
 !.env.example
 *.pem
 *.key
-.ipynb_checkpoints/
+src/cn_hospital_aliases/data/cnh-data.json.gz
+data/sources/cfdi/raw/
+data/review/*.xlsx
+!data/review/top300.csv
+skills/workbuddy/cn-hospital-aliases/data/
+skills/workbuddy/cn-hospital-aliases/scripts/cn_hospital_aliases/
+*.sqlite
 resolved*.csv
-data/raw/clinicaltrials_gov/page-*.json
-data/raw/clinicaltrials_gov/checkpoint.json
-data/raw/official_sites/
+resolved*.xlsx

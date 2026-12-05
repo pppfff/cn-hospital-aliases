@@ -1,0 +1,15 @@
+id: CNH-32-0015
+name: 苏州九龙医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000489
+  status: filed
+  cfdi_company_id: D4284320C0A803332B63B232DE6C87B9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d4284320c0a803332b63b232de6c87b9

@@ -1,0 +1,28 @@
+id: CNH-51-0069
+name: 成都上锦南府医院(四川大学华西医院上锦医院）
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000069
+  status: filed
+  cfdi_company_id: 5B27014FC0A803333185ABBB55EA81C1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5b27014fc0a803333185abbb55ea81c1
+aliases:
+- name: 四川大学华西医院上锦医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'
+- name: 成都上锦南府医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'

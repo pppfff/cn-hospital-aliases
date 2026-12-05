@@ -1,0 +1,15 @@
+id: CNH-41-0055
+name: 北京中医药大学东直门医院洛阳医院洛阳市中医院
+province: 河南省
+city: 洛阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000936
+  status: filed
+  cfdi_company_id: D9584A2CC0A8033341A52D117CA0F76E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d9584a2cc0a8033341a52d117ca0f76e

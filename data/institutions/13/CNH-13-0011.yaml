@@ -1,0 +1,15 @@
+id: CNH-13-0011
+name: 河北以岭医院
+province: 河北省
+city: 石家庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000148
+  status: filed
+  cfdi_company_id: D9FADB77C0A80333594B054A35B64B41
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d9fadb77c0a80333594b054a35b64b41

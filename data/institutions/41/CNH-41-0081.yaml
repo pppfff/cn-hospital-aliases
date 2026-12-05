@@ -1,0 +1,16 @@
+id: CNH-41-0081
+name: 濮阳市人民医院
+province: 河南省
+city: 濮阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000013
+  status: filed
+  cfdi_company_id: F8FA2368C0A8033321F0B9FA59249E56
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f8fa2368c0a8033321f0b9fa59249e56
+  ror: https://ror.org/00p1jee13

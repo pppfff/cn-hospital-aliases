@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+{% block title %}{{ inst.name }} ({{ inst.id }}){% endblock %}
+{% block content %}
+<div class="breadcrumb"><a href="/">← 返回查询</a> / <code>{{ inst.id }}</code></div>
+
+<article class="card">
+  <div class="card-head">
+    <span class="badge {% if inst.filing_status == 'filed' %}badge-filed{% else %}badge-warn{% endif %}">
+      {% if inst.filing_status == 'filed' %}已备案 filed{% else %}已取消备案 cancelled{% endif %}
+    </span>
+    <span class="muted">机构状态：{{ inst.status }}</span>
+  </div>
+  <h1 class="detail-title">
+    {{ inst.name }}
+    <button type="button" class="btn-copy" data-copy="{{ inst.name }}">复制标准名</button>
+  </h1>
+  {% if inst.english_name %}
+  <p class="inst-en">{{ inst.english_name }}</p>
+  {% endif %}
+
+  <dl class="kv-grid">
+    <div><dt>项目 ID</dt><dd><code>{{ inst.id }}</code></dd></div>
+    <div><dt>所在地区</dt><dd>{{ inst.province }}{% if inst.city %} · {{ inst.city }}{% endif %}</dd></div>
+    <div><dt>药物备案号</dt><dd><code>{{ inst.filing_number }}</code></dd></div>
+    {% if inst.identifiers %}
+    {% if inst.identifiers.ror %}
+    <div><dt>ROR</dt><dd><a href="{{ inst.identifiers.ror }}" target="_blank" rel="noopener">{{ inst.identifiers.ror }}</a></dd></div>
+    {% endif %}
+    {% if inst.identifiers.uscc %}
+    <div><dt>统一社会信用代码</dt><dd><code>{{ inst.identifiers.uscc }}</code></dd></div>
+    {% endif %}
+    {% endif %}
+  </dl>
+
+  <div class="card-actions">
+    <a class="btn btn-primary" href="/feedback?type=alias&institution={{ inst.id }}">为此机构建议新别名</a>
+    <a class="btn btn-outline" href="/feedback?type=correction&institution={{ inst.id }}">报告错误</a>
+    <a class="btn btn-ghost" href="/v1/institutions/{{ inst.id }}" target="_blank">JSON 数据</a>
+  </div>
+</article>
+
+<section class="section">
+  <h2>备案记录 Filings</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>类型</th><th>备案号</th><th>状态</th><th>首次收录</th><th>最近核对</th><th>来源</th></tr>
+      </thead>
+      <tbody>
+        {% for f in inst.filings %}
+        <tr>
+          <td>{{ '药物' if f.type == 'drug' else '器械' }} (<code>{{ f.type }}</code>)</td>
+          <td><code>{{ f.number }}</code></td>
+          <td>{{ f.status }}</td>
+          <td>{{ f.first_seen }}</td>
+          <td>{{ f.last_seen }}</td>
+          <td>{% if f.source_url %}<a href="{{ f.source_url }}" target="_blank" rel="noopener">CFDI 公开列表</a>{% else %}-{% endif %}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <h2>已确认别名 Approved Aliases ({{ inst.aliases|length }})</h2>
+  {% if inst.aliases %}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>别名</th><th>类型</th><th>等级</th><th>院区 / 年代</th><th>证据 / 审核</th></tr>
+      </thead>
+      <tbody>
+        {% for al in inst.aliases %}
+        <tr>
+          <td><strong>{{ al.name }}</strong></td>
+          <td>{{ kind_zh.get(al.kind, al.kind) }}</td>
+          <td><span class="badge badge-grade-{{ al.grade }}">{{ al.grade }}</span></td>
+          <td>
+            {% if al.campus %}<span class="badge badge-campus">{{ al.campus }}</span>{% endif %}
+            {% if al.valid_from or al.valid_to %}{{ al.valid_from or '?' }}–{{ al.valid_to or '今' }}{% elif not al.campus %}-{% endif %}
+          </td>
+          <td class="evidence-cell">
+            {% for ev in al.evidence %}
+            <div><a href="{{ ev.url }}" target="_blank" rel="noopener">{{ ev.url|truncate(52) }}</a> <span class="muted">({{ ev.accessed }})</span></div>
+            {% endfor %}
+            {% if al.reviewed_by %}
+            <div class="muted">维护者确认：{{ al.reviewed_by }} ({{ al.reviewed_at }})</div>
+            {% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <p class="muted">该机构暂未收录非主名称别名。<a href="/feedback?type=alias&institution={{ inst.id }}">提交第一个别名 →</a></p>
+  {% endif %}
+</section>
+
+{% if related_items %}
+<section class="section">
+  <h2>关联机构（独立备案，不合并）</h2>
+  <ul class="cand-list">
+    {% for item in related_items %}
+    <li>
+      <span class="badge badge-suggested">{{ relation_zh.get(item.rel.relation, item.rel.relation) }}</span>
+      {% if item.target %}
+      <a href="/h/{{ item.target.id }}">{{ item.target.name }}</a> (<code>{{ item.target.id }}</code>)
+      {% else %}
+      <code>{{ item.rel.id }}</code>
+      {% endif %}
+      {% if item.rel.note %}<span class="muted">· {{ item.rel.note }}</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,15 @@
+id: CNH-33-0084
+name: 丽水市第二人民医院
+province: 浙江省
+city: 丽水市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000191
+  status: filed
+  cfdi_company_id: DE1E85DCC0A803336C14A49E2D20D39C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-de1e85dcc0a803336c14a49e2d20d39c

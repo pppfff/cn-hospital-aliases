@@ -1,0 +1,15 @@
+id: CNH-53-0001
+name: 昆明市延安医院（昆明市干部疗养院）
+province: 云南省
+city: 昆明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000056
+  status: filed
+  cfdi_company_id: 9016D925C0A803332E6D0DDB0D497342
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9016d925c0a803332e6d0ddb0d497342

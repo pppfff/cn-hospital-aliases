@@ -1,0 +1,15 @@
+id: CNH-45-0026
+name: 梧州市工人医院
+province: 广西壮族自治区
+city: 梧州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000054
+  status: filed
+  cfdi_company_id: B9792E4DC0A8033375018FE81CC8E256
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b9792e4dc0a8033375018fe81cc8e256

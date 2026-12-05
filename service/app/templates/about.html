@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}口径与版本{% endblock %}
+{% block content %}
+<h1>数据口径、证据分级与免责声明</h1>
+
+<section class="card section">
+  <h2>1. 机构基准与范围</h2>
+  <p>本数据库以 NMPA/CFDI <strong>药物临床试验机构备案公开列表</strong> 为唯一机构身份锚点（当前收录 <strong>{{ info.stats.institutions }}</strong> 家，快照日期 <code>{{ info.cfdi_snapshot_date }}</code>），逐字保留官方备案名称与备案号。独立备案的分院、托管医院保持独立记录，不按字面相似度合并；同法人下的院区作为 <code>campus</code> 别名挂载到所属备案机构。</p>
+</section>
+
+<section class="card section">
+  <h2>2. 别名证据分级</h2>
+  <ul>
+    <li><span class="badge badge-grade-A">等级 A</span> <strong>官方来源</strong>：CFDI 备案信息、医院官网、卫健委/政府公开文件、官方年报与院史。</li>
+    <li><span class="badge badge-grade-B">等级 B</span> <strong>公开可查证</strong>：官方认证公众号、主流媒体报道、学术论文署名、ClinicalTrials.gov 等公共登记记录。</li>
+    <li><span class="badge badge-grade-C">等级 C</span> <strong>行业通用口语</strong>：临床试验同行广泛使用的口语简称，经至少一名维护者人工核验确认后入库。</li>
+  </ul>
+  <p class="muted">三档等级均参与精确匹配并在结果中显式标出；跨机构同名一律返回 <code>ambiguous</code> 供省市消歧；模糊匹配仅返回 <code>suggested</code> 候选，绝不自动填入标准 ID。</p>
+</section>
+
+<section class="card section">
+  <h2>3. 开源许可与引用</h2>
+  <p>代码采用 <strong>MIT License</strong>，整理后的别名映射数据采用 <strong>CC BY 4.0</strong>。历史版本数据包（JSON/CSV/SQLite）、Python 库及 WorkBuddy 技能包均可在 <a href="https://github.com/pppfff/cn-hospital-aliases/releases" target="_blank" rel="noopener">GitHub Releases</a> 下载。</p>
+  <pre><code>cn-hospital-aliases v{{ info.version }} (CFDI snapshot {{ info.cfdi_snapshot_date }})
+https://github.com/pppfff/cn-hospital-aliases</code></pre>
+</section>
+
+<section class="card section">
+  <h2>4. 免责声明</h2>
+  <p>本工具仅用于临床试验数据整理与研究中心名称标准化，<strong>不构成</strong>实时药物临床试验机构或专业资质认定。签署临床试验协议、伦理递交及监管申报前，请务必以国家药监局/CFDI 官网最新公示信息为准。</p>
+</section>
+{% endblock %}

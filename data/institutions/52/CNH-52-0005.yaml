@@ -1,0 +1,15 @@
+id: CNH-52-0005
+name: 贵州省疾病预防控制中心
+province: 贵州省
+city: 贵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000185
+  status: filed
+  cfdi_company_id: CB93F1A9C0A803334DD75EFE5095A0FA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cb93f1a9c0a803334dd75efe5095a0fa

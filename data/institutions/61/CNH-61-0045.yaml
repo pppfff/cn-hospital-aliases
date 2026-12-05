@@ -1,0 +1,16 @@
+id: CNH-61-0045
+name: 渭南市中心医院
+province: 陕西省
+city: 渭南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000062
+  status: filed
+  cfdi_company_id: 4E9C2119C0A8033379C5D32B60A98C58
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4e9c2119c0a8033379c5d32b60a98c58
+  ror: https://ror.org/02jkgv284

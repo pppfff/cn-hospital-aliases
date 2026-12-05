@@ -1,0 +1,15 @@
+id: CNH-64-0005
+name: 固原市人民医院
+province: 宁夏回族自治区
+city: 固原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000061
+  status: filed
+  cfdi_company_id: DA272A35C0A803332FEBF79F0F7AA85B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-da272a35c0a803332febf79f0f7aa85b

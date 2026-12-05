@@ -1,0 +1,15 @@
+id: CNH-37-0003
+name: 青岛山大齐鲁医院（山东大学齐鲁医院（青岛））
+province: 山东省
+city: 青岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000024
+  status: filed
+  cfdi_company_id: 5344F4EBC0A80333577DA70A02715C9B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5344f4ebc0a80333577da70a02715c9b

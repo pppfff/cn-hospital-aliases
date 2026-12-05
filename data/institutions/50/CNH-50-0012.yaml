@@ -1,0 +1,15 @@
+id: CNH-50-0012
+name: 重庆市璧山区人民医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000270
+  status: filed
+  cfdi_company_id: 90ED8922C0A803336E939CD89E3209D3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-90ed8922c0a803336e939cd89e3209d3

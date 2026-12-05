@@ -1,0 +1,15 @@
+id: CNH-32-0151
+name: 泰兴市人民医院
+province: 江苏省
+city: 泰兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000045
+  status: filed
+  cfdi_company_id: DF61BC9FC0A803332379CB2DBA00A10A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-df61bc9fc0a803332379cb2dba00a10a

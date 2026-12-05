@@ -1,0 +1,15 @@
+id: CNH-32-0027
+name: 徐州医科大学附属医院
+province: 江苏省
+city: 徐州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000578
+  status: filed
+  cfdi_company_id: 37EFA41BC0A80333569C95B50990FE67
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-37efa41bc0a80333569c95b50990fe67

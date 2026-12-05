@@ -1,0 +1,15 @@
+id: CNH-14-0036
+name: 长治医学院附属和济医院
+province: 山西省
+city: 长治市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000260
+  status: filed
+  cfdi_company_id: B2D90D4BC0A80333651E36C18085F547
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b2d90d4bc0a80333651e36c18085f547

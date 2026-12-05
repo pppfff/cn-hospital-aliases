@@ -1,0 +1,15 @@
+id: CNH-14-0002
+name: 长治医学院附属和平医院
+province: 山西省
+city: 长治市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000037
+  status: filed
+  cfdi_company_id: F44586B2C0A8033379ACC2FEBAC32CB4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f44586b2c0a8033379acc2febac32cb4

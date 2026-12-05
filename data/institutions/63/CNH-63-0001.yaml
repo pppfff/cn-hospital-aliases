@@ -1,0 +1,16 @@
+id: CNH-63-0001
+name: 青海大学附属医院
+province: 青海省
+city: 西宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000291
+  status: filed
+  cfdi_company_id: 6EC7F323C0A8033357CD9D8A9FAA7C45
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6ec7f323c0a8033357cd9d8a9faa7c45
+  ror: https://ror.org/000j1tr86

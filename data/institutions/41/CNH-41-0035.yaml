@@ -1,0 +1,15 @@
+id: CNH-41-0035
+name: 宜阳县中医院
+province: 河南省
+city: 洛阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000500
+  status: filed
+  cfdi_company_id: FF119C83C0A803334609B9E7BE56B6D0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ff119c83c0a803334609b9e7be56b6d0

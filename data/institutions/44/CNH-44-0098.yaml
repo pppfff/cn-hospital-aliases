@@ -1,0 +1,15 @@
+id: CNH-44-0098
+name: 中国医学科学院阜外医院深圳医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000145
+  status: filed
+  cfdi_company_id: CA5B9522C0A8033335D16B72315E8248
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ca5b9522c0a8033335d16b72315e8248

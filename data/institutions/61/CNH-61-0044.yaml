@@ -1,0 +1,15 @@
+id: CNH-61-0044
+name: 西安医学院第三附属医院
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000045
+  status: filed
+  cfdi_company_id: 0742C520C0A8033361A60D21E4CF2E8D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0742c520c0a8033361a60d21e4cf2e8d

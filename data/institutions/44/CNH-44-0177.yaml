@@ -1,0 +1,28 @@
+id: CNH-44-0177
+name: 珠海市妇幼保健院（珠海市妇女儿童医院）
+province: 广东省
+city: 珠海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000089
+  status: filed
+  cfdi_company_id: 5F7C87E5C0A8033327A85A3415619262
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5f7c87e5c0a8033327a85a3415619262
+aliases:
+- name: 珠海市妇女儿童医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'
+- name: 珠海市妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'

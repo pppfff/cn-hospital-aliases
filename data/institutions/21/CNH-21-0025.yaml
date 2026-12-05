@@ -1,0 +1,15 @@
+id: CNH-21-0025
+name: 中国人民解放军北部战区总医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000661
+  status: filed
+  cfdi_company_id: 4170EB85C0A8033372E60F46739FC84C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4170eb85c0a8033372e60f46739fc84c

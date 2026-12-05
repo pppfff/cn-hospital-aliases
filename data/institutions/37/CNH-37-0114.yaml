@@ -1,0 +1,15 @@
+id: CNH-37-0114
+name: 山东颐养健康集团淄博医院
+province: 山东省
+city: 淄博市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000109
+  status: filed
+  cfdi_company_id: BA9A9957C0A80333488B84986D7A2B8E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ba9a9957c0a80333488b84986d7a2b8e

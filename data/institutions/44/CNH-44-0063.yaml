@@ -1,0 +1,15 @@
+id: CNH-44-0063
+name: 深圳市宝安区中医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000653
+  status: filed
+  cfdi_company_id: B2870695C0A80333631E9FFD9E95F3F7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b2870695c0a80333631e9ffd9e95f3f7

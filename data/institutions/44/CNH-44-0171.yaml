@@ -1,0 +1,15 @@
+id: CNH-44-0171
+name: 惠州市中医医院
+province: 广东省
+city: 惠州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000013
+  status: filed
+  cfdi_company_id: 6D7B3F50C0A803331A8F634FFDA53671
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6d7b3f50c0a803331a8f634ffda53671

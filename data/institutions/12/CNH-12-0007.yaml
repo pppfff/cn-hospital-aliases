@@ -1,0 +1,28 @@
+id: CNH-12-0007
+name: 天津市黄河医院(天津市体育医院)
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000144
+  status: filed
+  cfdi_company_id: 079FA738C0A8033352A0DF32035AA0BC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-079fa738c0a8033352a0df32035aa0bc
+aliases:
+- name: 天津市体育医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+- name: 天津市黄河医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-11-0058
+name: 北京京煤集团总医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000871
+  status: filed
+  cfdi_company_id: 0E7A5CADC0A8033339B012E1D777F328
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0e7a5cadc0a8033339b012e1d777f328

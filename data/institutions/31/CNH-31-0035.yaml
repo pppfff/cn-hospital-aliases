@@ -1,0 +1,28 @@
+id: CNH-31-0035
+name: 上海交通大学医学院附属松江医院（上海市松江医院、上海交通大学医学院附属松江医院互联网医院）
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000452
+  status: filed
+  cfdi_company_id: F3BC866DC0A803331D52DAB2CEB409CA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f3bc866dc0a803331d52dab2ceb409ca
+aliases:
+- name: 上海市松江医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'
+- name: 上海交通大学医学院附属松江医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'

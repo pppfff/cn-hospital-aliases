@@ -1,0 +1,24 @@
+id: CNH-41-0015
+name: 河南省肿瘤医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000172
+  status: filed
+  cfdi_company_id: 0EB581DEC0A80333092F49DD1BD60215
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+english_name: Henan Cancer Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-0eb581dec0a80333092f49dd1bd60215
+  ror: https://ror.org/043ek5g31
+aliases:
+- name: Henan Cancer Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://sph.zzu.edu.cn/__local/8/D2/E4/B40A50DD335F88E127634992A9C_5D5E4F16_13B55B.pdf
+    accessed: '2026-09-05'

@@ -1,0 +1,22 @@
+id: CNH-33-0115
+name: 嘉兴市妇幼保健院（嘉兴市市立三一医院 嘉兴市妇幼保健院互联网医院）
+province: 浙江省
+city: 嘉兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000093
+  status: filed
+  cfdi_company_id: A73AF40BC0A803331F4D700D06434BE4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a73af40bc0a803331f4d700d06434be4
+aliases:
+- name: 嘉兴市妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'

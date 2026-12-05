@@ -1,0 +1,15 @@
+id: CNH-62-0007
+name: 中国人民解放军联勤保障部队第九四O医院
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000543
+  status: filed
+  cfdi_company_id: B67F7661C0A8033348ED297AC147D011
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b67f7661c0a8033348ed297ac147d011

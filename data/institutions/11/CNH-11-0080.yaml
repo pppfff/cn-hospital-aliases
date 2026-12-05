@@ -1,0 +1,15 @@
+id: CNH-11-0080
+name: 北京燕化医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000083
+  status: filed
+  cfdi_company_id: 017F14C0C0A803332FA8A85A3B4CDA37
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-017f14c0c0a803332fa8a85a3b4cda37

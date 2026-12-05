@@ -1,0 +1,15 @@
+id: CNH-51-0026
+name: 大竹县人民医院
+province: 四川省
+city: 达州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000483
+  status: filed
+  cfdi_company_id: 0CD44273C0A803331FDC15186DEF8409
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0cd44273c0a803331fdc15186def8409

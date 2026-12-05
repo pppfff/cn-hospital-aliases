@@ -1,0 +1,15 @@
+id: CNH-37-0073
+name: 山东省疾病预防控制中心
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000021
+  status: filed
+  cfdi_company_id: 190E0217C0A8033374700DB6D77F8542
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-190e0217c0a8033374700db6d77f8542

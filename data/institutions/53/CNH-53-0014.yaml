@@ -1,0 +1,16 @@
+id: CNH-53-0014
+name: 昆明医科大学第二附属医院
+province: 云南省
+city: 昆明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000851
+  status: filed
+  cfdi_company_id: 9160584DC0A803334852B549174B5336
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9160584dc0a803334852b549174b5336
+  ror: https://ror.org/01kq6mv68

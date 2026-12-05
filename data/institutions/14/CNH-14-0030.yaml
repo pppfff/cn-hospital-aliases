@@ -1,0 +1,22 @@
+id: CNH-14-0030
+name: 临汾市妇幼保健计划生育服务中心(临汾市妇幼保健院 儿童医院)
+province: 山西省
+city: 临汾市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000260
+  status: filed
+  cfdi_company_id: E514DAC8C0A8033358BA3AF5456945DB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e514dac8c0a8033358ba3af5456945db
+aliases:
+- name: 临汾市妇幼保健计划生育服务中心
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'

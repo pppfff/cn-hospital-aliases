@@ -1,0 +1,15 @@
+id: CNH-53-0011
+name: 普洱市人民医院
+province: 云南省
+city: 普洱市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000779
+  status: filed
+  cfdi_company_id: 090F47F7C0A80333660E9F994E3ED9E4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-090f47f7c0a80333660e9f994e3ed9e4

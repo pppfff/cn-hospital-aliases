@@ -1,0 +1,15 @@
+id: CNH-61-0007
+name: 陕西中医药大学第二附属医院
+province: 陕西省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000288
+  status: filed
+  cfdi_company_id: B0384308C0A8033319C9688311B5DE39
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b0384308c0a8033319c9688311b5de39

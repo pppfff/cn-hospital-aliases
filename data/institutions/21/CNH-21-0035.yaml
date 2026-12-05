@@ -1,0 +1,15 @@
+id: CNH-21-0035
+name: 辽宁省健康产业集团抚矿总医院
+province: 辽宁省
+city: 抚顺市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000042
+  status: filed
+  cfdi_company_id: 5A3489AFC0A8033323AB8EFBE49B0DFC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5a3489afc0a8033323ab8efbe49b0dfc

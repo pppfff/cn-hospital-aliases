@@ -1,0 +1,15 @@
+id: CNH-31-0002
+name: 上海市同济医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000067
+  status: filed
+  cfdi_company_id: 0511A7FFC0A8033320DBB7952F85AC4F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0511a7ffc0a8033320dbb7952f85ac4f

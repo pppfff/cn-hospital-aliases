@@ -1,0 +1,15 @@
+id: CNH-61-0053
+name: 长安医院
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000081
+  status: filed
+  cfdi_company_id: B5069EDCC0A803335D3F0F0E3A4C2E87
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b5069edcc0a803335d3f0f0e3a4c2e87

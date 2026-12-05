@@ -1,0 +1,15 @@
+id: CNH-44-0196
+name: 中国人民解放军南部战区空军医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000018
+  status: filed
+  cfdi_company_id: 181B0EF4C0A80333509A395CA6798F9E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-181b0ef4c0a80333509a395ca6798f9e

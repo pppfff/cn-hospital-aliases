@@ -1,0 +1,15 @@
+id: CNH-65-0021
+name: 浙江大学医学院附属邵逸夫医院新疆兵团阿拉尔医院
+province: 新疆维吾尔自治区
+city: 阿拉尔市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000001
+  status: filed
+  cfdi_company_id: 09350658C0A803330CFE8B4DD9CE691A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-09350658c0a803330cfe8b4dd9ce691a

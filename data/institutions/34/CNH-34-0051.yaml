@@ -1,0 +1,15 @@
+id: CNH-34-0051
+name: 临泉县人民医院
+province: 安徽省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000007
+  status: filed
+  cfdi_company_id: F7C77046C0A803334E806C661D9BD22A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f7c77046c0a803334e806c661d9bd22a

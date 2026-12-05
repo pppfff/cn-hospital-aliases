@@ -1,0 +1,15 @@
+id: CNH-41-0124
+name: 河南宏力医院
+province: 河南省
+city: 长垣市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000078
+  status: filed
+  cfdi_company_id: FE41638EC0A8033307C1AC2C792FAA0E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fe41638ec0a8033307c1ac2c792faa0e

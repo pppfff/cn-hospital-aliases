@@ -1,0 +1,23 @@
+id: CNH-50-0019
+name: 重庆医科大学附属第一医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000462
+  status: filed
+  cfdi_company_id: 56C9003AC0A8033343B31363EE17C59E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+english_name: The First Affiliated Hospital of Chongqing Medical University
+identifiers:
+  legacy_v04: cnha-cfdi-56c9003ac0a8033343b31363ee17c59e
+aliases:
+- name: The First Affiliated Hospital of Chongqing Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
+    accessed: '2026-09-05'

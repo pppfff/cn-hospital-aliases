@@ -1,0 +1,15 @@
+id: CNH-11-0077
+name: 北京通用航天医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000270
+  status: filed
+  cfdi_company_id: 3A423E91C0A8033337152A66E7EEDEA7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3a423e91c0a8033337152a66e7eedea7

@@ -1,0 +1,15 @@
+id: CNH-62-0020
+name: 甘肃省疾病预防控制中心（甘肃省预防医学科学院）疫苗评价室
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000071
+  status: filed
+  cfdi_company_id: 988EB5FEFDDC2800E050A8C03202DE0F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-988eb5fefddc2800e050a8c03202de0f

@@ -1,0 +1,28 @@
+id: CNH-50-0042
+name: 重庆市沙坪坝区陈家桥医院（重庆医药高等专科学校附属医院）
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000151
+  status: filed
+  cfdi_company_id: C05EB0F5C0A803332D507097F7086E62
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c05eb0f5c0a803332d507097f7086e62
+aliases:
+- name: 重庆医药高等专科学校附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'
+- name: 重庆市沙坪坝区陈家桥医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'

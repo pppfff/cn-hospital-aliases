@@ -1,0 +1,29 @@
+id: CNH-13-0010
+name: 河北医科大学第四医院（河北省肿瘤医院）
+province: 河北省
+city: 石家庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000145
+  status: filed
+  cfdi_company_id: 72402946C0A80333358E0B3C7B0E665C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-72402946c0a80333358e0b3c7b0e665c
+  ror: https://ror.org/01mdjbm03
+aliases:
+- name: 河北省肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+- name: 河北医科大学第四医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'

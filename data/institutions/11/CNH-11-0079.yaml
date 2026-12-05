@@ -1,0 +1,15 @@
+id: CNH-11-0079
+name: 首都医科大学附属复兴医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000073
+  status: filed
+  cfdi_company_id: D8D43CD3C0A8033351E07EEEA9AC79CB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d8d43cd3c0a8033351e07eeea9ac79cb

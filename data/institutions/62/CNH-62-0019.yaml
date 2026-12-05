@@ -1,0 +1,15 @@
+id: CNH-62-0019
+name: 兰州市第三人民医院(兰州市老年护理院)
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000160
+  status: filed
+  cfdi_company_id: D6BA4CBAC0A8033371503B4D385C1E0B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d6ba4cbac0a8033371503b4d385c1e0b

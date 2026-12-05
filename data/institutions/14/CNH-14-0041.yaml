@@ -1,0 +1,15 @@
+id: CNH-14-0041
+name: 运城同德医院
+province: 山西省
+city: 运城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000205
+  status: filed
+  cfdi_company_id: D90372DAC0A8033328CD044048B35DEA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d90372dac0a8033328cd044048b35dea

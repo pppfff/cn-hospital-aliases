@@ -1,0 +1,16 @@
+id: CNH-33-0033
+name: 嘉兴市第一医院
+province: 浙江省
+city: 嘉兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000458
+  status: filed
+  cfdi_company_id: FCD1711EC0A803337779219BF09AA1F7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fcd1711ec0a803337779219bf09aa1f7
+  ror: https://ror.org/03q5hbn76

@@ -1,0 +1,15 @@
+id: CNH-37-0052
+name: 临沂市中心医院
+province: 山东省
+city: 临沂市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000863
+  status: filed
+  cfdi_company_id: BB0E282AC0A803332A679F08E27A2F3D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bb0e282ac0a803332a679f08e27a2f3d

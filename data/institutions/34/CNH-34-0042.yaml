@@ -1,0 +1,15 @@
+id: CNH-34-0042
+name: 阜阳市肿瘤医院
+province: 安徽省
+city: 阜阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000160
+  status: filed
+  cfdi_company_id: F9210194C0A8033352A759B3C8CF0128
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f9210194c0a8033352a759b3c8cf0128

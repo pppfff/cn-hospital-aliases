@@ -1,0 +1,15 @@
+id: CNH-32-0101
+name: 沭阳中医院
+province: 江苏省
+city: 宿迁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000151
+  status: filed
+  cfdi_company_id: 02D59FD4C0A803332D9AAD409E9FD2F1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-02d59fd4c0a803332d9aad409e9fd2f1

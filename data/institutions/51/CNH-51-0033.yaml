@@ -1,0 +1,15 @@
+id: CNH-51-0033
+name: 四川大学华西口腔医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000597
+  status: filed
+  cfdi_company_id: DDB503FFC0A803331ECFD1160DFD4B02
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ddb503ffc0a803331ecfd1160dfd4b02

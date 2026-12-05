@@ -1,0 +1,15 @@
+id: CNH-43-0044
+name: 长沙泰和医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000052
+  status: filed
+  cfdi_company_id: 4AADF43DC0A803330C60464E0F192145
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4aadf43dc0a803330c60464e0f192145

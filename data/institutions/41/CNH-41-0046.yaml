@@ -1,0 +1,15 @@
+id: CNH-41-0046
+name: 平煤神马医疗集团总医院
+province: 河南省
+city: 平顶山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000829
+  status: filed
+  cfdi_company_id: D63A7634C0A803337E6A2D6F2ADC6300
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d63a7634c0a803337e6a2d6f2adc6300

@@ -1,0 +1,15 @@
+id: CNH-15-0010
+name: 赤峰大学附属医院
+province: 内蒙古自治区
+city: 赤峰市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000789
+  status: filed
+  cfdi_company_id: 578A1F30C0A80333314BE4B43AFE8460
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-578a1f30c0a80333314be4b43afe8460

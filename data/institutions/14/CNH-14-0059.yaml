@@ -1,0 +1,15 @@
+id: CNH-14-0059
+name: 山西医科大学口腔医院
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000161
+  status: filed
+  cfdi_company_id: 988EB5FEFE342800E050A8C03202DE0F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-988eb5fefe342800e050a8c03202de0f

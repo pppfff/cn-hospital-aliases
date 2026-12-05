@@ -1,0 +1,16 @@
+id: CNH-44-0022
+name: 南方医科大学中西医结合医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000116
+  status: filed
+  cfdi_company_id: 021E8132C0A8033359BC9E716A57D0A7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-021e8132c0a8033359bc9e716a57d0a7
+  ror: https://ror.org/030xn5j74

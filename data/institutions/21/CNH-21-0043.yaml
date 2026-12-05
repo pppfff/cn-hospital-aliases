@@ -1,0 +1,16 @@
+id: CNH-21-0043
+name: 大连市第三人民医院
+province: 辽宁省
+city: 大连市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000186
+  status: filed
+  cfdi_company_id: 5FD1E49AC0A803333857E5C171409A33
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5fd1e49ac0a803333857e5c171409a33
+  ror: https://ror.org/01kr9ze74

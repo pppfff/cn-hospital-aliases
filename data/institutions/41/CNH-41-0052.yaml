@@ -1,0 +1,15 @@
+id: CNH-41-0052
+name: 阜外华中心血管病医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000925
+  status: filed
+  cfdi_company_id: DA320C5AC0A803333C84C64870C7D70C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-da320c5ac0a803333c84c64870c7d70c

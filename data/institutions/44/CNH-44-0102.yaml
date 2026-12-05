@@ -1,0 +1,15 @@
+id: CNH-44-0102
+name: 深圳市龙岗区人民医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000189
+  status: filed
+  cfdi_company_id: 507C4FCDC0A803337F2AD4D7FF91B12F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-507c4fcdc0a803337f2ad4d7ff91b12f

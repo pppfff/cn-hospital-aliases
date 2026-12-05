@@ -1,0 +1,15 @@
+id: CNH-43-0023
+name: 湖南省职业病防治院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000627
+  status: filed
+  cfdi_company_id: 736402B6C0A80333241DFE7082A65BD0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-736402b6c0a80333241dfe7082a65bd0

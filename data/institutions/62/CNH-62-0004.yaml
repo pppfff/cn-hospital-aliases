@@ -1,0 +1,16 @@
+id: CNH-62-0004
+name: 兰州大学第一医院
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000099
+  status: filed
+  cfdi_company_id: B45B220CC0A803337480611370B57181
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b45b220cc0a803337480611370b57181
+  ror: https://ror.org/05d2xpa49

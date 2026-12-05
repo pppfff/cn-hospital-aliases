@@ -1,0 +1,29 @@
+id: CNH-42-0062
+name: 天门市第一人民医院（天门市第一人民医院互联网医院、武汉科技大学附属天门医院）
+province: 湖北省
+city: 天门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000236
+  status: filed
+  cfdi_company_id: ED9EC3CEC0A803336AB9F4AEF2604D11
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ed9ec3cec0a803336ab9f4aef2604d11
+  ror: https://ror.org/0305gdg87
+aliases:
+- name: 武汉科技大学附属天门医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 天门市第一人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

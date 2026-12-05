@@ -1,0 +1,29 @@
+id: CNH-42-0045
+name: 湖北省妇幼保健院（湖北省妇女儿童医院）
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000178
+  status: filed
+  cfdi_company_id: 01483885C0A80333753CC766ECFFE4B4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-01483885c0a80333753cc766ecffe4b4
+  ror: https://ror.org/03323pz98
+aliases:
+- name: 湖北省妇女儿童医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: 湖北省妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'

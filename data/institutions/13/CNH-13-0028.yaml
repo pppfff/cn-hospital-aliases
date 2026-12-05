@@ -1,0 +1,15 @@
+id: CNH-13-0028
+name: 河北省精神卫生中心/河北省第六人民医院
+province: 河北省
+city: 保定市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000694
+  status: filed
+  cfdi_company_id: E9B5A0FCC0A80333747E4FDEDAB36590
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e9b5a0fcc0a80333747e4fdedab36590

@@ -1,0 +1,29 @@
+id: CNH-37-0010
+name: 山东第一医科大学附属肿瘤医院（山东省肿瘤防治研究院、山东省肿瘤医院）
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000045
+  status: filed
+  cfdi_company_id: D096FE98C0A803333C5D67902F3D14B9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d096fe98c0a803333c5d67902f3d14b9
+  ror: https://ror.org/01413r497
+aliases:
+- name: 山东省肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'
+- name: 山东第一医科大学附属肿瘤医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'

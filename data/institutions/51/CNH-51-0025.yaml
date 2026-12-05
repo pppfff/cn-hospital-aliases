@@ -1,0 +1,16 @@
+id: CNH-51-0025
+name: 西南医科大学附属中医医院
+province: 四川省
+city: 泸州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000454
+  status: filed
+  cfdi_company_id: D00DFA19C0A8033361C9F822DDE08ACC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d00dfa19c0a8033361c9f822dde08acc
+  ror: https://ror.org/0014a0n68

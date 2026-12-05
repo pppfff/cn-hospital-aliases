@@ -1,0 +1,15 @@
+id: CNH-22-0024
+name: 松原吉林油田医院
+province: 吉林省
+city: 松原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000124
+  status: filed
+  cfdi_company_id: F86F78E8C0A8033379696154A0054268
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f86f78e8c0a8033379696154a0054268

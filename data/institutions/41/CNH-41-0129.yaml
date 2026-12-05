@@ -1,0 +1,15 @@
+id: CNH-41-0129
+name: 西平县人民医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000169
+  status: filed
+  cfdi_company_id: 27A5C4A3C0A803333ABC2F92E20A4E36
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-27a5c4a3c0a803333abc2f92e20a4e36

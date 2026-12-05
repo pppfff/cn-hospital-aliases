@@ -1,0 +1,16 @@
+id: CNH-44-0068
+name: 珠海市人民医院
+province: 广东省
+city: 珠海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000720
+  status: filed
+  cfdi_company_id: B0E294E2C0A8033365254668EBD20DBC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b0e294e2c0a8033365254668ebd20dbc
+  ror: https://ror.org/01k1x3b35

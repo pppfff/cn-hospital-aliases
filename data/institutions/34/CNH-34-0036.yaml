@@ -1,0 +1,16 @@
+id: CNH-34-0036
+name: 芜湖市第一人民医院
+province: 安徽省
+city: 芜湖市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000094
+  status: filed
+  cfdi_company_id: E8BFA09EC0A8033330F2EAC76664E23D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e8bfa09ec0a8033330f2eac76664e23d
+  ror: https://ror.org/02xae6c61

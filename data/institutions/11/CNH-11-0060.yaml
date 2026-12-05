@@ -1,0 +1,15 @@
+id: CNH-11-0060
+name: 首都医科大学附属北京口腔医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000889
+  status: filed
+  cfdi_company_id: 3C98D59CC0A80333765A2560ECEC2FF5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3c98d59cc0a80333765a2560ecec2ff5

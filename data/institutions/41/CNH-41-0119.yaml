@@ -1,0 +1,15 @@
+id: CNH-41-0119
+name: 渑池县人民医院
+province: 河南省
+city: 三门峡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000032
+  status: filed
+  cfdi_company_id: 1DB09BE8C0A8033368136A2D08228704
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1db09be8c0a8033368136a2d08228704

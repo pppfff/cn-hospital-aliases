@@ -1,0 +1,16 @@
+id: CNH-33-0020
+name: 湖州市中心医院
+province: 浙江省
+city: 湖州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000265
+  status: filed
+  cfdi_company_id: AA5E801BC0A80333103950BA923572AE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-aa5e801bc0a80333103950ba923572ae
+  ror: https://ror.org/01czx1v82

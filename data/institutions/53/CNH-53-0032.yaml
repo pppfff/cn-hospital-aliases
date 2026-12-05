@@ -1,0 +1,15 @@
+id: CNH-53-0032
+name: 禄丰市人民医院
+province: 云南省
+city: 禄丰市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000206
+  status: filed
+  cfdi_company_id: 610406A7C0A80333335E088BF44F06AB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-610406a7c0a80333335e088bf44f06ab

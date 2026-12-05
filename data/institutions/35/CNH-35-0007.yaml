@@ -1,0 +1,28 @@
+id: CNH-35-0007
+name: 福建医科大学孟超肝胆医院（福州市传染病医院）
+province: 福建省
+city: 福州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000316
+  status: filed
+  cfdi_company_id: 1E66414EC0A80333369FF4E0E7B4C8D0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1e66414ec0a80333369ff4e0e7b4c8d0
+aliases:
+- name: 福州市传染病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'
+- name: 福建医科大学孟超肝胆医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'

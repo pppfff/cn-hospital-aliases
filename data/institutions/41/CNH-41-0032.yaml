@@ -1,0 +1,29 @@
+id: CNH-41-0032
+name: 河南省传染病医院（郑州市第六人民医院）
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000422
+  status: filed
+  cfdi_company_id: A142E98BC0A803336A3B193E17E91236
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a142e98bc0a803336a3b193e17e91236
+  ror: https://ror.org/046znv447
+aliases:
+- name: 郑州市第六人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 河南省传染病医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'

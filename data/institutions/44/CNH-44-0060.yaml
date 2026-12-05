@@ -1,0 +1,23 @@
+id: CNH-44-0060
+name: 深圳市康宁医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000608
+  status: filed
+  cfdi_company_id: DB14C9DAC0A803330DE3E9F495FDB997
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-db14c9dac0a803330de3e9f495fdb997
+  ror: https://ror.org/02skpkw64
+aliases:
+- name: 深圳市精神卫生中心
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.szknyy.com/
+    accessed: '2026-09-05'

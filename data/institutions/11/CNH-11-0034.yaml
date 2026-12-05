@@ -1,0 +1,15 @@
+id: CNH-11-0034
+name: 首都医科大学附属北京友谊医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000322
+  status: filed
+  cfdi_company_id: 3C137904C0A803336FF9FB3539FC2B70
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3c137904c0a803336ff9fb3539fc2b70

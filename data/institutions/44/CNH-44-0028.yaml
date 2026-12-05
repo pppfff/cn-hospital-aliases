@@ -1,0 +1,15 @@
+id: CNH-44-0028
+name: 广东祈福医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000164
+  status: filed
+  cfdi_company_id: CA4E258BC0A803336CFB6DB6722E643F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ca4e258bc0a803336cfb6db6722e643f

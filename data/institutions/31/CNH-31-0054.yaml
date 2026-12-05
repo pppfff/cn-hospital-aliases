@@ -1,0 +1,15 @@
+id: CNH-31-0054
+name: 上海市第一妇婴保健院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000800
+  status: filed
+  cfdi_company_id: E93AA000C0A8033339ECEC05415B3B53
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e93aa000c0a8033339ecec05415b3b53

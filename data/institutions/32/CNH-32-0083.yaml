@@ -1,0 +1,15 @@
+id: CNH-32-0083
+name: 常熟市第一人民医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000129
+  status: filed
+  cfdi_company_id: BF626304C0A803333242AF14DB098000
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bf626304c0a803333242af14db098000

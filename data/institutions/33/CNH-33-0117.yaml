@@ -1,0 +1,16 @@
+id: CNH-33-0117
+name: 宁海县第一医院
+province: 浙江省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000103
+  status: filed
+  cfdi_company_id: 42DC8A48C0A803334827B64F48CBE902
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-42dc8a48c0a803334827b64f48cbe902
+  ror: https://ror.org/03h0b2y74

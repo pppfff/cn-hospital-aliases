@@ -1,0 +1,15 @@
+id: CNH-61-0036
+name: 西安市第一医院
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000158
+  status: filed
+  cfdi_company_id: 01CE64FBC0A8033311BB8697E65ED7A2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-01ce64fbc0a8033311bb8697e65ed7a2

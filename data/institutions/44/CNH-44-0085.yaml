@@ -1,0 +1,16 @@
+id: CNH-44-0085
+name: 中山大学附属口腔医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000007
+  status: filed
+  cfdi_company_id: 0C73261FC0A80333131C13CA2A828824
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0c73261fc0a80333131c13ca2a828824
+  ror: https://ror.org/04bswr545

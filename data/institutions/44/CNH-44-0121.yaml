@@ -1,0 +1,15 @@
+id: CNH-44-0121
+name: 中山火炬开发区人民医院
+province: 广东省
+city: 中山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000031
+  status: filed
+  cfdi_company_id: 34B12815C0A8033308C6A8F789D49206
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-34b12815c0a8033308c6a8f789d49206

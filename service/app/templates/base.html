@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}中国医院别名数据库{% endblock %} · cn-hospital-aliases</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">CNH</span>
+        <span class="brand-text">中国医院别名数据库</span>
+      </a>
+      <nav class="nav">
+        <a href="/" class="{% if nav == 'search' %}active{% endif %}">名称查询</a>
+        <a href="/batch" class="{% if nav == 'batch' %}active{% endif %}">批量归一</a>
+        <a href="/feedback" class="{% if nav == 'feedback' %}active{% endif %}">建议别名 / 报错</a>
+        <a href="/docs" target="_blank" rel="noopener">API 文档</a>
+        <a href="/about" class="{% if nav == 'about' %}active{% endif %}">口径与版本</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        数据版本 <code>v{{ info.version }}</code> · CFDI 备案快照 <code>{{ info.cfdi_snapshot_date }}</code>
+        · 机构 <strong>{{ info.stats.institutions }}</strong> 家 · 已确认别名 <strong>{{ info.stats.approved_aliases }}</strong> 条
+      </div>
+      <div class="footer-note">
+        仅用于临床试验机构名称标准化，不代表实时临床试验资质，请以 <a href="https://beian.cfdi.org.cn/CTMDS/apps/pub/drugPublic1.jsp" target="_blank" rel="noopener">CFDI 官方备案系统</a> 为准。
+        · <a href="https://github.com/pppfff/cn-hospital-aliases" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

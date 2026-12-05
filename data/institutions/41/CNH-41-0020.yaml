@@ -1,0 +1,29 @@
+id: CNH-41-0020
+name: 河南省洛阳正骨医院（河南省骨科医院）
+province: 河南省
+city: 洛阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000241
+  status: filed
+  cfdi_company_id: E8936AABC0A8033375F39F115B8BC63B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e8936aabc0a8033375f39f115b8bc63b
+  ror: https://ror.org/05br7cm44
+aliases:
+- name: 河南省骨科医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'
+- name: 河南省洛阳正骨医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'

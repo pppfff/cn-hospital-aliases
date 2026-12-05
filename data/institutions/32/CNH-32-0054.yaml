@@ -1,0 +1,23 @@
+id: CNH-32-0054
+name: 江苏大学附属医院
+province: 江苏省
+city: 镇江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000767
+  status: filed
+  cfdi_company_id: E4C2299EC0A8033344CC6B10CB3C6B7F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e4c2299ec0a8033344cc6b10cb3c6b7f
+  ror: https://ror.org/028pgd321
+aliases:
+- name: 镇江市江滨医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.jdfy.cn/
+    accessed: '2026-09-05'

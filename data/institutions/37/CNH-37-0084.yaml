@@ -1,0 +1,15 @@
+id: CNH-37-0084
+name: 金乡县人民医院
+province: 山东省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000123
+  status: filed
+  cfdi_company_id: 0C9DFBA1C0A80333497FCFFD895E5469
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0c9dfba1c0a80333497fcffd895e5469

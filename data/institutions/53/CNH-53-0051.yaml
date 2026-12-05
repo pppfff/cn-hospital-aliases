@@ -1,0 +1,28 @@
+id: CNH-53-0051
+name: 保山市隆阳区妇幼保健院(保山市隆阳区妇幼保健计划生育服务中心、保山市隆阳区妇女儿童医院)
+province: 云南省
+city: 保山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000176
+  status: filed
+  cfdi_company_id: 73493C6EC0A803331CB2C67E96698D50
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-73493c6ec0a803331cb2c67e96698d50
+aliases:
+- name: 保山市隆阳区妇女儿童医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'
+- name: 保山市隆阳区妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'

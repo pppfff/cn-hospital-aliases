@@ -1,0 +1,16 @@
+id: CNH-52-0009
+name: 贵州省人民医院
+province: 贵州省
+city: 贵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000852
+  status: filed
+  cfdi_company_id: 443B6FDDC0A803334E068A5722E251FC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-443b6fddc0a803334e068a5722e251fc
+  ror: https://ror.org/046q1bp69

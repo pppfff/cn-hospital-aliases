@@ -1,0 +1,15 @@
+id: CNH-31-0070
+name: 上海市浦东新区浦南医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000044
+  status: filed
+  cfdi_company_id: FD2CAE58C0A803332B811BBE231AE3E3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fd2cae58c0a803332b811bbe231ae3e3

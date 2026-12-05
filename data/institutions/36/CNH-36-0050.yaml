@@ -1,0 +1,15 @@
+id: CNH-36-0050
+name: 修水县第一人民医院
+province: 江西省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000149
+  status: filed
+  cfdi_company_id: FD100550C0A803331EEDC58BB10618EF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fd100550c0a803331eedc58bb10618ef

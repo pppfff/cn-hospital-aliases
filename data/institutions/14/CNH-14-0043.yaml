@@ -1,0 +1,15 @@
+id: CNH-14-0043
+name: 大同市第二人民医院
+province: 山西省
+city: 大同市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000233
+  status: filed
+  cfdi_company_id: 0D5F01D8C0A803332FC050A50B4DAE93
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0d5f01d8c0a803332fc050a50b4dae93

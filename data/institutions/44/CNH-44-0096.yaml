@@ -1,0 +1,28 @@
+id: CNH-44-0096
+name: 南方医科大学第七附属医院（佛山市南海区第三人民医院）
+province: 广东省
+city: 佛山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000116
+  status: filed
+  cfdi_company_id: 32D1870AC0A80333154A24E74A9CD9A6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-32d1870ac0a80333154a24e74a9cd9a6
+aliases:
+- name: 佛山市南海区第三人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'
+- name: 南方医科大学第七附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'

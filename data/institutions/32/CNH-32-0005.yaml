@@ -1,0 +1,15 @@
+id: CNH-32-0005
+name: 南京明基医院/南京医科大学附属明基医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000264
+  status: filed
+  cfdi_company_id: D409275EC0A8033362815D7E987A881B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d409275ec0a8033362815d7e987a881b

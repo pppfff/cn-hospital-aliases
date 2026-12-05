@@ -1,0 +1,34 @@
+id: CNH-34-0044
+name: 皖西卫生职业学院附属医院（六安市第二人民医院、六安市精神病医院）
+province: 安徽省
+city: 六安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000198
+  status: filed
+  cfdi_company_id: F9A88BE6C0A80333570559FC43BE3D41
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f9a88be6c0a80333570559fc43be3d41
+aliases:
+- name: 六安市第二人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'
+- name: 六安市精神病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'
+- name: 皖西卫生职业学院附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'

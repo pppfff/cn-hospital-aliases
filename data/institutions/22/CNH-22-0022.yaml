@@ -1,0 +1,15 @@
+id: CNH-22-0022
+name: 吉林市化工医院
+province: 吉林省
+city: 吉林市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000050
+  status: filed
+  cfdi_company_id: E37175E1C0A8033354F4A8FB3C6C224D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e37175e1c0a8033354f4a8fb3c6c224d

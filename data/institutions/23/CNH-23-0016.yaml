@@ -1,0 +1,15 @@
+id: CNH-23-0016
+name: 黑龙江省中医药科学院（黑龙江省中医医院）
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000795
+  status: filed
+  cfdi_company_id: 0D809F43C0A803335F19AE07E727FC45
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0d809f43c0a803335f19ae07e727fc45

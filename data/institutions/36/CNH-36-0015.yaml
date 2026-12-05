@@ -1,0 +1,15 @@
+id: CNH-36-0015
+name: 江西省皮肤病专科医院
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000481
+  status: filed
+  cfdi_company_id: AC330DA1C0A803337D8C7C5A9C0D8901
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ac330da1c0a803337d8c7c5a9c0d8901

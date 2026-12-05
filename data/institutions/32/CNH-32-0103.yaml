@@ -1,0 +1,15 @@
+id: CNH-32-0103
+name: 太仓市中医医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000173
+  status: filed
+  cfdi_company_id: 457D3074C0A803337AFE970B0162FEBF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-457d3074c0a803337afe970b0162febf

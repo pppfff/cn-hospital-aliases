@@ -1,0 +1,28 @@
+id: CNH-43-0030
+name: 怀化市中心医院（怀化市肿瘤医院）
+province: 湖南省
+city: 怀化市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000774
+  status: filed
+  cfdi_company_id: D470C97EC0A8033333F317F5F812DFCA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d470c97ec0a8033333f317f5f812dfca
+aliases:
+- name: 怀化市肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+    accessed: '2026-09-05'
+- name: 怀化市中心医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-37-0088
+name: 青岛市黄岛区中心医院
+province: 山东省
+city: 青岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000224
+  status: filed
+  cfdi_company_id: 1D752A4CC0A8033314A089291D668CE3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1d752a4cc0a8033314a089291d668ce3

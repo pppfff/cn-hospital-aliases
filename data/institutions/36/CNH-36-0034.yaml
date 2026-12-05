@@ -1,0 +1,15 @@
+id: CNH-36-0034
+name: 景德镇市第一人民医院
+province: 江西省
+city: 景德镇市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000113
+  status: filed
+  cfdi_company_id: 41F15ED7C0A8033343B95FB8B7F96952
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-41f15ed7c0a8033343b95fb8b7f96952

@@ -1,0 +1,15 @@
+id: CNH-33-0042
+name: 宁波大学附属第一医院
+province: 浙江省
+city: 宁波市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000805
+  status: filed
+  cfdi_company_id: 233C4D16C0A8033301D9A80C912D47AC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-233c4d16c0a8033301d9a80c912d47ac

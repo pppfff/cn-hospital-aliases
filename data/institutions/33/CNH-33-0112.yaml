@@ -1,0 +1,15 @@
+id: CNH-33-0112
+name: 淳安县第一人民医院
+province: 浙江省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000292
+  status: filed
+  cfdi_company_id: 9C3A8C80C0A8033335DD1CF2C94105EF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9c3a8c80c0a8033335dd1cf2c94105ef

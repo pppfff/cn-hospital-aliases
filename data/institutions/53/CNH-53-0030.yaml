@@ -1,0 +1,16 @@
+id: CNH-53-0030
+name: 昆明同仁医院
+province: 云南省
+city: 昆明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000153
+  status: filed
+  cfdi_company_id: 185FD820C0A803336E62E2B6638280C9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-185fd820c0a803336e62e2b6638280c9
+  ror: https://ror.org/00sash423

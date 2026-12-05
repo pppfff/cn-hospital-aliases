@@ -1,0 +1,16 @@
+id: CNH-11-0067
+name: 北京市垂杨柳医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000035
+  status: filed
+  cfdi_company_id: DD351874C0A803335D8F1AC23E74E4AE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dd351874c0a803335d8f1ac23e74e4ae
+  ror: https://ror.org/04ky9n739

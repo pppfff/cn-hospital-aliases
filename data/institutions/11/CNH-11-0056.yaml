@@ -1,0 +1,28 @@
+id: CNH-11-0056
+name: 北京市房山区中医医院（北京中医药大学房山医院）
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000816
+  status: filed
+  cfdi_company_id: FAC15171C0A803332988A10C32D63D26
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fac15171c0a803332988a10c32d63d26
+aliases:
+- name: 北京中医药大学房山医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: 北京市房山区中医医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'

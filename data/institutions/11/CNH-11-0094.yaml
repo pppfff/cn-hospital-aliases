@@ -1,0 +1,15 @@
+id: CNH-11-0094
+name: 北京市仁和医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000250
+  status: filed
+  cfdi_company_id: C254AD8AC0A803335BBEB01D7EBF0D67
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c254ad8ac0a803335bbeb01d7ebf0d67

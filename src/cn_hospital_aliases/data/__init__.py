@@ -1,2 +1,1 @@
-"""Bundled source-verified seed data."""
-
+"""Packaged data files for cn-hospital-aliases."""

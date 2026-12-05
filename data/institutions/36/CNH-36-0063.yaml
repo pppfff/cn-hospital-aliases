@@ -1,0 +1,15 @@
+id: CNH-36-0063
+name: 萍乡市中医院
+province: 江西省
+city: 萍乡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000046
+  status: filed
+  cfdi_company_id: 967B048DC0A803332BA262C7C5627FA5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-967b048dc0a803332ba262c7c5627fa5

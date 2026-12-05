@@ -1,0 +1,15 @@
+id: CNH-41-0037
+name: 开封市中医院
+province: 河南省
+city: 开封市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000559
+  status: filed
+  cfdi_company_id: BF48FE5BC0A803331D0397CF61D18886
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bf48fe5bc0a803331d0397cf61d18886

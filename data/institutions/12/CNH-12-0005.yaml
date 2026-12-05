@@ -1,0 +1,15 @@
+id: CNH-12-0005
+name: 天津市眼科医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000072
+  status: filed
+  cfdi_company_id: B550EC4FC0A803334235907D6E31948C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b550ec4fc0a803334235907d6e31948c

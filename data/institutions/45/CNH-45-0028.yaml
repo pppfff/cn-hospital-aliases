@@ -1,0 +1,28 @@
+id: CNH-45-0028
+name: 广西壮族自治区南溪山医院（广西壮族自治区第二人民医院）
+province: 广西壮族自治区
+city: 桂林市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000087
+  status: filed
+  cfdi_company_id: 0A860400C0A8033311CC53C781D30719
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0a860400c0a8033311cc53c781d30719
+aliases:
+- name: 广西壮族自治区第二人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: 广西壮族自治区南溪山医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'

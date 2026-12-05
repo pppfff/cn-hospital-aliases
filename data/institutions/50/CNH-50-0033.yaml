@@ -1,0 +1,15 @@
+id: CNH-50-0033
+name: 重庆星荣整形外科医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000038
+  status: filed
+  cfdi_company_id: 420AAD7DC0A803334232DD6C5A86DDAE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-420aad7dc0a803334232dd6c5a86ddae

@@ -1,0 +1,16 @@
+id: CNH-44-0049
+name: 深圳市儿童医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000410
+  status: filed
+  cfdi_company_id: CE825239C0A80333050E076A5993CB1E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ce825239c0a80333050e076a5993cb1e
+  ror: https://ror.org/0409k5a27

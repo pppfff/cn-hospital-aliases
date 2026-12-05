@@ -1,0 +1,15 @@
+id: CNH-44-0047
+name: 深圳市罗湖区人民医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000383
+  status: filed
+  cfdi_company_id: 76F37228C0A8033349E0BFF389F80316
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-76f37228c0a8033349e0bff389f80316

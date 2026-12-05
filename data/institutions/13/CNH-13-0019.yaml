@@ -1,0 +1,40 @@
+id: CNH-13-0019
+name: 石家庄市第二医院（石家庄市糖尿病医院、石家庄市口腔医院、石家庄市职业病医院）
+province: 河北省
+city: 石家庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000349
+  status: filed
+  cfdi_company_id: 95783A13C0A803334A10BD869FAC3F9B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-95783a13c0a803334a10bd869fac3f9b
+aliases:
+- name: 石家庄市糖尿病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 石家庄市口腔医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 石家庄市职业病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 石家庄市第二医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'

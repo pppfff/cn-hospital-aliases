@@ -1,0 +1,15 @@
+id: CNH-65-0007
+name: 新疆医科大学第二附属医院
+province: 新疆维吾尔自治区
+city: 乌鲁木齐市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000109
+  status: filed
+  cfdi_company_id: C939D42FC0A803337082B9FE97C9CEEF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c939d42fc0a803337082b9fe97c9ceef

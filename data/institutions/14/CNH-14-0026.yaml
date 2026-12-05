@@ -1,0 +1,16 @@
+id: CNH-14-0026
+name: 太原市中心医院
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000074
+  status: filed
+  cfdi_company_id: DB2F07FBC0A803330C55315B2F266279
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-db2f07fbc0a803330c55315b2f266279
+  ror: https://ror.org/040f10867

@@ -1,0 +1,15 @@
+id: CNH-50-0005
+name: 重庆医科大学附属永川医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000025
+  status: filed
+  cfdi_company_id: 32A2C0B5C0A803331E9BF6B880F877B8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-32a2c0b5c0a803331e9bf6b880f877b8

@@ -1,0 +1,15 @@
+id: CNH-61-0040
+name: 延安市人民医院
+province: 陕西省
+city: 延安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000044
+  status: filed
+  cfdi_company_id: F7BF841FC0A803332A8B5EC13D108859
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f7bf841fc0a803332a8b5ec13d108859

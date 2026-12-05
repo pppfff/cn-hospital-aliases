@@ -1,0 +1,16 @@
+id: CNH-32-0040
+name: 南京市第一医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000715
+  status: filed
+  cfdi_company_id: 318DC62BC0A8033361606BBA37A83140
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-318dc62bc0a8033361606bba37a83140
+  ror: https://ror.org/02hw73q19

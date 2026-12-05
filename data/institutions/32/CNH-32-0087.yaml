@@ -1,0 +1,15 @@
+id: CNH-32-0087
+name: 南京市高淳人民医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000162
+  status: filed
+  cfdi_company_id: 7324F28EC0A803337253B5DE2798A8AD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-7324f28ec0a803337253b5de2798a8ad

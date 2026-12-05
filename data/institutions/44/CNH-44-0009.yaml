@@ -1,0 +1,16 @@
+id: CNH-44-0009
+name: 中山大学附属第六医院
+province: 广东省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000094
+  status: filed
+  cfdi_company_id: 27288BCDC0A8033311523E0DFE55B3FF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-27288bcdc0a8033311523e0dfe55b3ff
+  ror: https://ror.org/005pe1772

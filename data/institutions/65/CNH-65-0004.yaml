@@ -1,0 +1,15 @@
+id: CNH-65-0004
+name: 新疆维吾尔自治区中医医院
+province: 新疆维吾尔自治区
+city: 乌鲁木齐市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000030
+  status: filed
+  cfdi_company_id: A2971029C0A8033301C4BEA7CDE317B2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a2971029c0a8033301c4bea7cde317b2

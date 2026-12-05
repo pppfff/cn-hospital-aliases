@@ -1,0 +1,24 @@
+id: CNH-44-0056
+name: 中山大学孙逸仙纪念医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000516
+  status: filed
+  cfdi_company_id: CF7FAFE0C0A803337C221769696693DC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+english_name: Sun Yat-sen Memorial Hospital, Sun Yat-sen University
+identifiers:
+  legacy_v04: cnha-cfdi-cf7fafe0c0a803337c221769696693dc
+  ror: https://ror.org/01px77p81
+aliases:
+- name: Sun Yat-sen Memorial Hospital, Sun Yat-sen University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
+    accessed: '2026-09-05'

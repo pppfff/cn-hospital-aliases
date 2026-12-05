@@ -1,0 +1,15 @@
+id: CNH-33-0046
+name: 金华市人民医院
+province: 浙江省
+city: 金华市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000846
+  status: filed
+  cfdi_company_id: CF92BF49C0A80333409117C0A72D4336
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cf92bf49c0a80333409117c0a72d4336

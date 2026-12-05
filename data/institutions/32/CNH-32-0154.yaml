@@ -1,0 +1,16 @@
+id: CNH-32-0154
+name: 徐州市妇幼保健院
+province: 江苏省
+city: 徐州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000063
+  status: filed
+  cfdi_company_id: 58255B82C0A8033308B1DA6C85FD0870
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-58255b82c0a8033308b1da6c85fd0870
+  ror: https://ror.org/05nfdhr48

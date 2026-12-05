@@ -1,0 +1,15 @@
+id: CNH-36-0020
+name: 南昌市中心医院（南昌市传染病院）
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000617
+  status: filed
+  cfdi_company_id: 42243060C0A8033306AF0C2266F43434
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-42243060c0a8033306af0c2266f43434

@@ -1,0 +1,15 @@
+id: CNH-36-0060
+name: 赣州市皮肤病医院
+province: 江西省
+city: 赣州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000254
+  status: filed
+  cfdi_company_id: B83CAB9AC0A8033336726F1D7A863EBC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b83cab9ac0a8033336726f1d7a863ebc

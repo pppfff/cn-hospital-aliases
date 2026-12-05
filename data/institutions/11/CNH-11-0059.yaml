@@ -1,0 +1,15 @@
+id: CNH-11-0059
+name: 北京中医药大学第三附属医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000875
+  status: filed
+  cfdi_company_id: 0E8382E3C0A803332DB7D0861AB71E35
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0e8382e3c0a803332db7d0861ab71e35

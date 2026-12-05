@@ -1,0 +1,15 @@
+id: CNH-33-0107
+name: 嘉兴市中医医院
+province: 浙江省
+city: 嘉兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000137
+  status: filed
+  cfdi_company_id: EA50A6E3C0A80333026F324BF7C264D4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ea50a6e3c0a80333026f324bf7c264d4

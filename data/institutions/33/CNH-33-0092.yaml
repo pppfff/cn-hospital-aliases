@@ -1,0 +1,28 @@
+id: CNH-33-0092
+name: 嵊州市人民医院（浙江大学医学院附属第一医院嵊州分院）
+province: 浙江省
+city: 嵊州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000080
+  status: filed
+  cfdi_company_id: A67225F5C0A803336805D403CBBF78C5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a67225f5c0a803336805d403cbbf78c5
+aliases:
+- name: 浙江大学医学院附属第一医院嵊州分院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'
+- name: 嵊州市人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'

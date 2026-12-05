@@ -1,0 +1,15 @@
+id: CNH-15-0026
+name: 内蒙古自治区精神卫生中心（内蒙古自治区第三医院、内蒙古自治区脑科医院）
+province: 内蒙古自治区
+city: 呼和浩特市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000015
+  status: filed
+  cfdi_company_id: 13CE68EFC0A803331EBA87703E3EB680
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-13ce68efc0a803331eba87703e3eb680

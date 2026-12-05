@@ -1,0 +1,34 @@
+id: CNH-45-0034
+name: 广西壮族自治区胸科医院(广西壮族自治区第四人民医院、广西壮族自治区结核病医院）
+province: 广西壮族自治区
+city: 柳州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000056
+  status: filed
+  cfdi_company_id: D40C9A97C0A803333FD740025B3AB787
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d40c9a97c0a803333fd740025b3ab787
+aliases:
+- name: 广西壮族自治区第四人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'
+- name: 广西壮族自治区结核病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'
+- name: 广西壮族自治区胸科医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'

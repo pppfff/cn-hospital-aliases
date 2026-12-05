@@ -1,0 +1,15 @@
+id: CNH-44-0191
+name: 深圳恒生医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000282
+  status: filed
+  cfdi_company_id: 287241F1C0A8033317C86D59FD395D53
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-287241f1c0a8033317c86d59fd395d53

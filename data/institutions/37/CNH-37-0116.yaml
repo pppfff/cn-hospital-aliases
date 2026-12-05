@@ -1,0 +1,28 @@
+id: CNH-37-0116
+name: 临淄区妇幼保健院（齐都医院）
+province: 山东省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000139
+  status: filed
+  cfdi_company_id: 83663745C0A803335DBA82C795C74C48
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-83663745c0a803335dba82c795c74c48
+aliases:
+- name: 齐都医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'
+- name: 临淄区妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'

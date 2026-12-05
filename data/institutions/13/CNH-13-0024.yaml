@@ -1,0 +1,15 @@
+id: CNH-13-0024
+name: 河北医科大学第一医院
+province: 河北省
+city: 石家庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000553
+  status: filed
+  cfdi_company_id: 44FC0DF6C0A8033368C7C77A567E228C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-44fc0df6c0a8033368c7c77a567e228c

@@ -1,0 +1,15 @@
+id: CNH-33-0050
+name: 丽水市人民医院
+province: 浙江省
+city: 丽水市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000881
+  status: filed
+  cfdi_company_id: 0F1A0C3FC0A803334375C804912644C3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0f1a0c3fc0a803334375c804912644c3

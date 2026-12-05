@@ -1,0 +1,16 @@
+id: CNH-31-0042
+name: 上海市第六人民医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000612
+  status: filed
+  cfdi_company_id: D164B26BC0A803335E5E81C86205B5BE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d164b26bc0a803335e5e81c86205b5be
+  ror: https://ror.org/049zrh188

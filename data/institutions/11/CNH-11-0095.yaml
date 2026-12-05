@@ -1,0 +1,15 @@
+id: CNH-11-0095
+name: 国家电网公司北京电力医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000078
+  status: filed
+  cfdi_company_id: 0214F190C0A80333202C87AF1B34EB9B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0214f190c0a80333202c87af1b34eb9b

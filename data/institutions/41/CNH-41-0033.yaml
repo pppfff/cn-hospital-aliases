@@ -1,0 +1,16 @@
+id: CNH-41-0033
+name: 信阳市中心医院
+province: 河南省
+city: 信阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000423
+  status: filed
+  cfdi_company_id: 8D5E7D36C0A80333718F051D3ECD4885
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8d5e7d36c0a80333718f051d3ecd4885
+  ror: https://ror.org/03hqvqf51

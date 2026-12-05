@@ -1,0 +1,15 @@
+id: CNH-54-0001
+name: 西藏自治区藏医院
+province: 西藏自治区
+city: 拉萨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000033
+  status: filed
+  cfdi_company_id: 2716AF72C0A80333611DB09187D177DB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-2716af72c0a80333611db09187d177db

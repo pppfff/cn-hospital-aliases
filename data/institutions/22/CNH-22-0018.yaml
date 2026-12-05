@@ -1,0 +1,15 @@
+id: CNH-22-0018
+name: 吉林省中医药科学院第一临床医院
+province: 吉林省
+city: 长春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000673
+  status: filed
+  cfdi_company_id: D3A9D7C0C0A803331A71B2FDB2CC332B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d3a9d7c0c0a803331a71b2fdb2cc332b

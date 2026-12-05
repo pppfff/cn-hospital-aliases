@@ -1,0 +1,15 @@
+id: CNH-64-0007
+name: 中国人民解放军联勤保障部队第九四二医院
+province: 宁夏回族自治区
+city: 银川市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000234
+  status: filed
+  cfdi_company_id: C590206EC0A803337C47C57AC758B88B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c590206ec0a803337c47c57ac758b88b

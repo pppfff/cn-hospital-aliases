@@ -1,0 +1,28 @@
+id: CNH-64-0008
+name: 北京大学第一医院宁夏妇女儿童医院(宁夏回族自治区妇幼保健院)
+province: 宁夏回族自治区
+city: 银川市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000141
+  status: filed
+  cfdi_company_id: 5AD1B2A0C0A80333080D1AAB88C441D8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5ad1b2a0c0a80333080d1aab88c441d8
+aliases:
+- name: 宁夏回族自治区妇幼保健院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'
+- name: 北京大学第一医院宁夏妇女儿童医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'

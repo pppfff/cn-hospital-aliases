@@ -1,0 +1,23 @@
+id: CNH-33-0004
+name: 宁波市第二医院
+province: 浙江省
+city: 宁波市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000014
+  status: filed
+  cfdi_company_id: 55A50612C0A80333003733D3D6E16F10
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-55a50612c0a80333003733d3d6e16f10
+  ror: https://ror.org/01apc5d07
+aliases:
+- name: 中国科学院大学宁波华美医院
+  kind: historical
+  grade: A
+  evidence:
+  - url: https://wsjkw.zj.gov.cn/art/2023/1/9/art_1229123470_59019349.html
+    accessed: '2026-09-06'

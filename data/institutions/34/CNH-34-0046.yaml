@@ -1,0 +1,15 @@
+id: CNH-34-0046
+name: 滁州市第一人民医院
+province: 安徽省
+city: 滁州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000053
+  status: filed
+  cfdi_company_id: 099E8CE5C0A8033310FE8548E6138C39
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-099e8ce5c0a8033310fe8548e6138c39

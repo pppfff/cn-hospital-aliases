@@ -1,0 +1,15 @@
+id: CNH-44-0004
+name: 广州市第一人民医院(广州消化疾病中心、广州医科大学附属市一人民医院、华南理工大学附属第二医院)
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000018
+  status: filed
+  cfdi_company_id: 35387476C0A803333CDE3A5C3188794D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-35387476c0a803333cde3a5c3188794d

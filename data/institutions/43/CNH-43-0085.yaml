@@ -1,0 +1,15 @@
+id: CNH-43-0085
+name: 桃江县人民医院
+province: 湖南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000168
+  status: filed
+  cfdi_company_id: CA26551EC0A8033377E8FB937EE59039
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ca26551ec0a8033377e8fb937ee59039

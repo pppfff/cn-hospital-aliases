@@ -1,0 +1,15 @@
+id: CNH-37-0070
+name: 青岛心血管病医院有限公司
+province: 山东省
+city: 青岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000126
+  status: filed
+  cfdi_company_id: 65C53A9AC0A8033363E7CCF876E0F1DF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-65c53a9ac0a8033363e7ccf876e0f1df

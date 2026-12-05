@@ -1,0 +1,16 @@
+id: CNH-32-0132
+name: 兴化市人民医院
+province: 江苏省
+city: 泰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000096
+  status: filed
+  cfdi_company_id: 281EB25DC0A803334728F8139013B871
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-281eb25dc0a803334728f8139013b871
+  ror: https://ror.org/05ht7qn52

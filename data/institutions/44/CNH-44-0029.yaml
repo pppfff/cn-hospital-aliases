@@ -1,0 +1,16 @@
+id: CNH-44-0029
+name: 汕头大学·香港中文大学联合汕头国际眼科中心
+province: 广东省
+city: 汕头市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000175
+  status: filed
+  cfdi_company_id: FC254AB5C0A80333398C3D47EFAC2E86
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fc254ab5c0a80333398c3d47efac2e86
+  ror: https://ror.org/03f99vf20

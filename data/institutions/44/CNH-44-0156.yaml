@@ -1,0 +1,15 @@
+id: CNH-44-0156
+name: 南方科技大学医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000174
+  status: filed
+  cfdi_company_id: 328AF8CAC0A803331914F729B874F345
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-328af8cac0a803331914f729b874f345

@@ -1,0 +1,15 @@
+id: CNH-13-0067
+name: 河北省第七人民医院
+province: 河北省
+city: 定州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000086
+  status: filed
+  cfdi_company_id: C6091702C0A803332C0A3D2B9BF52A3A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c6091702c0a803332c0a3d2b9bf52a3a

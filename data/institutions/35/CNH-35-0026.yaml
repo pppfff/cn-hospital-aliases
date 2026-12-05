@@ -1,0 +1,15 @@
+id: CNH-35-0026
+name: 厦门市第五医院
+province: 福建省
+city: 厦门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000026
+  status: filed
+  cfdi_company_id: E4716EA0C0A803335D1CB45653D46AF7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e4716ea0c0a803335d1cb45653d46af7

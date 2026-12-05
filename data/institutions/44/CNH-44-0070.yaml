@@ -1,0 +1,53 @@
+id: CNH-44-0070
+name: 广州医科大学附属脑科医院（广州市惠爱医院、广州市精神病医院、广州市脑科医院）
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000785
+  status: filed
+  cfdi_company_id: A80F2247C0A80333027F42DAB0C78035
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a80f2247c0a80333027f42dab0c78035
+  ror: https://ror.org/03k4xgp92
+aliases:
+- name: 广州医科大学附属脑科医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: http://www.gzbrain.cn/
+    accessed: '2026-09-05'
+- name: 广州市惠爱医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.gzbrain.cn/
+    accessed: '2026-09-05'
+- name: 广州市脑科医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.gzbrain.cn/
+    accessed: '2026-09-05'
+- name: 广州医科大学附属精神病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.gzbrain.cn/
+    accessed: '2026-09-05'
+- name: 广州市精神病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.gzbrain.cn/
+    accessed: '2026-09-05'
+- name: 广州市精神卫生中心
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.gzbrain.cn/
+    accessed: '2026-09-05'

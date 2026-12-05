@@ -1,0 +1,16 @@
+id: CNH-33-0105
+name: 温州市第七人民医院
+province: 浙江省
+city: 温州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000110
+  status: filed
+  cfdi_company_id: 56A3E579C0A8033316C03E0005D96BBA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-56a3e579c0a8033316c03e0005d96bba
+  ror: https://ror.org/047hegk60

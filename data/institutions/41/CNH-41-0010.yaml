@@ -1,0 +1,24 @@
+id: CNH-41-0010
+name: 郑州大学第一附属医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000110
+  status: filed
+  cfdi_company_id: 1CDDFB03C0A803332664670577FB4A58
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+english_name: The First Affiliated Hospital of Zhengzhou University
+identifiers:
+  legacy_v04: cnha-cfdi-1cddfb03c0a803332664670577fb4a58
+  ror: https://ror.org/056swr059
+aliases:
+- name: The First Affiliated Hospital of Zhengzhou University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://international.zzu.edu.cn/en/school/detail?cid=3&detail=18&pid=3
+    accessed: '2026-09-05'

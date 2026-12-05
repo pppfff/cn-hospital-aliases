@@ -1,0 +1,16 @@
+id: CNH-44-0027
+name: 汕头大学医学院第二附属医院
+province: 广东省
+city: 汕头市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000146
+  status: filed
+  cfdi_company_id: A67A543CC0A80333715FF1453326CB61
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a67a543cc0a80333715ff1453326cb61
+  ror: https://ror.org/035rs9v13

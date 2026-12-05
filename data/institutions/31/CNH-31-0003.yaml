@@ -1,0 +1,23 @@
+id: CNH-31-0003
+name: 上海市肺科医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000080
+  status: filed
+  cfdi_company_id: 5A8DC1ECC0A803333CA44265C4212218
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: Shanghai Pulmonary Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-5a8dc1ecc0a803333ca44265c4212218
+aliases:
+- name: Shanghai Pulmonary Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://med.tongji.edu.cn/english/HEALTH_CARE/Affiliated_Hospitals1/Shanghai_Pulmonary_Hospital_Affiliated_To_Tongji.htm
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-41-0058
+name: 鹤壁市人民医院
+province: 河南省
+city: 鹤壁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000005
+  status: filed
+  cfdi_company_id: CE62BCDDC0A80333365AB50404D8756C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ce62bcddc0a80333365ab50404d8756c

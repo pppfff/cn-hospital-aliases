@@ -1,0 +1,15 @@
+id: CNH-37-0014
+name: 青岛市市立医院
+province: 山东省
+city: 青岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000154
+  status: filed
+  cfdi_company_id: 71CD9C42C0A803337830E9350EC839D4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-71cd9c42c0a803337830e9350ec839d4

@@ -1,0 +1,29 @@
+id: CNH-34-0050
+name: 安定医院芜湖医院（芜湖市第四人民医院）
+province: 安徽省
+city: 芜湖市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000288
+  status: filed
+  cfdi_company_id: A9FA9D18C0A803332F4D1F107E549C20
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a9fa9d18c0a803332f4d1f107e549c20
+  ror: https://ror.org/00t93jj79
+aliases:
+- name: 芜湖市第四人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'
+- name: 安定医院芜湖医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'

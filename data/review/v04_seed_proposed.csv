@@ -1,0 +1,10 @@
+﻿id,official_name,candidate_alias,kind,suggested_grade,evidence_url,accessed,note,decision
+CNH-11-0033,首都医科大学附属北京儿童医院,北京儿童医院,short_name,A,https://ncrcr.bch.com.cn/Doctors/Main/ExpertTeamIndex/1005,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,
+CNH-11-0033,首都医科大学附属北京儿童医院,北平私立儿童医院,historical,A,https://ncrcr.bch.com.cn/Doctors/Main/ExpertTeamIndex/1005,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,
+CNH-11-0045,北京大学人民医院（北京大学第二临床医学院）,北京中央医院,historical,A,https://www.pkuph.cn/about,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,
+CNH-11-0045,北京大学人民医院（北京大学第二临床医学院）,中央医院,historical,A,https://www.pkuph.cn/Uploads/File/2022/08/17/u62fc978fdbefa.pdf,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,
+CNH-23-0007,哈尔滨医科大学附属肿瘤医院、哈尔滨医科大学附属第三医院、哈尔滨医科大学第三临床医学院、黑龙江省肿瘤医院,哈医大三院,short_name,A,https://hmucancerhospital.hrbmu.edu.cn/yygk/yyjj.htm,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,
+CNH-31-0022,上海交通大学医学院附属瑞金医院,瑞金医院,short_name,A,https://rjvpn2.rjh.com.cn/2018RJPortal/main/yyjs/rjgk/index.shtml,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,
+CNH-31-0022,上海交通大学医学院附属瑞金医院,广慈医院,historical,A,https://rjvpn2.rjh.com.cn/2018RJPortal/main/yyjs/rjgk/index.shtml,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,
+CNH-51-0011,四川大学华西医院（四川省国际医院）,四川大学华西临床医学院,parallel_name,A,https://www.wchscu.cn/public/about/281.html,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,
+CNH-51-0011,四川大学华西医院（四川省国际医院）,华西协合大学医院,historical,A,https://www.wchscu.cn/bnhx.html,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,

@@ -1,0 +1,15 @@
+id: CNH-23-0030
+name: 七台河市人民医院
+province: 黑龙江省
+city: 七台河市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000065
+  status: filed
+  cfdi_company_id: D8E8E5A9C0A8033360C7A6ADC87439DF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d8e8e5a9c0a8033360c7a6adc87439df

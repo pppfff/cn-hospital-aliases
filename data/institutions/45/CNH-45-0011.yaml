@@ -1,0 +1,16 @@
+id: CNH-45-0011
+name: 南宁市第二人民医院
+province: 广西壮族自治区
+city: 南宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000660
+  status: filed
+  cfdi_company_id: D3A7DE8AC0A803332AE265949D8BCA90
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d3a7de8ac0a803332ae265949d8bca90
+  ror: https://ror.org/02qmhct90

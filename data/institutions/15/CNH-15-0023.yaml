@@ -1,0 +1,15 @@
+id: CNH-15-0023
+name: 呼和浩特市第一医院
+province: 内蒙古自治区
+city: 呼和浩特市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000244
+  status: filed
+  cfdi_company_id: C490A270C0A8033324CAE15CECBDB0BC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c490a270c0a8033324cae15cecbdb0bc

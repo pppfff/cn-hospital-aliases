@@ -1,0 +1,15 @@
+id: CNH-14-0039
+name: 陵川县医疗集团
+province: 山西省
+city: 晋城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000180
+  status: filed
+  cfdi_company_id: D6C9D3AFC0A8033360D93290D3E09D1A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d6c9d3afc0a8033360d93290d3e09d1a

@@ -1,0 +1,28 @@
+id: CNH-31-0040
+name: 海军军医大学第一附属医院（上海长海医院）
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000547
+  status: filed
+  cfdi_company_id: 1E77ABBAC0A80333652688DA406BA91E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1e77abbac0a80333652688da406ba91e
+aliases:
+- name: 上海长海医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'
+- name: 海军军医大学第一附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,28 @@
+id: CNH-42-0058
+name: 武汉市第八医院（武汉市肛肠医院）
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000114
+  status: filed
+  cfdi_company_id: 42F6D1CBC0A803331B97BBBEBB5694CE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-42f6d1cbc0a803331b97bbbebb5694ce
+aliases:
+- name: 武汉市肛肠医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'
+- name: 武汉市第八医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'

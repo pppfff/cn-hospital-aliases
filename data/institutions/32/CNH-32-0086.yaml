@@ -1,0 +1,28 @@
+id: CNH-32-0086
+name: 江苏省人民医院宿迁医院（宿迁市第一人民医院）
+province: 江苏省
+city: 宿迁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000156
+  status: filed
+  cfdi_company_id: A17AF128C0A80333587E89E05A594126
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a17af128c0a80333587e89e05a594126
+aliases:
+- name: 宿迁市第一人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'
+- name: 江苏省人民医院宿迁医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'

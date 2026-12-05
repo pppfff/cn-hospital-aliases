@@ -1,0 +1,15 @@
+id: CNH-64-0006
+name: 石嘴山市第二人民医院
+province: 宁夏回族自治区
+city: 石嘴山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000092
+  status: filed
+  cfdi_company_id: CE4C3D80C0A8033311B6478626EE6DC7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ce4c3d80c0a8033311b6478626ee6dc7

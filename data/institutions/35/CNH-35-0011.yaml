@@ -1,0 +1,16 @@
+id: CNH-35-0011
+name: 中国人民解放军联勤保障部队第九〇〇医院
+province: 福建省
+city: 福州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000529
+  status: filed
+  cfdi_company_id: B7135E8EC0A8033334FCF2C79754A182
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b7135e8ec0a8033334fcf2c79754a182
+  ror: https://ror.org/02pqjgd54

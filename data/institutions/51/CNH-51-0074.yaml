@@ -1,0 +1,15 @@
+id: CNH-51-0074
+name: 中江县人民医院
+province: 四川省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000111
+  status: filed
+  cfdi_company_id: F47B7471C0A803333FF8AA7300A6C157
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f47b7471c0a803333ff8aa7300a6c157

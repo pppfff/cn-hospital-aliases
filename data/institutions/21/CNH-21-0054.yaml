@@ -1,0 +1,28 @@
+id: CNH-21-0054
+name: 沈阳医学院附属第二医院（沈阳医学院沈洲医院、沈阳市心血管病研究所）
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000213
+  status: filed
+  cfdi_company_id: F3A7E2F1C0A803331669A8EAC99AC9BE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f3a7e2f1c0a803331669a8eac99ac9be
+aliases:
+- name: 沈阳医学院沈洲医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 沈阳医学院附属第二医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,16 @@
+id: CNH-37-0049
+name: 临沂市人民医院
+province: 山东省
+city: 临沂市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000854
+  status: filed
+  cfdi_company_id: A10466E9C0A803333B937F30E488FED6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a10466e9c0a803333b937f30e488fed6
+  ror: https://ror.org/011r8ce56

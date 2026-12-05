@@ -1,0 +1,28 @@
+id: CNH-44-0120
+name: 佛山市南海区中医院(广东省中西医结合医院)
+province: 广东省
+city: 佛山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000020
+  status: filed
+  cfdi_company_id: 6261782BC0A803330294772054652D86
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6261782bc0a803330294772054652d86
+aliases:
+- name: 广东省中西医结合医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'
+- name: 佛山市南海区中医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'

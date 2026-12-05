@@ -1,0 +1,16 @@
+id: CNH-31-0037
+name: 上海中医药大学附属岳阳中西医结合医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000494
+  status: filed
+  cfdi_company_id: DAF80563C0A803336EAB36C33BEDDC96
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-daf80563c0a803336eab36c33beddc96
+  ror: https://ror.org/03yd12021

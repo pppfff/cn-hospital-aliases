@@ -1,0 +1,15 @@
+id: CNH-41-0144
+name: 郑州市第八人民医院
+province: 河南省
+city: 荥阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000111
+  status: filed
+  cfdi_company_id: 192A1B8EC0A80333007EDC7DA9E43603
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-192a1b8ec0a80333007edc7da9e43603

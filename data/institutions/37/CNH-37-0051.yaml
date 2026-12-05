@@ -1,0 +1,15 @@
+id: CNH-37-0051
+name: 兰陵县人民医院
+province: 山东省
+city: 临沂市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000862
+  status: filed
+  cfdi_company_id: 0D8DF8DAC0A80333036EC3369EE915AF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0d8df8dac0a80333036ec3369ee915af

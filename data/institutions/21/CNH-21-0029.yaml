@@ -1,0 +1,16 @@
+id: CNH-21-0029
+name: 沈阳市第五人民医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000843
+  status: filed
+  cfdi_company_id: B262D5CAC0A803334B7F5FBC89516E15
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b262d5cac0a803334b7f5fbc89516e15
+  ror: https://ror.org/03f3pxe20

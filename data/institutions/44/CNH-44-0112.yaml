@@ -1,0 +1,16 @@
+id: CNH-44-0112
+name: 肇庆市第一人民医院
+province: 广东省
+city: 肇庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000119
+  status: filed
+  cfdi_company_id: 3D130379C0A8033343DCAA51CB377049
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3d130379c0a8033343dcaa51cb377049
+  ror: https://ror.org/04gcfwh66

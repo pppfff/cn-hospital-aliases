@@ -1,0 +1,22 @@
+id: CNH-62-0005
+name: 兰州大学第二医院(第二临床医学院）
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000290
+  status: filed
+  cfdi_company_id: CABAA023C0A8033300C1560EBC08099A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cabaa023c0a8033300c1560ebc08099a
+aliases:
+- name: 兰州大学第二医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'

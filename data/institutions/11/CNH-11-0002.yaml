@@ -1,0 +1,42 @@
+id: CNH-11-0002
+name: 北京肿瘤医院、北京大学肿瘤医院、北京大学肿瘤医院互联网医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000050
+  status: filed
+  cfdi_company_id: 6DBEC404C0A803332F72931BC454EE4E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: Beijing Cancer Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-6dbec404c0a803332f72931bc454ee4e
+  ror: https://ror.org/00nyxxr91
+aliases:
+- name: 北京大学肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'
+- name: 北京肿瘤医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'
+- name: Beijing Cancer Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.bjcancer.org/Html/News/Articles/1000208.html
+    accessed: '2026-09-05'
+- name: Peking University Cancer Hospital
+  kind: english_variant
+  grade: A
+  evidence:
+  - url: https://www.bjcancer.org/Html/News/Articles/1000208.html
+    accessed: '2026-09-05'

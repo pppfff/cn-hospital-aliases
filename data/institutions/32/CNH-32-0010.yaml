@@ -1,0 +1,15 @@
+id: CNH-32-0010
+name: 江阴市人民医院
+province: 江苏省
+city: 无锡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000411
+  status: filed
+  cfdi_company_id: 22F1C30DC0A803335C4A8E25BABAF1B4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-22f1c30dc0a803335c4a8e25babaf1b4

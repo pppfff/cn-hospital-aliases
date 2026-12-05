@@ -1,0 +1,15 @@
+id: CNH-43-0062
+name: 娄底市第一人民医院
+province: 湖南省
+city: 娄底市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000169
+  status: filed
+  cfdi_company_id: 8D151040C0A803330611254CDA344911
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8d151040c0a803330611254cda344911

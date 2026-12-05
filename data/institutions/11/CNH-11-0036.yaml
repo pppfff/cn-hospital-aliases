@@ -1,0 +1,24 @@
+id: CNH-11-0036
+name: 中国医学科学院肿瘤医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000332
+  status: filed
+  cfdi_company_id: 31C61602C0A803336B55426E8E04A4DA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+english_name: Cancer Hospital, Chinese Academy of Medical Sciences
+identifiers:
+  legacy_v04: cnha-cfdi-31c61602c0a803336b55426e8e04a4da
+  ror: https://ror.org/03x937183
+aliases:
+- name: Cancer Hospital, Chinese Academy of Medical Sciences
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.cicams.ac.cn/dzb/navigation/liuxing/zhuan/2108.html
+    accessed: '2026-09-05'

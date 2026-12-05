@@ -1,0 +1,28 @@
+id: CNH-23-0020
+name: 大庆龙南医院（齐齐哈尔医学院第五附属医院）
+province: 黑龙江省
+city: 大庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000042
+  status: filed
+  cfdi_company_id: FD6D7086C0A803336A386E58604852AC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fd6d7086c0a803336a386e58604852ac
+aliases:
+- name: 齐齐哈尔医学院第五附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: 大庆龙南医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'

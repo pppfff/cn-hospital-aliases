@@ -1,0 +1,15 @@
+id: CNH-44-0197
+name: 惠州市第二人民医院(惠州市精神卫生中心、惠州市荣军优抚医院)
+province: 广东省
+city: 惠州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000023
+  status: filed
+  cfdi_company_id: 35622EEDC0A80333232BA941E51C51E4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-35622eedc0a80333232ba941e51c51e4

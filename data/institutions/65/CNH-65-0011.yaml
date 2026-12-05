@@ -1,0 +1,16 @@
+id: CNH-65-0011
+name: 乌鲁木齐市第四人民医院
+province: 新疆维吾尔自治区
+city: 乌鲁木齐市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000409
+  status: filed
+  cfdi_company_id: FA77D1DEC0A8033306984EBD806C1603
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fa77d1dec0a8033306984ebd806c1603
+  ror: https://ror.org/00gmbx398

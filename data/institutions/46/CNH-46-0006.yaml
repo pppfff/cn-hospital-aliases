@@ -1,0 +1,16 @@
+id: CNH-46-0006
+name: 海口市人民医院
+province: 海南省
+city: 海口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000464
+  status: filed
+  cfdi_company_id: D67E6DFEC0A80333728934BFCD7F4627
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d67e6dfec0a80333728934bfcd7f4627
+  ror: https://ror.org/00ha5jx35

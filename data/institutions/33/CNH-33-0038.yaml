@@ -1,0 +1,16 @@
+id: CNH-33-0038
+name: 瑞安市人民医院
+province: 浙江省
+city: 瑞安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000706
+  status: filed
+  cfdi_company_id: D6EF24AAC0A8033338DC6EAE29C3581B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d6ef24aac0a8033338dc6eae29c3581b
+  ror: https://ror.org/011b9vp56

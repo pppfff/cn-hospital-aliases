@@ -1,0 +1,16 @@
+id: CNH-21-0011
+name: 大连医科大学附属第一医院
+province: 辽宁省
+city: 大连市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000286
+  status: filed
+  cfdi_company_id: 4A7F74E8C0A8033314A7AADF1C8AA2B7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4a7f74e8c0a8033314a7aadf1c8aa2b7
+  ror: https://ror.org/055w74b96

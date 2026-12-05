@@ -1,0 +1,16 @@
+id: CNH-33-0037
+name: 浙江省立同德医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000691
+  status: filed
+  cfdi_company_id: A110CA6FC0A8033361D8961082E5E19E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a110ca6fc0a8033361d8961082e5e19e
+  ror: https://ror.org/00trnhw76

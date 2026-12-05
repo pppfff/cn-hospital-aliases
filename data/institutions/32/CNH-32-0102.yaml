@@ -1,0 +1,15 @@
+id: CNH-32-0102
+name: 连云港市妇幼保健院
+province: 江苏省
+city: 连云港市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000156
+  status: filed
+  cfdi_company_id: 1CB7708BC0A803336AAD451092C9832D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1cb7708bc0a803336aad451092c9832d

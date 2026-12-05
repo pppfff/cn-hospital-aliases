@@ -1,0 +1,15 @@
+id: CNH-11-0012
+name: 首都医科大学附属北京妇产医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000121
+  status: filed
+  cfdi_company_id: FF582143C0A80333083B410E9B58DD98
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ff582143c0a80333083b410e9b58dd98

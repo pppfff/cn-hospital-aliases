@@ -1,0 +1,15 @@
+id: CNH-31-0048
+name: 上海市浦东新区周浦医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000736
+  status: filed
+  cfdi_company_id: EE9960C6C0A8033365B2A370FEC2E7CC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ee9960c6c0a8033365b2a370fec2e7cc

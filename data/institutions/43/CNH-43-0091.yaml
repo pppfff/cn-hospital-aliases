@@ -1,0 +1,15 @@
+id: CNH-43-0091
+name: 隆回县人民医院药物临床试验机构
+province: 湖南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000024
+  status: filed
+  cfdi_company_id: EC29A151C0A8033308EA4E39BB0BA760
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ec29a151c0a8033308ea4e39bb0ba760

@@ -1,0 +1,30 @@
+id: CNH-31-0010
+name: 复旦大学附属肿瘤医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000084
+  status: filed
+  cfdi_company_id: BAF67B59C0A8033336A1A7228617E8B5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+english_name: Fudan University Shanghai Cancer Center
+identifiers:
+  legacy_v04: cnha-cfdi-baf67b59c0a8033336a1a7228617e8b5
+  ror: https://ror.org/00my25942
+aliases:
+- name: FUSCC
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://www.shca.org.cn/english/channel/index/1108.shtml
+    accessed: '2026-09-05'
+- name: Fudan University Shanghai Cancer Center
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.shca.org.cn/english/channel/index/1108.shtml
+    accessed: '2026-09-05'

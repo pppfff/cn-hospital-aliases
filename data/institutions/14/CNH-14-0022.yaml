@@ -1,0 +1,15 @@
+id: CNH-14-0022
+name: 太原钢铁（集团）有限公司总医院
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000837
+  status: filed
+  cfdi_company_id: E51F2DF9C0A80333065E1FE5129C743F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e51f2df9c0a80333065e1fe5129c743f

@@ -1,0 +1,15 @@
+id: CNH-45-0037
+name: 广西科技大学第二附属医院药物临床试验管理机构
+province: 广西壮族自治区
+city: 柳州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000096
+  status: filed
+  cfdi_company_id: 0AA694B0C0A803337D853EC0D064A0D5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0aa694b0c0a803337d853ec0d064a0d5

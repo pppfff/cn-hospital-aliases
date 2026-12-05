@@ -1,0 +1,29 @@
+id: CNH-41-0025
+name: 河南省精神病医院
+province: 河南省
+city: 新乡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000284
+  status: filed
+  cfdi_company_id: 370CBC66C0A80333260EA7D898E52DDF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-370cbc66c0a80333260ea7d898e52ddf
+  ror: https://ror.org/015qzwq73
+aliases:
+- name: 河南医药大学第二附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.hnjsby.cn/
+    accessed: '2026-09-05'
+- name: 河南省精神卫生中心
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.hnjsby.cn/
+    accessed: '2026-09-05'

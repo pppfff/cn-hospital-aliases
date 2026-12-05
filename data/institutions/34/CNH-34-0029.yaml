@@ -1,0 +1,15 @@
+id: CNH-34-0029
+name: '皖北煤电集团总医院 '
+province: 安徽省
+city: 宿州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000004
+  status: filed
+  cfdi_company_id: C0879D91C0A8033349D134BC53D95CB4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c0879d91c0a8033349d134bc53d95cb4

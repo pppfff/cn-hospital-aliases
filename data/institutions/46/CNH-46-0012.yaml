@@ -1,0 +1,15 @@
+id: CNH-46-0012
+name: 海南博鳌超级医院有限公司                                                                                                                                 博鳌超级医院
+province: 海南省
+city: 琼海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000168
+  status: filed
+  cfdi_company_id: 67A8B760C0A8033377DF23D2341DB10A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-67a8b760c0a8033377df23d2341db10a

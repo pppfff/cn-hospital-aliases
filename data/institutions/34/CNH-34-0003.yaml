@@ -1,0 +1,28 @@
+id: CNH-34-0003
+name: 皖南医学院第一附属医院（皖南医学院弋矶山医院）
+province: 安徽省
+city: 芜湖市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000013
+  status: filed
+  cfdi_company_id: AF304A43C0A803336D95C5129CED9C63
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-af304a43c0a803336d95c5129ced9c63
+aliases:
+- name: 皖南医学院弋矶山医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'
+- name: 皖南医学院第一附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'

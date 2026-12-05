@@ -1,0 +1,15 @@
+id: CNH-23-0028
+name: 中国人民解放军联勤保障部队第九六二医院
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000262
+  status: filed
+  cfdi_company_id: A16872D0C0A8033316DA6415D0D1541A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a16872d0c0a8033316da6415d0d1541a

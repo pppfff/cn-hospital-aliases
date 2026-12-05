@@ -1,0 +1,15 @@
+id: CNH-21-0061
+name: 抚顺市中心医院(抚顺市临床检验中心、抚顺市急救中心)
+province: 辽宁省
+city: 抚顺市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000275
+  status: filed
+  cfdi_company_id: 062BDB4DC0A8033379C07027F5AC65AF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-062bdb4dc0a8033379c07027f5ac65af

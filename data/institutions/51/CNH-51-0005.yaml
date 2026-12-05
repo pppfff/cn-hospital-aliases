@@ -1,0 +1,15 @@
+id: CNH-51-0005
+name: 宣汉县人民医院
+province: 四川省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000061
+  status: filed
+  cfdi_company_id: 148E6748C0A803337277FDFB7112ECE2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-148e6748c0a803337277fdfb7112ece2

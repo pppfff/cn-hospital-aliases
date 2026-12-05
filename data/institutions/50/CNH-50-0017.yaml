@@ -1,0 +1,15 @@
+id: CNH-50-0017
+name: 重庆市江津区中心医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000391
+  status: filed
+  cfdi_company_id: B25AFF77C0A8033370EA47A8773E6E80
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b25aff77c0a8033370ea47a8773e6e80

@@ -1,0 +1,24 @@
+id: CNH-31-0032
+name: 复旦大学附属妇产科医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000435
+  status: filed
+  cfdi_company_id: 87425D16C0A803332CF760B3931ED20B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+english_name: Obstetrics & Gynecology Hospital of Fudan University
+identifiers:
+  legacy_v04: cnha-cfdi-87425d16c0a803332cf760b3931ed20b
+  ror: https://ror.org/04rhdtb47
+aliases:
+- name: Obstetrics & Gynecology Hospital of Fudan University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://shmc.fudan.edu.cn/eng/2094/list.htm
+    accessed: '2026-09-05'

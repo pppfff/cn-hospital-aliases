@@ -1,0 +1,16 @@
+id: CNH-51-0038
+name: 成都市公共卫生临床医疗中心
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000702
+  status: filed
+  cfdi_company_id: B7B8A9FDC0A803337CED25C6E678B6B6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b7b8a9fdc0a803337ced25c6e678b6b6
+  ror: https://ror.org/046m3e234

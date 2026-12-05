@@ -1,0 +1,23 @@
+id: CNH-31-0026
+name: 上海市第五人民医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000301
+  status: filed
+  cfdi_company_id: E4F2DCB1C0A803332837390648431ED7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+english_name: Shanghai Fifth People's Hospital, Fudan University
+identifiers:
+  legacy_v04: cnha-cfdi-e4f2dcb1c0a803332837390648431ed7
+aliases:
+- name: Shanghai Fifth People's Hospital, Fudan University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://shmc.fudan.edu.cn/eng/2094/list.htm
+    accessed: '2026-09-05'

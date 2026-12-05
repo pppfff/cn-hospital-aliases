@@ -1,0 +1,15 @@
+id: CNH-13-0021
+name: 秦皇岛市第一医院
+province: 河北省
+city: 秦皇岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000421
+  status: filed
+  cfdi_company_id: 3F57E9AAC0A80333058C980A924354CA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3f57e9aac0a80333058c980a924354ca

@@ -1,0 +1,29 @@
+id: CNH-44-0001
+name: 广东省中医院（广州中医药大学第二附属医院）
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000008
+  status: filed
+  cfdi_company_id: EA0D4158C0A8033303DB75E4C5AA1975
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ea0d4158c0a8033303db75e4c5aa1975
+  ror: https://ror.org/01gb3y148
+aliases:
+- name: 广州中医药大学第二附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'
+- name: 广东省中医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'

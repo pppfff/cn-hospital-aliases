@@ -1,0 +1,15 @@
+id: CNH-34-0021
+name: 安徽省疾病预防控制中心（省预防医学科学院、省血吸虫病防治研究所）
+province: 安徽省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000980
+  status: filed
+  cfdi_company_id: 82480A76C0A8033370BE380B204069A7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-82480a76c0a8033370be380b204069a7

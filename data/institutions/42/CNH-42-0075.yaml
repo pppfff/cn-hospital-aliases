@@ -1,0 +1,16 @@
+id: CNH-42-0075
+name: 国药葛洲坝中心医院
+province: 湖北省
+city: 宜昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000168
+  status: filed
+  cfdi_company_id: 38923137C0A803331B14A852300FCB00
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-38923137c0a803331b14a852300fcb00
+  ror: https://ror.org/0027z3756

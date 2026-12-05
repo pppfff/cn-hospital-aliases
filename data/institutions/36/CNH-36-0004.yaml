@@ -1,0 +1,29 @@
+id: CNH-36-0004
+name: 江西省胸科医院(江西省第三人民医院）
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000005
+  status: filed
+  cfdi_company_id: BA79120BC0A80333310EB36509B47B8C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ba79120bc0a80333310eb36509b47b8c
+  ror: https://ror.org/02895kk89
+aliases:
+- name: 江西省第三人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'
+- name: 江西省胸科医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'

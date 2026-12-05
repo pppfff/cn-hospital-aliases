@@ -1,0 +1,15 @@
+id: CNH-32-0128
+name: 无锡市新吴区新瑞医院
+province: 江苏省
+city: 无锡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000057
+  status: filed
+  cfdi_company_id: 130D52E3C0A80333483AC95146D334ED
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-130d52e3c0a80333483ac95146d334ed

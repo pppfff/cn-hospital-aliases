@@ -1,0 +1,16 @@
+id: CNH-31-0049
+name: 上海市浦东新区公利医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000737
+  status: filed
+  cfdi_company_id: A1420D41C0A803334698912873FD2624
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a1420d41c0a803334698912873fd2624
+  ror: https://ror.org/04v5gcw55

@@ -1,0 +1,15 @@
+id: CNH-15-0007
+name: 内蒙古包钢医院
+province: 内蒙古自治区
+city: 包头市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000414
+  status: filed
+  cfdi_company_id: DF5A9033C0A803330726266374B0B136
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-df5a9033c0a803330726266374b0b136

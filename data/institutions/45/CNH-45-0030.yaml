@@ -1,0 +1,15 @@
+id: CNH-45-0030
+name: 柳州市柳铁中心医院
+province: 广西壮族自治区
+city: 柳州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000128
+  status: filed
+  cfdi_company_id: C64AD1F2C0A80333346DBB4F2314C65B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c64ad1f2c0a80333346dbb4f2314c65b

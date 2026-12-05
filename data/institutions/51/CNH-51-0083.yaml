@@ -1,0 +1,16 @@
+id: CNH-51-0083
+name: 成都市新都区人民医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000136
+  status: filed
+  cfdi_company_id: B6F8A320C0A803336C1B10E9C1EB907D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b6f8a320c0a803336c1b10e9c1eb907d
+  ror: https://ror.org/05b035a98

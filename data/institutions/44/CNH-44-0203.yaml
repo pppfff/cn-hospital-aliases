@@ -1,0 +1,16 @@
+id: CNH-44-0203
+name: 和祐医院
+province: 广东省
+city: 佛山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000099
+  status: filed
+  cfdi_company_id: 1DF23858C0A803334F4955E760BE953F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1df23858c0a803334f4955e760be953f
+  ror: https://ror.org/03s5kvf41

@@ -1,0 +1,15 @@
+id: CNH-33-0064
+name: 长兴县中医院
+province: 浙江省
+city: 湖州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000121
+  status: filed
+  cfdi_company_id: B2875C67C0A803332073BB678509F738
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b2875c67c0a803332073bb678509f738

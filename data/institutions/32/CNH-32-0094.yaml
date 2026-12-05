@@ -1,0 +1,15 @@
+id: CNH-32-0094
+name: 苏州市中西医结合医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000015
+  status: filed
+  cfdi_company_id: 40E0D7FEC0A8033372015AC9FFD1BEA2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-40e0d7fec0a8033372015ac9ffd1bea2

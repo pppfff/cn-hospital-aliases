@@ -1,0 +1,15 @@
+id: CNH-14-0049
+name: 平遥县中医院 平遥县第二人民医院
+province: 山西省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000076
+  status: filed
+  cfdi_company_id: 90761397C0A803336C174F57E0415886
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-90761397c0a803336c174f57e0415886

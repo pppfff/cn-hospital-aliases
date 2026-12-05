@@ -1,0 +1,15 @@
+id: CNH-50-0004
+name: 重庆市南川区人民医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000079
+  status: filed
+  cfdi_company_id: BA132829C0A8033367CB94F68C143AE8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ba132829c0a8033367cb94f68c143ae8

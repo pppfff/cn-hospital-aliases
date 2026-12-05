@@ -1,0 +1,23 @@
+id: CNH-31-0047
+name: 上海交通大学医学院附属上海儿童医学中心
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000636
+  status: filed
+  cfdi_company_id: 44259FD7C0A80333772E83DCFCA7E60F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-44259fd7c0a80333772e83dcfca7e60f
+  ror: https://ror.org/00cd9s024
+aliases:
+- name: 上海儿童医学中心
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://www.shsmu.edu.cn/qnxzforum/info/1294/1565.htm
+    accessed: '2026-09-05'

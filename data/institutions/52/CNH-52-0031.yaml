@@ -1,0 +1,15 @@
+id: CNH-52-0031
+name: 上海交通大学医学院附属上海儿童医学中心贵州医院
+province: 贵州省
+city: 贵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000171
+  status: filed
+  cfdi_company_id: 5BB7A5C6C0A803333ABA34C6E9593DFA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5bb7a5c6c0a803333aba34c6e9593dfa

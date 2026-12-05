@@ -1,0 +1,15 @@
+id: CNH-51-0010
+name: 四川省医学科学院·四川省人民医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000134
+  status: filed
+  cfdi_company_id: 991B352DC0A803332D6D61A59AAD2FCE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-991b352dc0a803332d6d61a59aad2fce

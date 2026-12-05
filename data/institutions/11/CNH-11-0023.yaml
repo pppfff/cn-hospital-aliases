@@ -1,0 +1,15 @@
+id: CNH-11-0023
+name: 应急总医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000244
+  status: filed
+  cfdi_company_id: 140A1C93C0A803334121D8BA8FFA768B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-140a1c93c0a803334121d8ba8ffa768b

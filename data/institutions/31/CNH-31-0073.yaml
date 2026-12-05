@@ -1,0 +1,15 @@
+id: CNH-31-0073
+name: 上海市杨浦区精神卫生中心
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000289
+  status: filed
+  cfdi_company_id: 4FD6916FC0A8033364FA21FEA16F4642
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4fd6916fc0a8033364fa21fea16f4642

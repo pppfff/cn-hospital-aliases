@@ -1,0 +1,15 @@
+id: CNH-13-0035
+name: 唐山市人民医院
+province: 河北省
+city: 唐山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000892
+  status: filed
+  cfdi_company_id: D990717EC0A80333084A7207A48EC4DE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d990717ec0a80333084a7207a48ec4de

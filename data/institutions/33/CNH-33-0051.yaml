@@ -1,0 +1,28 @@
+id: CNH-33-0051
+name: 浙江中医药大学附属第二医院（浙江省新华医院）
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000885
+  status: filed
+  cfdi_company_id: F52E7D0EC0A8033334676FCA415AF93A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f52e7d0ec0a8033334676fca415af93a
+aliases:
+- name: 浙江省新华医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: 浙江中医药大学附属第二医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'

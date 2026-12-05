@@ -1,0 +1,15 @@
+id: CNH-41-0045
+name: 河南大学淮河医院
+province: 河南省
+city: 开封市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000752
+  status: filed
+  cfdi_company_id: 593EC894C0A803336B62E965239635FB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-593ec894c0a803336b62e965239635fb

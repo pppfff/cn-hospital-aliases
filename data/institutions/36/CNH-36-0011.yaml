@@ -1,0 +1,15 @@
+id: CNH-36-0011
+name: 九江市中医医院
+province: 江西省
+city: 九江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000174
+  status: filed
+  cfdi_company_id: F91623DEC0A80333429D072FF6F0F7ED
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f91623dec0a80333429d072ff6f0f7ed

@@ -1,0 +1,15 @@
+id: CNH-51-0004
+name: 德阳市人民医院
+province: 四川省
+city: 德阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000091
+  status: filed
+  cfdi_company_id: F4E0D85DC0A8033312C2C0D42283D07C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f4e0d85dc0a8033312c2c0d42283d07c

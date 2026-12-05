@@ -1,0 +1,15 @@
+id: CNH-44-0015
+name: 湛江中心人民医院
+province: 广东省
+city: 湛江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000066
+  status: filed
+  cfdi_company_id: B09654D3C0A8033378817C2361DF6111
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b09654d3c0a8033378817c2361df6111

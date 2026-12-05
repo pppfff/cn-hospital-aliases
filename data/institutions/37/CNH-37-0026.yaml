@@ -1,0 +1,15 @@
+id: CNH-37-0026
+name: 泰安市中医医院
+province: 山东省
+city: 泰安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000493
+  status: filed
+  cfdi_company_id: D87420AFC0A803331673E487EE2B793C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d87420afc0a803331673e487ee2b793c

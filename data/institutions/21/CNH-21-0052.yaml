@@ -1,0 +1,15 @@
+id: CNH-21-0052
+name: 阜新市人民医院（阜新市妇女儿童医疗中心）
+province: 辽宁省
+city: 阜新市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000251
+  status: filed
+  cfdi_company_id: B5E6C3B5C0A803331FF92E676EAC9D8F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b5e6c3b5c0a803331ff92e676eac9d8f

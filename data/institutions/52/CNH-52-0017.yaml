@@ -1,0 +1,15 @@
+id: CNH-52-0017
+name: 贵州省第二人民医院
+province: 贵州省
+city: 贵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000030
+  status: filed
+  cfdi_company_id: BB2B08D0C0A803332E7DEA9098937DF7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bb2b08d0c0a803332e7dea9098937df7

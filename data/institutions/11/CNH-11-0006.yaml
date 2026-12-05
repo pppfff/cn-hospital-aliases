@@ -1,0 +1,15 @@
+id: CNH-11-0006
+name: 中国人民解放军总医院第五医学中心
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000010
+  status: filed
+  cfdi_company_id: 935E0A0CC0A8033348C4ACE3714C39D3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-935e0a0cc0a8033348c4ace3714c39d3

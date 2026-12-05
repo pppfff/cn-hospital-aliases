@@ -1,45 +1,33 @@
-# Contributing hospital names
+# 贡献指南
 
-## Acceptance rules
+欢迎中国临床试验同行共同维护这份医院别名数据库！
 
-1. Prefer a current official hospital, health commission, university, or
-   government source.
-2. Use one CFDI filing company ID per official identity. Preserve the literal
-   filing name and filing number; do not invent identities from reported names.
-3. Never merge separate filings, campuses or managed hospitals on name similarity
-   or affiliation alone. A split label in a filing requires explicit review.
-4. Classify every alternate name and provide its own source URL.
-5. Use `historical_name` for documented former names. Populate validity dates
-   only to the precision supported; approval dates need not be effective dates.
-6. Do not infer an alias only by shortening words. Unsourced abbreviations are
-   not accepted as verified data.
-7. If one alias legitimately refers to multiple hospitals, keep both mappings;
-   the validator will report a warning and the resolver will return candidates.
+## 方式一：网页表单（无需 GitHub 账号）
 
-## Alias kinds
+直接访问在线服务的 **「建议别名 / 报错」** 页面填写表单，系统会自动在本仓库创建结构化 Issue。
 
-- `official_variant`: another current formal rendering of the hospital name.
-- `common_short_name`: a short name explicitly used by an authoritative source.
-- `parallel_name`: a source-confirmed second hospital name for the same filing anchor.
-- `historical_name`: a documented former name; predecessor mergers need separate review.
-- `english_name`: an English rendering from an authoritative source.
+## 方式二：GitHub Issue Form（推荐）
 
-## Checklist
+- 新增简称、院区、曾用名或英文名：使用 [建议新增医院别名](https://github.com/pppfff/cn-hospital-aliases/issues/new?template=alias.yml) 模板。
+- 报告指错、重名或拆分问题：使用 [数据报错](https://github.com/pppfff/cn-hospital-aliases/issues/new?template=correction.yml) 模板。
+
+维护者核实并打上 `approved` 标签后，GitHub Actions 会自动生成 PR 并完成校验与发版。
+
+## 方式三：直接提交 Pull Request
+
+1. 找到目标机构文件 `data/institutions/<省码>/<ID>.yaml`。
+2. 在 `aliases` 下追加条目（字段规则见 [docs/schema.md](docs/schema.md) 与 [docs/policy.md](docs/policy.md)）：
+   - **A 级 / B 级**：必须提供可访问的 `evidence` URL 与 `accessed` 日期。
+   - **C 级**：仅提交口语简称时可先标 `status: proposed`，或由维护者在 PR 中确认并填写 `reviewed_by`、`reviewed_at`。
+3. 本地运行校验与测试：
 
 ```bash
-python -m pip install -e .
-PYTHONPATH=src python scripts/build_official_aliases.py
-PYTHONPATH=src python scripts/check_official_aliases.py
-python -m unittest discover -s tests -v
-PYTHONPATH=src python -m cn_hospital_aliases validate
+python -m venv .venv
+.venv/bin/pip install -e ".[dev]"
+.venv/bin/python tools/validate.py
+.venv/bin/python tools/build.py
+.venv/bin/pytest -q
+.venv/bin/ruff check .
 ```
 
-Review every new collision warning. A collision may be valid, but it must not be
-silently converted into a single match.
-
-Add reviewed aliases to the appropriate `data/curated/*reviews.json` file, with
-the exact existing `hospital_id`, per-name `source_url`, `accessed_at`, `kind`,
-and a review scope. Do not edit generated package JSONL or CSV outputs by hand.
-Leave `official_review_completed` false for partial name reviews. Preserve the
-frozen trial-site baseline. Do not include downloaded webpages, credentials,
-patient information or contact-person records in a contribution.
+> 若新增别名造成跨机构同名（如“协和医院”），`validate.py` 会报错提示；请确认该同名确实合法后再在 `data/known_ambiguities.yaml` 中登记。

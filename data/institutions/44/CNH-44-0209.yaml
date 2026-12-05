@@ -1,0 +1,16 @@
+id: CNH-44-0209
+name: 中山市第二人民医院
+province: 广东省
+city: 中山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000165
+  status: filed
+  cfdi_company_id: 1CFBFAC5C0A8033324D864D23361F2EB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1cfbfac5c0a8033324d864d23361f2eb
+  ror: https://ror.org/01abmka80

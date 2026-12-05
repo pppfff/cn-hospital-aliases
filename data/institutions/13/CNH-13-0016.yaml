@@ -1,0 +1,15 @@
+id: CNH-13-0016
+name: 河北工程大学附属医院
+province: 河北省
+city: 邯郸市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000339
+  status: filed
+  cfdi_company_id: 172D5F99C0A8033318C60F77DF51A4FC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-172d5f99c0a8033318c60f77df51a4fc

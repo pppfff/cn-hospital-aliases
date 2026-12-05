@@ -1,0 +1,28 @@
+id: CNH-23-0036
+name: 黑龙江中医药大学附属第二医院哈南分院（黑龙江省老年医院）
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000192
+  status: filed
+  cfdi_company_id: BB5152FBC0A803330FD0C4E5C64EC6DE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bb5152fbc0a803330fd0c4e5c64ec6de
+aliases:
+- name: 黑龙江省老年医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'
+- name: 黑龙江中医药大学附属第二医院哈南分院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'

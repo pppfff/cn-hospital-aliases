@@ -1,0 +1,15 @@
+id: CNH-21-0053
+name: 盘锦市中心医院药物临床试验机构
+province: 辽宁省
+city: 盘锦市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000154
+  status: filed
+  cfdi_company_id: 502A1B4DC0A80333160C878B2F624BE3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-502a1b4dc0a80333160c878b2f624be3

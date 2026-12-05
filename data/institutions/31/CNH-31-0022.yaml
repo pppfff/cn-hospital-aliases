@@ -1,0 +1,43 @@
+id: CNH-31-0022
+name: 上海交通大学医学院附属瑞金医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000252
+  status: filed
+  cfdi_company_id: 49AF8E67C0A803336507A7BB3F8DB7BC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+english_name: Ruijin Hospital, Shanghai Jiao Tong University School of Medicine
+identifiers:
+  legacy_v04: cnha-cfdi-49af8e67c0a803336507a7bb3f8db7bc
+  legacy_project_id: cnha-310101-ruijin
+  ror: https://ror.org/01hv94n30
+aliases:
+- name: Ruijin Hospital, Shanghai Jiao Tong University School of Medicine
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.shsmu.edu.cn/qnxzforum/info/1108/1217.htm
+    accessed: '2026-09-05'
+- name: 瑞金医院
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://rjvpn2.rjh.com.cn/2018RJPortal/main/yyjs/rjgk/index.shtml
+    accessed: '2026-09-04'
+  status: proposed
+  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation
+- name: 广慈医院
+  kind: historical
+  grade: A
+  valid_from: '1907'
+  valid_to: '1972'
+  evidence:
+  - url: https://rjvpn2.rjh.com.cn/2018RJPortal/main/yyjs/rjgk/index.shtml
+    accessed: '2026-09-04'
+  status: proposed
+  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation

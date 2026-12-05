@@ -1,0 +1,15 @@
+id: CNH-36-0066
+name: 于都县人民医院
+province: 江西省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000072
+  status: filed
+  cfdi_company_id: 6F1A1B27C0A8033376AFD03D0494B65C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6f1a1b27c0a8033376afd03d0494b65c

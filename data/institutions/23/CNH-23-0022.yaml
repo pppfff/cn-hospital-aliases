@@ -1,0 +1,15 @@
+id: CNH-23-0022
+name: 黑龙江省第二医院（黑龙江省中毒抢救治疗中心、黑龙江省劳动卫生职业病研究院）
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000176
+  status: filed
+  cfdi_company_id: 934D7F89C0A803334D4CBD108B962C5F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-934d7f89c0a803334d4cbd108b962c5f

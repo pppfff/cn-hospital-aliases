@@ -1,0 +1,15 @@
+id: CNH-51-0075
+name: 成都市新津区人民医院（成都市新津区急救指挥分中心）
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000118
+  status: filed
+  cfdi_company_id: FD779D5AC0A803334FBC5C7C46A2D652
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fd779d5ac0a803334fbc5c7c46a2d652

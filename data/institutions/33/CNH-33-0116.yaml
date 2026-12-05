@@ -1,0 +1,15 @@
+id: CNH-33-0116
+name: 金华市第二医院
+province: 浙江省
+city: 金华市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000102
+  status: filed
+  cfdi_company_id: A81B29DAC0A803334B24576EF9C4E2B7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a81b29dac0a803334b24576ef9c4e2b7

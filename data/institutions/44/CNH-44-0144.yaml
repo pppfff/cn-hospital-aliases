@@ -1,0 +1,16 @@
+id: CNH-44-0144
+name: 潮州市中心医院
+province: 广东省
+city: 潮州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000015
+  status: filed
+  cfdi_company_id: 331E7C69C0A80333533C39FCF2E67D09
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-331e7c69c0a80333533c39fcf2e67d09
+  ror: https://ror.org/03rzkxc19

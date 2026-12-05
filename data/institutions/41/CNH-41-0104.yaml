@@ -1,0 +1,15 @@
+id: CNH-41-0104
+name: 武陟县中医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000173
+  status: filed
+  cfdi_company_id: DA8D2356C0A8033374F134F664A4A4D0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-da8d2356c0a8033374f134f664a4a4d0

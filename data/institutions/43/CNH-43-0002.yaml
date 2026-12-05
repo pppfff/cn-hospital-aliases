@@ -1,0 +1,23 @@
+id: CNH-43-0002
+name: 中南大学湘雅三医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000052
+  status: filed
+  cfdi_company_id: D11EA41FC0A80333619244F678FCB2B4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+english_name: Third Xiangya Hospital of Central South University
+identifiers:
+  legacy_v04: cnha-cfdi-d11ea41fc0a80333619244f678fcb2b4
+aliases:
+- name: Third Xiangya Hospital of Central South University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://xysm.csu.edu.cn/EN/Hospitals.htm
+    accessed: '2026-09-05'

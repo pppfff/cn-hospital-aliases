@@ -1,0 +1,29 @@
+id: CNH-50-0026
+name: 重庆大学附属涪陵医院（重庆市涪陵中心医院）
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000634
+  status: filed
+  cfdi_company_id: 3C6CA040C0A803335FE74D0963AC8B40
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3c6ca040c0a803335fe74d0963ac8b40
+  ror: https://ror.org/03d4twy92
+aliases:
+- name: 重庆市涪陵中心医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'
+- name: 重庆大学附属涪陵医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'

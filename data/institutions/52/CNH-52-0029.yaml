@@ -1,0 +1,15 @@
+id: CNH-52-0029
+name: 黔南布依族苗族自治州人民医院
+province: 贵州省
+city: 都匀市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000077
+  status: filed
+  cfdi_company_id: 3E9A3147C0A8033357653F733C0B3F36
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3e9a3147c0a8033357653f733c0b3f36

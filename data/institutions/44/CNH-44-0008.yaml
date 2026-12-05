@@ -1,0 +1,24 @@
+id: CNH-44-0008
+name: 中山大学附属第一医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000093
+  status: filed
+  cfdi_company_id: 3CE595D2C0A803333ACC798DA7CF0C71
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: The First Affiliated Hospital, Sun Yat-sen University
+identifiers:
+  legacy_v04: cnha-cfdi-3ce595d2c0a803333acc798da7cf0c71
+  ror: https://ror.org/037p24858
+aliases:
+- name: The First Affiliated Hospital, Sun Yat-sen University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
+    accessed: '2026-09-05'

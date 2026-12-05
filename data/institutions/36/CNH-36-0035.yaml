@@ -1,0 +1,15 @@
+id: CNH-36-0035
+name: 景德镇市第二人民医院
+province: 江西省
+city: 景德镇市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000124
+  status: filed
+  cfdi_company_id: 4128BE0FC0A80333313CB54FDC1FD0AA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4128be0fc0a80333313cb54fdc1fd0aa

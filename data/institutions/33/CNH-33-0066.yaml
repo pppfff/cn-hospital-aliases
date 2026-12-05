@@ -1,0 +1,16 @@
+id: CNH-33-0066
+name: 杭州市萧山区第一人民医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000013
+  status: filed
+  cfdi_company_id: D4B86629C0A803336E995356CD7958FA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d4b86629c0a803336e995356cd7958fa
+  ror: https://ror.org/05m7fas76

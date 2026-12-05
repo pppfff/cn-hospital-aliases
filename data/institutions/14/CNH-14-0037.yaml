@@ -1,0 +1,15 @@
+id: CNH-14-0037
+name: 长治市中医医院
+province: 山西省
+city: 长治市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000107
+  status: filed
+  cfdi_company_id: 3CAFE469C0A803333311711CDD97AC0A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3cafe469c0a803333311711cdd97ac0a

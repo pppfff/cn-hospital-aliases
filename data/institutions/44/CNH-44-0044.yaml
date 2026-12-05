@@ -1,0 +1,15 @@
+id: CNH-44-0044
+name: 中山大学附属第三医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000309
+  status: filed
+  cfdi_company_id: 3693E4A0C0A803332F9D0A2424FF0499
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3693e4a0c0a803332f9d0a2424ff0499

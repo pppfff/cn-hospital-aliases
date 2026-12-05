@@ -1,0 +1,29 @@
+id: CNH-36-0058
+name: 九江市妇幼保健院（九江市儿童医院、九江市妇幼保健计划生育服务中心）
+province: 江西省
+city: 九江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000042
+  status: filed
+  cfdi_company_id: 08A768BDC0A80333736F1B44BD8017DF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-08a768bdc0a80333736f1b44bd8017df
+  ror: https://ror.org/04knktv12
+aliases:
+- name: 九江市儿童医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 九江市妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

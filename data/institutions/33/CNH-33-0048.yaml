@@ -1,0 +1,15 @@
+id: CNH-33-0048
+name: 杭州市中医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000865
+  status: filed
+  cfdi_company_id: 38CD52C3C0A803333A1C4EEC003258F7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-38cd52c3c0a803333a1c4eec003258f7

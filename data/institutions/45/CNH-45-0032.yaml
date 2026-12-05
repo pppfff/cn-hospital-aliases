@@ -1,0 +1,15 @@
+id: CNH-45-0032
+name: 广西科技大学第一附属医院药物临床试验机构
+province: 广西壮族自治区
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000023
+  status: filed
+  cfdi_company_id: DF7601A3C0A8033322085F95BB51CEAE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-df7601a3c0a8033322085f95bb51ceae

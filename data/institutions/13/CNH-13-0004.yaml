@@ -1,0 +1,15 @@
+id: CNH-13-0004
+name: 河北省疾病预防控制中心
+province: 河北省
+city: 石家庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000027
+  status: filed
+  cfdi_company_id: 8772BAB7C0A803331AD0F80BD3EA0B8F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8772bab7c0a803331ad0f80bd3ea0b8f

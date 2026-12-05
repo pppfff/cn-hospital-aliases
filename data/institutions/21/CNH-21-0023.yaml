@@ -1,0 +1,16 @@
+id: CNH-21-0023
+name: 中国医科大学附属第四医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000603
+  status: filed
+  cfdi_company_id: 20BF70AFC0A803331D8B21C12F0AAAD7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-20bf70afc0a803331d8b21c12f0aaad7
+  ror: https://ror.org/012sz4c50

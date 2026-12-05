@@ -1,0 +1,15 @@
+id: CNH-23-0005
+name: 哈尔滨医科大学附属第一医院
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000077
+  status: filed
+  cfdi_company_id: 49832745C0A80333475A3D00D7FECA94
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-49832745c0a80333475a3d00d7feca94

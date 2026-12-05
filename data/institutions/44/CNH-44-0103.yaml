@@ -1,0 +1,16 @@
+id: CNH-44-0103
+name: 南方医科大学深圳医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000066
+  status: filed
+  cfdi_company_id: D989D0DFC0A8033306848527C4C2289A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d989d0dfc0a8033306848527c4c2289a
+  ror: https://ror.org/037c01n91

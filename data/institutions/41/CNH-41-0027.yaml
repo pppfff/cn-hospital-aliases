@@ -1,0 +1,15 @@
+id: CNH-41-0027
+name: 郑州人民医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000317
+  status: filed
+  cfdi_company_id: 6C00A055C0A803335BF181A6A2191501
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6c00a055c0a803335bf181a6a2191501

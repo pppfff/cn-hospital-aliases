@@ -1,0 +1,15 @@
+id: CNH-32-0048
+name: 南京市江宁医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000741
+  status: filed
+  cfdi_company_id: DB58C45DC0A803331A05B9743E800843
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-db58c45dc0a803331a05b9743e800843

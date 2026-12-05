@@ -1,0 +1,16 @@
+id: CNH-53-0009
+name: 云南省中医医院
+province: 云南省
+city: 昆明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000499
+  status: filed
+  cfdi_company_id: F88D48B5C0A803336F18516B60653F7C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f88d48b5c0a803336f18516b60653f7c
+  ror: https://ror.org/01khc4e56

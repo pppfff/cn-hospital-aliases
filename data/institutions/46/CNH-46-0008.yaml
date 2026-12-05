@@ -1,0 +1,16 @@
+id: CNH-46-0008
+name: 中山大学中山眼科中心海南眼科医院
+province: 海南省
+city: 海口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000611
+  status: filed
+  cfdi_company_id: 17863A03C0A803336D8F6DF97549F453
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-17863a03c0a803336d8f6df97549f453
+  ror: https://ror.org/03k18qw23

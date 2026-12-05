@@ -1,0 +1,16 @@
+id: CNH-53-0003
+name: 云南省第一人民医院
+province: 云南省
+city: 昆明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000161
+  status: filed
+  cfdi_company_id: AD94B118C0A80333719526C741366821
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ad94b118c0a80333719526c741366821
+  ror: https://ror.org/00c099g34

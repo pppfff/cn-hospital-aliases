@@ -1,0 +1,16 @@
+id: CNH-44-0161
+name: 佛山市高明区人民医院
+province: 广东省
+city: 佛山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000219
+  status: filed
+  cfdi_company_id: 256658CDC0A803332003E75DD494B7CE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-256658cdc0a803332003e75dd494b7ce
+  ror: https://ror.org/02hpsqa39

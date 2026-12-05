@@ -1,0 +1,15 @@
+id: CNH-44-0172
+name: 东莞市大朗医院
+province: 广东省
+city: 东莞市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000016
+  status: filed
+  cfdi_company_id: D99A8195C0A803333D19C2DD183EF361
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d99a8195c0a803333d19c2dd183ef361

@@ -1,0 +1,15 @@
+id: CNH-51-0022
+name: 攀钢集团总医院
+province: 四川省
+city: 攀枝花市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000430
+  status: filed
+  cfdi_company_id: 83EC3901C0A803331770E5DCC869EA8C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-83ec3901c0a803331770e5dcc869ea8c

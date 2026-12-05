@@ -1,0 +1,15 @@
+id: CNH-45-0035
+name: 广州市妇女儿童医疗中心柳州医院
+province: 广西壮族自治区
+city: 柳州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000073
+  status: filed
+  cfdi_company_id: 40D8E6C9C0A8033376FD9ED29C1D7EB2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-40d8e6c9c0a8033376fd9ed29c1d7eb2

@@ -1,0 +1,15 @@
+id: CNH-11-0082
+name: 北京丰台右安门医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000143
+  status: filed
+  cfdi_company_id: F74EA228C0A8033330618B22FA0AF884
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f74ea228c0a8033330618b22fa0af884

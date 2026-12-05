@@ -1,0 +1,15 @@
+id: CNH-23-0025
+name: 北大荒集团红兴隆医院
+province: 黑龙江省
+city: 双鸭山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000083
+  status: filed
+  cfdi_company_id: C215A6D4C0A80333614F453DBC94DB10
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c215a6d4c0a80333614f453dbc94db10

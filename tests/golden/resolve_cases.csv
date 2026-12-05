@@ -1,0 +1,157 @@
+query,province,city,expected_status,expected_id,note
+PUMCH,,,matched,CNH-11-0038,short_name grade=A
+北大医院,,,matched,CNH-11-0061,short_name grade=A
+FUSCC,,,matched,CNH-31-0010,short_name grade=A
+上海儿童医学中心,,,matched,CNH-31-0047,short_name grade=A
+安医大一附院,,,matched,CNH-34-0006,short_name grade=A
+安医附院,,,matched,CNH-34-0006,short_name grade=A
+安医,,,matched,CNH-34-0006,short_name grade=A
+AYFY,,,matched,CNH-34-0006,short_name grade=A
+武汉普爱医院,,,matched,CNH-42-0026,short_name grade=A
+SYSUCC,,,matched,CNH-44-0035,short_name grade=A
+华西医院,,,matched,CNH-51-0011,short_name grade=A
+中国医学科学院阜外心血管病医院,,,matched,CNH-11-0010,historical grade=A
+北京医科大学校附属医院,,,matched,CNH-11-0061,historical grade=A
+北平大学医学院附属医院,,,matched,CNH-11-0061,historical grade=A
+南通医学院第二附属医院,,,matched,CNH-32-0018,historical grade=A
+中国科学院大学宁波华美医院,,,matched,CNH-33-0004,historical grade=A
+安徽医学院附属医院,,,matched,CNH-34-0006,historical grade=A
+Hankow Union Hospital,,,matched,CNH-42-0002,historical grade=A
+"Union Hospital, Tongji Medical University",,,matched,CNH-42-0002,historical grade=A
+汉口普爱医院,,,matched,CNH-42-0026,historical grade=A
+广东省177医院,,,matched,CNH-44-0077,historical grade=A
+解放军177医院,,,matched,CNH-44-0077,historical grade=A
+华西医科大学附属第一医院,,,matched,CNH-51-0011,historical grade=A
+四川医学院附属医院,,,matched,CNH-51-0011,historical grade=A
+Beijing Cancer Hospital,,,matched,CNH-11-0002,english grade=A
+Peking University Third Hospital,,,matched,CNH-11-0011,english grade=A
+"Cancer Hospital, Chinese Academy of Medical Sciences",,,matched,CNH-11-0036,english grade=A
+Peking Union Medical College Hospital,,,matched,CNH-11-0038,english grade=A
+China-Japan Friendship Hospital,,,matched,CNH-11-0042,english grade=B
+Peking University People's Hospital,,,matched,CNH-11-0045,english grade=A
+Peking University First Hospital,,,matched,CNH-11-0061,english grade=A
+Tianjin Medical University General Hospital,,,matched,CNH-12-0001,english grade=A
+Tianjin Medical University Eye Hospital,,,matched,CNH-12-0002,english grade=A
+The Second Hospital of Tianjin Medical University,,,matched,CNH-12-0009,english grade=A
+Second Hospital of Tianjin Medical University,,,matched,CNH-12-0009,english without leading The
+Tianjin Medical University Cancer Institute and Hospital,,,matched,CNH-12-0029,english grade=A
+The First Hospital of China Medical University,,,matched,CNH-21-0004,english grade=A
+First Hospital of China Medical University,,,matched,CNH-21-0004,english without leading The
+Shengjing Hospital of China Medical University,,,matched,CNH-21-0022,english grade=A
+The First Hospital of Jilin University,,,matched,CNH-22-0006,english grade=A
+First Hospital of Jilin University,,,matched,CNH-22-0006,english without leading The
+Harbin Medical University Cancer Hospital,,,matched,CNH-23-0007,english grade=A
+Shanghai Pulmonary Hospital,,,matched,CNH-31-0003,english grade=A
+Shanghai Public Health Clinical Center,,,matched,CNH-31-0006,english grade=A
+"Zhongshan Hospital, Fudan University",,,matched,CNH-31-0008,english grade=A
+Shanghai Chest Hospital,,,matched,CNH-31-0009,english grade=A
+Fudan University Shanghai Cancer Center,,,matched,CNH-31-0010,english grade=A
+"Huashan Hospital, Fudan University",,,matched,CNH-31-0017,english grade=A
+Eye & ENT Hospital of Fudan University,,,matched,CNH-31-0018,english grade=A
+"Ruijin Hospital, Shanghai Jiao Tong University School of Medicine",,,matched,CNH-31-0022,english grade=A
+Jinshan Hospital of Fudan University,,,matched,CNH-31-0025,english grade=A
+"Shanghai Fifth People's Hospital, Fudan University",,,matched,CNH-31-0026,english grade=A
+Children's Hospital of Fudan University,,,matched,CNH-31-0030,english grade=A
+Obstetrics & Gynecology Hospital of Fudan University,,,matched,CNH-31-0032,english grade=A
+Huadong Hospital Affiliated to Fudan University,,,matched,CNH-31-0046,english grade=A
+Peking University Cancer Hospital,,,matched,CNH-11-0002,english_variant grade=A
+Xiangya Hospital of Central South University,,,matched,CNH-43-0005,english_variant grade=A
+"West China Hospital, Sichuan University",,,matched,CNH-51-0011,english_variant grade=A
+北京大学肿瘤医院,,,matched,CNH-11-0002,parallel_name grade=A
+北京中医药大学房山医院,,,matched,CNH-11-0056,parallel_name grade=A
+北京市二龙路医院,,,matched,CNH-11-0071,parallel_name grade=A
+清华大学第一附属医院,,,matched,CNH-11-0076,parallel_name grade=A
+北京儿童医院顺义妇儿医院,,,matched,CNH-11-0078,parallel_name grade=A
+清华大学中西医结合医院,,,matched,CNH-11-0086,parallel_name grade=A
+北京中医医院顺义医院,,,matched,CNH-11-0092,parallel_name grade=A
+天津市体育医院,,,matched,CNH-12-0007,parallel_name grade=A
+天津市南开医院,,,matched,CNH-12-0014,parallel_name grade=A
+天津医科大学代谢病医院,,,matched,CNH-12-0021,parallel_name grade=A
+天津大学儿童医院,,,matched,CNH-12-0027,parallel_name grade=A
+天津医科大学肿瘤医院,,,matched,CNH-12-0029,parallel_name grade=A
+沧州医学高等专科学校附属医院,,,matched,CNH-13-0008,parallel_name grade=A
+邢台市肿瘤医院,,,matched,CNH-13-0009,parallel_name grade=A
+河北省肿瘤医院,,,matched,CNH-13-0010,parallel_name grade=A
+石家庄市糖尿病医院,,,matched,CNH-13-0019,parallel_name grade=A
+石家庄市口腔医院,,,matched,CNH-13-0019,parallel_name grade=A
+石家庄市职业病医院,,,matched,CNH-13-0019,parallel_name grade=A
+哈励逊国际和平医院,,,matched,CNH-13-0023,parallel_name grade=A
+秦皇岛市中医医院,,,matched,CNH-13-0026,parallel_name grade=A
+保定市第一中医院,,,matched,CNH-13-0027,parallel_name grade=A
+邢台医学院附属医院,,,matched,CNH-13-0049,parallel_name grade=A
+邢台市心血管病医院,,,matched,CNH-13-0049,parallel_name grade=A
+沧州市第四医院,,,matched,CNH-13-0063,parallel_name grade=A
+太原市结核病医院,,,matched,CNH-14-0008,parallel_name grade=A
+北京肿瘤医院,,,matched,CNH-11-0002,official_variant grade=A
+北京协和医院,,,matched,CNH-11-0038,official_variant grade=A
+北京大学人民医院,,,matched,CNH-11-0045,official_variant grade=A
+北京市房山区中医医院,,,matched,CNH-11-0056,official_variant grade=A
+北京市肛肠医院,,,matched,CNH-11-0071,official_variant grade=A
+北京市海淀医院,,,matched,CNH-11-0072,official_variant grade=A
+北京华信医院,,,matched,CNH-11-0076,official_variant grade=A
+北京市顺义区妇幼保健院,,,matched,CNH-11-0078,official_variant grade=A
+清华大学玉泉医院,,,matched,CNH-11-0086,official_variant grade=A
+北京市顺义区中医医院,,,matched,CNH-11-0092,official_variant grade=A
+天津市黄河医院,,,matched,CNH-12-0007,official_variant grade=A
+中国人民解放军联勤保障部队第九八三医院,,,matched,CNH-12-0012,official_variant grade=A
+天津市中西医结合医院,,,matched,CNH-12-0014,official_variant grade=A
+天津医科大学朱宪彝纪念医院,,,matched,CNH-12-0021,official_variant grade=A
+天津市儿童医院,,,matched,CNH-12-0027,official_variant grade=A
+天津市肿瘤医院,,,matched,CNH-12-0029,official_variant grade=A
+邢台市骨科医院,,,matched,CNH-13-0003,official_variant grade=A
+沧州市人民医院,,,matched,CNH-13-0008,official_variant grade=A
+邢台医学院第二附属医院,,,matched,CNH-13-0009,official_variant grade=A
+河北医科大学第四医院,,,matched,CNH-13-0010,official_variant grade=A
+石家庄市第二医院,,,matched,CNH-13-0019,official_variant grade=A
+衡水市人民医院,,,matched,CNH-13-0023,official_variant grade=A
+北京中医药大学东方医院秦皇岛医院,,,matched,CNH-13-0026,official_variant grade=A
+中国中医科学院广安门医院保定医院,,,matched,CNH-13-0027,official_variant grade=A
+邢台市中心医院,,,matched,CNH-13-0049,official_variant grade=A
+中國醫學科學院北京協和醫院,,,matched,CNH-11-0038,traditional chinese canonical
+四川大學華西醫院,,,matched,CNH-51-0011,traditional chinese variant
+復旦大學附屬腫瘤醫院,,,matched,CNH-31-0010,traditional chinese
+廣東省人民醫院,,,matched,CNH-44-0013,traditional chinese
+  北京协和医院  ,,,matched,CNH-11-0038,whitespace cleanup
+pumch,,,matched,CNH-11-0038,lowercase english acronym
+f u s c c,,,matched,CNH-31-0010,spaced acronym
+四川大学华西医院(四川省国际医院),,,matched,CNH-51-0011,half-width parens
+中国医学科学院北京协和医院,Beijing,Beijing,matched,CNH-11-0038,english location match
+中南大学湘雅二医院,湖南,长沙,matched,CNH-43-0017,short chinese location match
+威尔斯亲王医院（香港）,香港,,matched,CNH-81-0002,hong kong full-width parens
+北京协和医院,广东省,,suggested,,province conflict guard
+华西医院,北京市,,suggested,,province conflict guard
+中南大学湘雅二医院,浙江省,,suggested,,province conflict guard
+华西医科大学附属一院,,,suggested,,fuzzy missing char
+北京协和医园,,,suggested,,fuzzy typo
+四川大学华西医院天府,,,suggested,,fuzzy unapproved campus
+Peking Union Medical College Hosp,,,suggested,,fuzzy truncated english
+复旦大学肿瘤医院,,,suggested,,fuzzy omitted fushu
+浙江大学第一附属医院,,,suggested,,fuzzy omitted yixueyuan
+湘雅二院,,,suggested,,unapproved short name -> fuzzy until confirmed
+,,,unmatched,,empty query
+   ,,,unmatched,,blank query
+ZZZ Nonexistent Clinical Center 99999,,,unmatched,,nonexistent english
+某某虚构火星临床试验机构,,,unmatched,,nonexistent chinese
+12345,,,unmatched,,numeric noise
+首都医科大学附属北京佑安医院,北京市,北京市,matched,CNH-11-0001,canonical 北京市
+天津医科大学总医院,天津市,天津市,matched,CNH-12-0001,canonical 天津市
+华北石油管理局总医院,河北省,任丘市,matched,CNH-13-0001,canonical 河北省
+临汾市人民医院,山西省,临汾市,matched,CNH-14-0001,canonical 山西省
+内蒙古科技大学包头医学院第一附属医院,内蒙古自治区,包头市,matched,CNH-15-0001,canonical 内蒙古自治区
+盘锦辽油宝石花医院,辽宁省,盘锦市,matched,CNH-21-0001,canonical 辽宁省
+长春中医药大学附属医院,吉林省,长春市,matched,CNH-22-0001,canonical 吉林省
+齐齐哈尔市中医医院,黑龙江省,齐齐哈尔市,matched,CNH-23-0001,canonical 黑龙江省
+上海中医药大学附属曙光医院,上海市,上海市,matched,CNH-31-0001,canonical 上海市
+江苏省疾病预防控制中心（江苏省预防医学科学院）,江苏省,南京市,matched,CNH-32-0001,canonical 江苏省
+嘉兴市第二医院,浙江省,嘉兴市,matched,CNH-33-0001,canonical 浙江省
+安徽医科大学第二附属医院,安徽省,合肥市,matched,CNH-34-0001,canonical 安徽省
+厦门市妇幼保健院、厦门大学附属妇女儿童医院,福建省,厦门市,matched,CNH-35-0001,canonical 福建省
+南昌大学第二附属医院,江西省,南昌市,matched,CNH-36-0001,canonical 江西省
+山东第一医科大学附属眼科医院（山东省眼科医院）,山东省,济南市,matched,CNH-37-0001,canonical 山东省
+南阳医学高等专科学校第一附属医院,河南省,南阳市,matched,CNH-41-0001,canonical 河南省
+武汉大学中南医院,湖北省,武汉市,matched,CNH-42-0001,canonical 湖北省
+湖南中医药大学第一附属医院,湖南省,长沙市,matched,CNH-43-0001,canonical 湖南省
+广东省中医院（广州中医药大学第二附属医院）,广东省,广州市,matched,CNH-44-0001,canonical 广东省
+广西壮族自治区疾病预防控制中心,广西壮族自治区,南宁市,matched,CNH-45-0001,canonical 广西壮族自治区
+海南医科大学第一附属医院,海南省,海口市,matched,CNH-46-0001,canonical 海南省
+重庆市红十字会医院（江北区人民医院）,重庆市,重庆市,matched,CNH-50-0001,canonical 重庆市

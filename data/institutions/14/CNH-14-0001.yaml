@@ -1,0 +1,15 @@
+id: CNH-14-0001
+name: 临汾市人民医院
+province: 山西省
+city: 临汾市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000025
+  status: filed
+  cfdi_company_id: 64ADC4C5C0A80333499F5452395FB1BC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-64adc4c5c0a80333499f5452395fb1bc

@@ -1,0 +1,16 @@
+id: CNH-32-0049
+name: 苏州市立医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000744
+  status: filed
+  cfdi_company_id: FE2311F4C0A803333539D49197E1634B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fe2311f4c0a803333539d49197e1634b
+  ror: https://ror.org/02cdyrc89

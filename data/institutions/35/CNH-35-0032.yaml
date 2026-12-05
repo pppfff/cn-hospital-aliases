@@ -1,0 +1,15 @@
+id: CNH-35-0032
+name: 三明市第一医院
+province: 福建省
+city: 三明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000187
+  status: filed
+  cfdi_company_id: EA382ED0C0A803332A7494868FB2F92C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ea382ed0c0a803332a7494868fb2f92c

@@ -1,0 +1,148 @@
+{% extends "base.html" %}
+{% block title %}{% if q %}{{ q }} - {% endif %}名称查询{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>中国医院名称与别名标准化查询</h1>
+  <p class="subtitle">基于 NMPA/CFDI 药物临床试验机构备案底表，将简称、俗称、曾用名、英文名与院区名映射至官方备案机构。</p>
+
+  <form class="search-form" method="get" action="/" autocomplete="off">
+    <div class="search-input-wrap">
+      <input
+        id="search-q"
+        type="text"
+        name="q"
+        value="{{ q }}"
+        placeholder="输入医院名称、简称、曾用名或英文名（如：华西医院、PUMCH、北京协和医院）"
+        required
+        autofocus
+      >
+      <div id="suggest-box" class="suggest-box" hidden></div>
+    </div>
+    <select name="province" id="search-province" aria-label="省份筛选">
+      <option value="">全部省份（可选消歧）</option>
+      {% for p in provinces %}
+      <option value="{{ p }}" {% if province == p %}selected{% endif %}>{{ p }}</option>
+      {% endfor %}
+    </select>
+    <button type="submit" class="btn btn-primary">查询</button>
+  </form>
+
+  <div class="examples">
+    <span>示例：</span>
+    <a href="/?q=华西医院">华西医院</a>
+    <a href="/?q=北京协和医院">北京协和医院</a>
+    <a href="/?q=PUMCH">PUMCH</a>
+    <a href="/?q=安医大一附院">安医大一附院</a>
+    <a href="/?q=中国医学科学院阜外心血管病医院">阜外心血管病医院</a>
+    <a href="/?q=West+China+Hospital+of+Sichuan+University">West China Hospital</a>
+  </div>
+</section>
+
+{% if result %}
+<section class="result-section">
+  {% if result.status == 'matched' and result.institution %}
+  {% set inst = result.institution %}
+  {% set ma = result.matched_alias %}
+  <article class="card card-matched">
+    <div class="card-head">
+      <span class="badge badge-matched">精确匹配 matched</span>
+      <span class="badge badge-grade-{{ ma.grade }}">证据等级 {{ ma.grade }}</span>
+      {% if inst.filing_status == 'cancelled' %}
+      <span class="badge badge-warn">已取消备案 cancelled</span>
+      {% else %}
+      <span class="badge badge-filed">已备案 filed</span>
+      {% endif %}
+      {% if ma.campus %}
+      <span class="badge badge-campus">院区：{{ ma.campus }}</span>
+      {% endif %}
+    </div>
+
+    <h2 class="inst-title">
+      <a href="/h/{{ inst.id }}">{{ inst.name }}</a>
+      <button type="button" class="btn-copy" data-copy="{{ inst.name }}">复制标准名</button>
+    </h2>
+    {% if inst.english_name %}
+    <p class="inst-en">{{ inst.english_name }}</p>
+    {% endif %}
+
+    <dl class="kv-grid">
+      <div><dt>机构 ID</dt><dd><code>{{ inst.id }}</code> <button type="button" class="btn-copy-sm" data-copy="{{ inst.id }}">复制</button></dd></div>
+      <div><dt>备案号 Filing No.</dt><dd><code>{{ inst.filing_number }}</code> <button type="button" class="btn-copy-sm" data-copy="{{ inst.filing_number }}">复制</button></dd></div>
+      <div><dt>所在地区</dt><dd>{{ inst.province }}{% if inst.city %} · {{ inst.city }}{% endif %}</dd></div>
+      <div><dt>命中名称</dt><dd>{{ ma.name }} <span class="muted">({{ kind_zh.get(ma.kind, ma.kind) }})</span></dd></div>
+    </dl>
+
+    <div class="card-actions">
+      <a class="btn btn-outline" href="/h/{{ inst.id }}">查看全部别名与证据 →</a>
+      <a class="btn btn-ghost" href="/feedback?type=correction&institution={{ inst.id }}">报错 / 纠错</a>
+    </div>
+  </article>
+
+  {% elif result.status == 'ambiguous' %}
+  <article class="card card-ambiguous">
+    <div class="card-head">
+      <span class="badge badge-ambiguous">存在歧义 ambiguous</span>
+      <span class="muted">共 {{ result.candidates|length }} 家机构精确命中「{{ result.query }}」，请补充省份或城市消歧：</span>
+    </div>
+    <ul class="cand-list">
+      {% for c in result.candidates %}
+      <li>
+        <div>
+          <a class="cand-name" href="/h/{{ c.institution.id }}">{{ c.institution.name }}</a>
+          <span class="muted">{{ c.institution.province }} {{ c.institution.city }}</span>
+        </div>
+        <div class="cand-meta">
+          <code>{{ c.institution.id }}</code> · <code>{{ c.institution.filing_number }}</code>
+          · <span class="badge badge-grade-{{ c.matched_alias.grade }}">等级 {{ c.matched_alias.grade }}</span>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </article>
+
+  {% elif result.status == 'suggested' %}
+  <article class="card card-suggested">
+    <div class="card-head">
+      <span class="badge badge-suggested">模糊候选 suggested</span>
+      <span class="muted">未精确命中「{{ result.query }}」，以下为相似候选（仅供参考，批量处理不会自动填入标准 ID）：</span>
+    </div>
+    <ul class="cand-list">
+      {% for c in result.candidates %}
+      <li>
+        <div>
+          <a class="cand-name" href="/h/{{ c.institution.id }}">{{ c.institution.name }}</a>
+          <span class="muted">{{ c.institution.province }} {{ c.institution.city }}</span>
+          {% if c.reason == 'location_conflict' %}
+          <span class="badge badge-warn">地区不符</span>
+          {% endif %}
+        </div>
+        <div class="cand-meta">
+          <code>{{ c.institution.id }}</code> · 相似名：{{ c.matched_alias.name }} · 相似度 {{ "%.0f"|format(c.score * 100) }}%
+          · <a href="/feedback?type=alias&institution={{ c.institution.id }}&alias={{ result.query|urlencode }}">提交为该机构别名</a>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </article>
+
+  {% else %}
+  <article class="card card-unmatched">
+    <div class="card-head">
+      <span class="badge badge-unmatched">未匹配 unmatched</span>
+    </div>
+    <p>暂未收录与「{{ result.query }}」匹配的药物临床试验备案机构。</p>
+    <p class="muted">如果您确认该名称指向某家已备案医院，欢迎提交建议别名帮助数据库持续完善。</p>
+    <div class="card-actions">
+      <a class="btn btn-primary" href="/feedback?type=alias&alias={{ result.query|urlencode }}">建议新增此别名</a>
+    </div>
+  </article>
+  {% endif %}
+</section>
+{% endif %}
+
+<section class="stats-strip">
+  <div class="stat-item"><div class="stat-num">{{ info.stats.institutions }}</div><div class="stat-label">药物临床试验备案机构</div></div>
+  <div class="stat-item"><div class="stat-num">{{ info.stats.approved_aliases }}</div><div class="stat-label">已审核别名</div></div>
+  <div class="stat-item"><div class="stat-num">A {{ info.stats.grades.A }} / B {{ info.stats.grades.B }} / C {{ info.stats.grades.C }}</div><div class="stat-label">证据分级分布</div></div>
+</section>
+{% endblock %}

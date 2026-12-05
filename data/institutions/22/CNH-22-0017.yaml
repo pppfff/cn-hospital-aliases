@@ -1,0 +1,15 @@
+id: CNH-22-0017
+name: 四平市中心人民医院
+province: 吉林省
+city: 四平市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000555
+  status: filed
+  cfdi_company_id: C8D3B36AC0A80333112AF54DC2C9DC0F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c8d3b36ac0a80333112af54dc2c9dc0f

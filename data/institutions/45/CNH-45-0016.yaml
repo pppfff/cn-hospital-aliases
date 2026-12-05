@@ -1,0 +1,15 @@
+id: CNH-45-0016
+name: 广西医科大学第二附属医院
+province: 广西壮族自治区
+city: 南宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000745
+  status: filed
+  cfdi_company_id: 21D1D7A2C0A803336215C51BC9F0F825
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-21d1d7a2c0a803336215c51bc9f0f825

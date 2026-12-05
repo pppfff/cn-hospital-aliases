@@ -1,0 +1,16 @@
+id: CNH-41-0072
+name: 商丘市第一人民医院
+province: 河南省
+city: 商丘市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000049
+  status: filed
+  cfdi_company_id: 36994B74C0A80333783ADF1E244D895B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-36994b74c0a80333783adf1e244d895b
+  ror: https://ror.org/025gwsg11

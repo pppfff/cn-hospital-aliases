@@ -1,0 +1,15 @@
+id: CNH-32-0137
+name: 常州市武进中医医院
+province: 江苏省
+city: 常州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000163
+  status: filed
+  cfdi_company_id: DDFA3EA4C0A8033360AE7232A1A3E9ED
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ddfa3ea4c0a8033360ae7232a1a3e9ed

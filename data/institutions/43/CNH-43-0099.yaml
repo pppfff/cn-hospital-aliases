@@ -1,0 +1,15 @@
+id: CNH-43-0099
+name: 华容县人民医院
+province: 湖南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000124
+  status: filed
+  cfdi_company_id: E78579DDC0A80333599440B836AD01C1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e78579ddc0a80333599440b836ad01c1

@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}建议别名 / 报错{% endblock %}
+{% block content %}
+<h1>建议新增别名 / 数据报错</h1>
+<p class="subtitle">无需 GitHub 账号即可提交。表单内容将自动转为 GitHub Issue，由维护者审核后合并入库并随下一版本上线。</p>
+
+{% if error %}
+<div class="alert alert-error">{{ error }}</div>
+{% endif %}
+
+{% if outcome %}
+<div class="alert alert-ok">
+  <p>{{ outcome.message }}</p>
+  {% if outcome.issue_url %}
+  <p><a href="{{ outcome.issue_url }}" target="_blank" rel="noopener">查看 / 前往 GitHub Issue →</a></p>
+  {% endif %}
+</div>
+{% endif %}
+
+<form class="card form-grid" method="post" action="/feedback">
+  <!-- Honeypot anti-spam -->
+  <div class="hp-field" aria-hidden="true">
+    <label for="website">Website</label>
+    <input id="website" type="text" name="website" tabindex="-1" autocomplete="off">
+  </div>
+
+  <div class="field">
+    <label for="fb-type">反馈类型</label>
+    <select id="fb-type" name="feedback_type">
+      <option value="alias" {% if prefill.type != 'correction' %}selected{% endif %}>建议新增别名</option>
+      <option value="correction" {% if prefill.type == 'correction' %}selected{% endif %}>数据报错 / 纠错</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="fb-inst">所属机构（ID 或完整备案名称）*</label>
+    <input id="fb-inst" type="text" name="institution" value="{{ prefill.institution or '' }}" placeholder="例如 CNH-43-0017 或 中南大学湘雅二医院" required>
+  </div>
+
+  <div class="field">
+    <label for="fb-alias">建议别名（建议别名时必填）</label>
+    <input id="fb-alias" type="text" name="alias" value="{{ prefill.alias or '' }}" placeholder="每次提交一个名称，如：湘雅二院">
+  </div>
+
+  <div class="field">
+    <label for="fb-kind">别名类型</label>
+    <select id="fb-kind" name="kind">
+      <option value="short_name">简称 / 俗称 (short_name)</option>
+      <option value="campus">院区名称 (campus)</option>
+      <option value="historical">曾用名 (historical)</option>
+      <option value="official_variant">官方变体 (official_variant)</option>
+      <option value="parallel_name">并列挂牌名称 (parallel_name)</option>
+      <option value="english">官方英文名 (english)</option>
+      <option value="english_variant">英文变体 (english_variant)</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="fb-campus">院区标签（仅院区类型填写）</label>
+    <input id="fb-campus" type="text" name="campus" placeholder="例如：天府院区">
+  </div>
+
+  <div class="field">
+    <label for="fb-grade">建议证据等级</label>
+    <select id="fb-grade" name="grade">
+      <option value="A">A - 官方来源（备案/医院官网/卫健委）</option>
+      <option value="B">B - 公开可查证（公众号/媒体/论文/CTG）</option>
+      <option value="C" selected>C - 行业通用口语（由维护者确认）</option>
+    </select>
+  </div>
+
+  <div class="field full">
+    <label for="fb-evidence">证据链接（A/B 级必填）</label>
+    <input id="fb-evidence" type="url" name="evidence" placeholder="https://...">
+  </div>
+
+  <div class="field full">
+    <label for="fb-note">补充说明 / 错误详情</label>
+    <textarea id="fb-note" name="note" rows="3" placeholder="有效年代、院区或错误情况说明"></textarea>
+  </div>
+
+  <div class="field full form-actions">
+    <button type="submit" class="btn btn-primary">提交反馈</button>
+    <a class="btn btn-ghost" href="https://github.com/pppfff/cn-hospital-aliases/issues/new/choose" target="_blank" rel="noopener">直接通过 GitHub 提交</a>
+  </div>
+</form>
+{% endblock %}

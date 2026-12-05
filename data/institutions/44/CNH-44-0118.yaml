@@ -1,0 +1,15 @@
+id: CNH-44-0118
+name: 北京中医药大学深圳医院（龙岗）
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000194
+  status: filed
+  cfdi_company_id: E55D1164C0A803332CAF119F74778717
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e55d1164c0a803332caf119f74778717

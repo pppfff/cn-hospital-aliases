@@ -1,0 +1,16 @@
+id: CNH-33-0040
+name: 杭州市第三人民医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000758
+  status: filed
+  cfdi_company_id: EF878593C0A803331633F9DAE5BAD270
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ef878593c0a803331633f9dae5bad270
+  ror: https://ror.org/02sysn258

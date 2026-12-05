@@ -1,0 +1,29 @@
+id: CNH-42-0050
+name: 随州市中心医院（湖北医药学院附属随州医院）
+province: 湖北省
+city: 随州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000016
+  status: filed
+  cfdi_company_id: D19C4E19C0A803335262224A25945248
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d19c4e19c0a803335262224a25945248
+  ror: https://ror.org/00q3p9p08
+aliases:
+- name: 湖北医药学院附属随州医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'
+- name: 随州市中心医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'

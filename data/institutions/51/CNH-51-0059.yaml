@@ -1,0 +1,15 @@
+id: CNH-51-0059
+name: 乐山老年病专科医院
+province: 四川省
+city: 乐山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000111
+  status: filed
+  cfdi_company_id: 4CA22DE9C0A803331385683088A22937
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4ca22de9c0a803331385683088a22937

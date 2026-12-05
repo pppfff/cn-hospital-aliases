@@ -1,0 +1,16 @@
+id: CNH-37-0058
+name: 济宁市第一人民医院
+province: 山东省
+city: 济宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000931
+  status: filed
+  cfdi_company_id: 0F27C805C0A803332CE19BA6A765712A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0f27c805c0a803332ce19ba6a765712a
+  ror: https://ror.org/04gs6v336

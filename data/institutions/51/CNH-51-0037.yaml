@@ -1,0 +1,15 @@
+id: CNH-51-0037
+name: 中国人民解放军西部战区总医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000675
+  status: filed
+  cfdi_company_id: AB9F7641C0A803334CBF08CC706B2D0D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ab9f7641c0a803334cbf08cc706b2d0d

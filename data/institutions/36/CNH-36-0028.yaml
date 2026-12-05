@@ -1,0 +1,15 @@
+id: CNH-36-0028
+name: 江西省精神病院
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000879
+  status: filed
+  cfdi_company_id: 92371A0AC0A80333459C2C1C66ABA20C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-92371a0ac0a80333459c2c1c66aba20c

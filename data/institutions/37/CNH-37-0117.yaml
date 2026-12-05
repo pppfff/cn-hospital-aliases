@@ -1,0 +1,15 @@
+id: CNH-37-0117
+name: 临沂市中医医院
+province: 山东省
+city: 临沂市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000140
+  status: filed
+  cfdi_company_id: 6AA34889C0A8033335B6F820A75F170C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6aa34889c0a8033335b6f820a75f170c

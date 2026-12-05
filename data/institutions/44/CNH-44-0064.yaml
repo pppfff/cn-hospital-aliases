@@ -1,0 +1,15 @@
+id: CNH-44-0064
+name: 东莞东华医院
+province: 广东省
+city: 东莞市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000657
+  status: filed
+  cfdi_company_id: 3BACA302C0A80333441ECDA540E9A5BE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3baca302c0a80333441ecda540e9a5be

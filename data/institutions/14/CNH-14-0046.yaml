@@ -1,0 +1,15 @@
+id: CNH-14-0046
+name: 临汾市第二人民医院（临汾市职业病防治院）
+province: 山西省
+city: 临汾市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000256
+  status: filed
+  cfdi_company_id: B2DFBF08C0A803331442B289B0AE11F1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b2dfbf08c0a803331442b289b0ae11f1

@@ -1,0 +1,15 @@
+id: CNH-31-0071
+name: 上海市老年医学中心
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000079
+  status: filed
+  cfdi_company_id: CF878137C0A803332B7C112F72227F42
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cf878137c0a803332b7c112f72227f42

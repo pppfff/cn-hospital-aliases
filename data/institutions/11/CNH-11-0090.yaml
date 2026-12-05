@@ -1,0 +1,15 @@
+id: CNH-11-0090
+name: 北京市第二医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000113
+  status: filed
+  cfdi_company_id: F3FC6A36C0A80333704EADB60E5DC321
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f3fc6a36c0a80333704eadb60e5dc321

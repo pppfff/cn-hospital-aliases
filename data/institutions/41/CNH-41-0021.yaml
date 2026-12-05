@@ -1,0 +1,16 @@
+id: CNH-41-0021
+name: 新乡市中心医院
+province: 河南省
+city: 新乡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000255
+  status: filed
+  cfdi_company_id: 12783270C0A8033304EA9C2064167117
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-12783270c0a8033304ea9c2064167117
+  ror: https://ror.org/006zn6z18

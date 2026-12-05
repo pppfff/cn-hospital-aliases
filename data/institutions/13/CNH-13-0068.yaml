@@ -1,0 +1,15 @@
+id: CNH-13-0068
+name: 河北梅奥心血管病医院
+province: 河北省
+city: 石家庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000247
+  status: filed
+  cfdi_company_id: E3730FEFC0A803337BEAEBFC1FADE7B1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e3730fefc0a803337beaebfc1fade7b1

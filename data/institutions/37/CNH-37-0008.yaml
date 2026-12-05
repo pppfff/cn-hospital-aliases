@@ -1,0 +1,23 @@
+id: CNH-37-0008
+name: 青岛大学附属医院
+province: 山东省
+city: 青岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000017
+  status: filed
+  cfdi_company_id: 0D6CDCD5C0A803336F896AF4C3B2DE50
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: The Affiliated Hospital of QingDao University
+identifiers:
+  legacy_v04: cnha-cfdi-0d6cdcd5c0a803336f896af4c3b2de50
+aliases:
+- name: The Affiliated Hospital of QingDao University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://kjc.qdu.edu.cn/info/1023/2165.htm
+    accessed: '2026-09-05'

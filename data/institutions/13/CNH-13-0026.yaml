@@ -1,0 +1,28 @@
+id: CNH-13-0026
+name: 北京中医药大学东方医院秦皇岛医院（秦皇岛市中医医院）
+province: 河北省
+city: 秦皇岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000652
+  status: filed
+  cfdi_company_id: 5BAA5CD4C0A8033353FBC13B5A0159DE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5baa5cd4c0a8033353fbc13b5a0159de
+aliases:
+- name: 秦皇岛市中医医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'
+- name: 北京中医药大学东方医院秦皇岛医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'

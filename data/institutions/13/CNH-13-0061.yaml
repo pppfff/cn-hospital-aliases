@@ -1,0 +1,15 @@
+id: CNH-13-0061
+name: 京东誉美中西医结合肾病医院有限公司
+province: 河北省
+city: 三河市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000185
+  status: filed
+  cfdi_company_id: F8AA003CC0A803334A8D8DFFA1AC48EE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f8aa003cc0a803334a8d8dffa1ac48ee

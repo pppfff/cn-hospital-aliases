@@ -1,0 +1,15 @@
+id: CNH-36-0005
+name: 上饶市人民医院
+province: 江西省
+city: 上饶市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000006
+  status: filed
+  cfdi_company_id: AF327923C0A803330D320CDCAF19C55F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-af327923c0a803330d320cdcaf19c55f

@@ -1,0 +1,15 @@
+id: CNH-13-0048
+name: 石家庄市第三医院
+province: 河北省
+city: 石家庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000164
+  status: filed
+  cfdi_company_id: 08E7AAB2C0A803333A7859B5C9E0A372
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-08e7aab2c0a803333a7859b5c9e0a372

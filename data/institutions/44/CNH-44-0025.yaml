@@ -1,0 +1,15 @@
+id: CNH-44-0025
+name: 广州爱尔眼科医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000139
+  status: filed
+  cfdi_company_id: 382F4D78C0A803333088BA8232D31256
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-382f4d78c0a803333088ba8232d31256

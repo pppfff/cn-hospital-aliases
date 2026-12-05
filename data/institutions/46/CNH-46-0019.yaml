@@ -1,0 +1,15 @@
+id: CNH-46-0019
+name: 中国人民解放军总医院海南医院
+province: 海南省
+city: 三亚市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000078
+  status: filed
+  cfdi_company_id: E01BF5DDC0A8033356574D96EECA65CF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e01bf5ddc0a8033356574d96eeca65cf

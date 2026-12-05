@@ -1,0 +1,15 @@
+id: CNH-32-0113
+name: 南通市海门区人民医院
+province: 江苏省
+city: 南通市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000239
+  status: filed
+  cfdi_company_id: FCEB1C03C0A803337DE950CCDE9B9143
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fceb1c03c0a803337de950ccde9b9143

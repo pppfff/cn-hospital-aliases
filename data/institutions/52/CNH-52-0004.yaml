@@ -1,0 +1,15 @@
+id: CNH-52-0004
+name: 遵义医科大学附属医院
+province: 贵州省
+city: 遵义市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000177
+  status: filed
+  cfdi_company_id: 5661C76CC0A803331D7FF416E7FD47C6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5661c76cc0a803331d7ff416e7fd47c6

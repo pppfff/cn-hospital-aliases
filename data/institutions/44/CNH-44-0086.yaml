@@ -1,0 +1,29 @@
+id: CNH-44-0086
+name: 深圳平乐骨伤科医院（深圳市坪山区中医院）
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000020
+  status: filed
+  cfdi_company_id: 2DD3B2E1C0A803332927AFFC6074B049
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-2dd3b2e1c0a803332927affc6074b049
+  ror: https://ror.org/04ppv2c95
+aliases:
+- name: 深圳市坪山区中医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+    accessed: '2026-09-05'
+- name: 深圳平乐骨伤科医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+    accessed: '2026-09-05'

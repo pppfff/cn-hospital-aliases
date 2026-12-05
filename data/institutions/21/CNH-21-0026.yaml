@@ -1,0 +1,28 @@
+id: CNH-21-0026
+name: 沈阳市第十人民医院（沈阳市胸科医院）
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000687
+  status: filed
+  cfdi_company_id: 3B8E9C9DC0A803337C5A8D1A0D5EAF76
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3b8e9c9dc0a803337c5a8d1a0d5eaf76
+aliases:
+- name: 沈阳市胸科医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+    accessed: '2026-09-05'
+- name: 沈阳市第十人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+    accessed: '2026-09-05'

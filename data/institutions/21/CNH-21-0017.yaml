@@ -1,0 +1,15 @@
+id: CNH-21-0017
+name: 大连医科大学附属第二医院
+province: 辽宁省
+city: 大连市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000393
+  status: filed
+  cfdi_company_id: D7B1C5EEC0A80333300FC90C10D1F94B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d7b1c5eec0a80333300fc90c10d1f94b

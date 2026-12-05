@@ -1,0 +1,15 @@
+id: CNH-53-0022
+name: 曲靖市第三人民医院
+province: 云南省
+city: 曲靖市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000032
+  status: filed
+  cfdi_company_id: AB742A2DC0A803336C5FE2FF34741948
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ab742a2dc0a803336c5fe2ff34741948

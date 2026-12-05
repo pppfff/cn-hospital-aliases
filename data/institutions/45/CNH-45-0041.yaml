@@ -1,0 +1,15 @@
+id: CNH-45-0041
+name: 来宾市人民医院
+province: 广西壮族自治区
+city: 来宾市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000202
+  status: filed
+  cfdi_company_id: 8E0EACF9C0A8033373DBFD0429A17ECA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8e0eacf9c0a8033373dbfd0429a17eca

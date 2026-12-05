@@ -1,0 +1,28 @@
+id: CNH-14-0058
+name: 晋中市第三人民医院 晋中市肿瘤医院 (介休市中心医院）
+province: 山西省
+city: 晋中市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000160
+  status: filed
+  cfdi_company_id: 1D06994CC0A803337D1DE85A8037D679
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1d06994cc0a803337d1de85a8037d679
+aliases:
+- name: 介休市中心医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'
+- name: 晋中市第三人民医院 晋中市肿瘤医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-41-0026
+name: 洛阳市第一人民医院
+province: 河南省
+city: 洛阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000313
+  status: filed
+  cfdi_company_id: 82123AE4C0A80333639777B4FE1971C4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-82123ae4c0a80333639777b4fe1971c4

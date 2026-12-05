@@ -1,0 +1,15 @@
+id: CNH-43-0058
+name: 湖南航天医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000091
+  status: filed
+  cfdi_company_id: 656C93C4C0A8033318B43C28D42202F5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-656c93c4c0a8033318b43c28d42202f5

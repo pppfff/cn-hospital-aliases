@@ -1,0 +1,16 @@
+id: CNH-42-0018
+name: 宜昌市中心人民医院
+province: 湖北省
+city: 宜昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000216
+  status: filed
+  cfdi_company_id: 223461ECC0A8033359A1966478D511C5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-223461ecc0a8033359a1966478d511c5
+  ror: https://ror.org/04cr34a11

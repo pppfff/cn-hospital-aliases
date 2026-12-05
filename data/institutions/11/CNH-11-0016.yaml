@@ -1,0 +1,15 @@
+id: CNH-11-0016
+name: 中国人民解放军总医院第三医学中心
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000184
+  status: filed
+  cfdi_company_id: 7D28CEBAC0A803335DDEBD07284E5B86
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-7d28cebac0a803335ddebd07284e5b86

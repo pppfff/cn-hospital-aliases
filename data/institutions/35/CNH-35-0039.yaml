@@ -1,0 +1,15 @@
+id: CNH-35-0039
+name: 宁德市闽东医院
+province: 福建省
+city: 福安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000195
+  status: filed
+  cfdi_company_id: C4D18F2FC0A803335804302E7749B87E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c4d18f2fc0a803335804302e7749b87e

@@ -1,0 +1,15 @@
+id: CNH-13-0059
+name: 黄骅市人民医院
+province: 河北省
+city: 黄骅市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000103
+  status: filed
+  cfdi_company_id: E9BB18E9C0A803337FEE14DCCF372389
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e9bb18e9c0a803337fee14dccf372389

@@ -1,0 +1,15 @@
+id: CNH-43-0075
+name: 株洲恺德心血管病医院
+province: 湖南省
+city: 株洲市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000235
+  status: filed
+  cfdi_company_id: DA6BF573C0A803336E4090407258733A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-da6bf573c0a803336e4090407258733a

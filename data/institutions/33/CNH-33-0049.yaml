@@ -1,0 +1,15 @@
+id: CNH-33-0049
+name: 杭州市西溪医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000878
+  status: filed
+  cfdi_company_id: DE4CF961C0A8033321F07322A56B6B39
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-de4cf961c0a8033321f07322a56b6b39

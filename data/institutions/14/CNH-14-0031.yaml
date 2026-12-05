@@ -1,0 +1,15 @@
+id: CNH-14-0031
+name: 山西爱尔眼科医院
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000016
+  status: filed
+  cfdi_company_id: 0D2C2E62C0A803332C43F08713A0AF3C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0d2c2e62c0a803332c43f08713a0af3c

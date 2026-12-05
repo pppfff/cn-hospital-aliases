@@ -1,0 +1,15 @@
+id: CNH-13-0025
+name: 秦皇岛市第二医院
+province: 河北省
+city: 秦皇岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000560
+  status: filed
+  cfdi_company_id: 51315CE9C0A803334CCB57598E68F9C1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-51315ce9c0a803334ccb57598e68f9c1

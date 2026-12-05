@@ -1,0 +1,16 @@
+id: CNH-64-0001
+name: 宁夏回族自治区人民医院
+province: 宁夏回族自治区
+city: 银川市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000028
+  status: filed
+  cfdi_company_id: 19A53CA3C0A80333786702FAB1FECE99
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-19a53ca3c0a80333786702fab1fece99
+  ror: https://ror.org/01g8cdp94

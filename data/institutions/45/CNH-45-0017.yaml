@@ -1,0 +1,16 @@
+id: CNH-45-0017
+name: 广西壮族自治区江滨医院
+province: 广西壮族自治区
+city: 南宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000775
+  status: filed
+  cfdi_company_id: B9ACA995C0A80333611D05EA02C4F52C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b9aca995c0a80333611d05ea02c4f52c
+  ror: https://ror.org/03zrj3m15

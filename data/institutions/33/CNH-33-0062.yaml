@@ -1,0 +1,15 @@
+id: CNH-33-0062
+name: 浙江萧山医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000090
+  status: filed
+  cfdi_company_id: 5A5D0A63C0A803335BA9B97BB896240E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5a5d0a63c0a803335ba9b97bb896240e

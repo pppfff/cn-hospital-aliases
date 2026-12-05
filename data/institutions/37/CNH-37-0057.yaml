@@ -1,0 +1,15 @@
+id: CNH-37-0057
+name: 山东省日照市人民医院
+province: 山东省
+city: 日照市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000920
+  status: filed
+  cfdi_company_id: 2836D635C0A803337ABEBB3DB9821364
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-2836d635c0a803337abebb3db9821364

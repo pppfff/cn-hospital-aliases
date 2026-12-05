@@ -1,7 +1,6 @@
-"""Run the CLI with ``python -m cn_hospital_aliases``."""
+"""Module entrypoint: `python -m cn_hospital_aliases`."""
 
 from .cli import main
 
-
-raise SystemExit(main())
-
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,15 @@
+id: CNH-43-0039
+name: 衡阳华程医院有限公司
+province: 湖南省
+city: 衡阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000901
+  status: filed
+  cfdi_company_id: F4A52DFAC0A803337987CBED3EE1FC54
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f4a52dfac0a803337987cbed3ee1fc54

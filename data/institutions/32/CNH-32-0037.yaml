@@ -1,0 +1,15 @@
+id: CNH-32-0037
+name: 南京市妇幼保健院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000696
+  status: filed
+  cfdi_company_id: 85EC57C1C0A8033365107087EA50075F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-85ec57c1c0a8033365107087ea50075f

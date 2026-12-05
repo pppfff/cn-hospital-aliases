@@ -1,0 +1,15 @@
+id: CNH-37-0029
+name: 山东省立第三医院
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000524
+  status: filed
+  cfdi_company_id: 5497E268C0A8033375E81C779227E6A4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5497e268c0a8033375e81c779227e6a4

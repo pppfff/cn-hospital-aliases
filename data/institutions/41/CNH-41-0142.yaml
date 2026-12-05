@@ -1,0 +1,22 @@
+id: CNH-41-0142
+name: 淅川县人民医院(淅川县第一医共体总医院)
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000106
+  status: filed
+  cfdi_company_id: 29911BA6C0A8033334C8D26C40ECE079
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-29911ba6c0a8033334c8d26c40ece079
+aliases:
+- name: 淅川县人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'

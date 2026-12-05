@@ -1,0 +1,15 @@
+id: CNH-14-0051
+name: 大同市第一人民医院
+province: 山西省
+city: 大同市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000117
+  status: filed
+  cfdi_company_id: 97480017C0A8033366911C488A2AAB2F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-97480017c0a8033366911c488a2aab2f

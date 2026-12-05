@@ -1,0 +1,28 @@
+id: CNH-51-0018
+name: 达州市达川区人民医院（达州市第三人民医院）
+province: 四川省
+city: 达州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000378
+  status: filed
+  cfdi_company_id: BF9F057FC0A80333392F9184935E7F17
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bf9f057fc0a80333392f9184935e7f17
+aliases:
+- name: 达州市第三人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 达州市达川区人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'

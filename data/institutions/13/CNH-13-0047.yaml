@@ -1,0 +1,15 @@
+id: CNH-13-0047
+name: 承德市中心医院
+province: 河北省
+city: 承德市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000146
+  status: filed
+  cfdi_company_id: 0DDEF7EEC0A803336DB1AC688B5E3220
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0ddef7eec0a803336db1ac688b5e3220

@@ -1,0 +1,15 @@
+id: CNH-44-0157
+name: 惠州市第六人民医院
+province: 广东省
+city: 惠州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000195
+  status: filed
+  cfdi_company_id: F40200DEC0A803333CE6B8A1AD75C631
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f40200dec0a803333ce6b8a1ad75c631

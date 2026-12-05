@@ -1,0 +1,15 @@
+id: CNH-41-0116
+name: 内黄县中医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000029
+  status: filed
+  cfdi_company_id: 30899664C0A803333946F2925463B901
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-30899664c0a803333946f2925463b901

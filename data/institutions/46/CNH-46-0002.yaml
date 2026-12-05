@@ -1,0 +1,15 @@
+id: CNH-46-0002
+name: 海南省肿瘤医院
+province: 海南省
+city: 海口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000092
+  status: filed
+  cfdi_company_id: FB2371C2C0A803332D2E1338CEB68933
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fb2371c2c0a803332d2e1338ceb68933

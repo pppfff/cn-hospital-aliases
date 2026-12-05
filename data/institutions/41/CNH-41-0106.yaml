@@ -1,0 +1,15 @@
+id: CNH-41-0106
+name: 河南黄河科技学院附属医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000204
+  status: filed
+  cfdi_company_id: D4A9EE61C0A80333582BE7FFC893406E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d4a9ee61c0a80333582be7ffc893406e

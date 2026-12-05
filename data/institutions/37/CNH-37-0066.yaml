@@ -1,0 +1,28 @@
+id: CNH-37-0066
+name: 山东大学齐鲁医院德州医院（德州市人民医院）
+province: 山东省
+city: 德州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000048
+  status: filed
+  cfdi_company_id: D5CE49EBC0A803333FC2FA933A041385
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d5ce49ebc0a803333fc2fa933a041385
+aliases:
+- name: 德州市人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'
+- name: 山东大学齐鲁医院德州医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'

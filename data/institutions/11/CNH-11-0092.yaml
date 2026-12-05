@@ -1,0 +1,29 @@
+id: CNH-11-0092
+name: 北京市顺义区中医医院(北京中医医院顺义医院)
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000183
+  status: filed
+  cfdi_company_id: 31FCD44EC0A803331EA8B90D035215EB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-31fcd44ec0a803331ea8b90d035215eb
+  ror: https://ror.org/01qq0qd43
+aliases:
+- name: 北京中医医院顺义医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+    accessed: '2026-09-05'
+- name: 北京市顺义区中医医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+    accessed: '2026-09-05'

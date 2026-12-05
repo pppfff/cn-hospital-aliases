@@ -1,0 +1,16 @@
+id: CNH-35-0012
+name: 福建省漳州市医院
+province: 福建省
+city: 漳州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000558
+  status: filed
+  cfdi_company_id: 26C490E9C0A8033323C1E1FC3CC3CB1A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-26c490e9c0a8033323c1e1fc3cc3cb1a
+  ror: https://ror.org/01cny4f98

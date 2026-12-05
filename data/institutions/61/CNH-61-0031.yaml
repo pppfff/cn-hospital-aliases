@@ -1,0 +1,15 @@
+id: CNH-61-0031
+name: 西安市中医医院
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000013
+  status: filed
+  cfdi_company_id: D2E77ADEC0A8023311162069D00628F8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d2e77adec0a8023311162069d00628f8

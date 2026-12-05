@@ -1,0 +1,15 @@
+# 暂无域名阶段：监听 80 端口（IP 直接访问）
+:80 {
+    encode gzip zstd
+    reverse_proxy app:8000 {
+        header_up X-Real-IP {remote_host}
+    }
+}
+
+# 绑定域名后，注释掉上面的 :80 块，取消下方注释并替换域名，Caddy 将自动签发 HTTPS 证书：
+# hospital.example.com {
+#     encode gzip zstd
+#     reverse_proxy app:8000 {
+#         header_up X-Real-IP {remote_host}
+#     }
+# }

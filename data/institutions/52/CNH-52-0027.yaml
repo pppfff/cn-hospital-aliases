@@ -1,0 +1,15 @@
+id: CNH-52-0027
+name: 六盘水市人民医院
+province: 贵州省
+city: 六盘水市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000003
+  status: filed
+  cfdi_company_id: 0F18DAF1C0A8033355E743036F3B3CC4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0f18daf1c0a8033355e743036f3b3cc4

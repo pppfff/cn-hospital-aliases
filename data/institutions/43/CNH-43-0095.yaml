@@ -1,0 +1,15 @@
+id: CNH-43-0095
+name: 怀化市中医医院
+province: 湖南省
+city: 怀化市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000089
+  status: filed
+  cfdi_company_id: B6F47DB4C0A803332EDDD882A855CD05
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b6f47db4c0a803332eddd882a855cd05

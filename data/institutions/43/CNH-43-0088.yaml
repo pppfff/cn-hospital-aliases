@@ -1,0 +1,15 @@
+id: CNH-43-0088
+name: 邵阳学院附属第二医院
+province: 湖南省
+city: 邵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000201
+  status: filed
+  cfdi_company_id: B2CF0846C0A80333640B9D33B0CD35E1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b2cf0846c0a80333640b9d33b0cd35e1

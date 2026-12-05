@@ -1,0 +1,15 @@
+id: CNH-32-0147
+name: 扬州市江都人民医院
+province: 江苏省
+city: 扬州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000019
+  status: filed
+  cfdi_company_id: F96DEDCFC0A803332E185E83369898D2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f96dedcfc0a803332e185e83369898d2

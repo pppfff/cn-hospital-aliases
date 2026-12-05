@@ -1,0 +1,15 @@
+id: CNH-45-0002
+name: 广西医科大学第一附属医院
+province: 广西壮族自治区
+city: 南宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000099
+  status: filed
+  cfdi_company_id: EECFE0D7C0A8033378ABB04251F705B3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-eecfe0d7c0a8033378abb04251f705b3

@@ -1,0 +1,15 @@
+id: CNH-53-0034
+name: 罗平县人民医院
+province: 云南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000181
+  status: filed
+  cfdi_company_id: F515FCCDC0A8033368454E0B6B9B5DE1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f515fccdc0a8033368454e0b6b9b5de1

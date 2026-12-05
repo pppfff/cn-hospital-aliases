@@ -1,0 +1,15 @@
+id: CNH-52-0013
+name: 六盘水首钢水钢医院有限公司
+province: 贵州省
+city: 六盘水市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000174
+  status: filed
+  cfdi_company_id: B224C3B1C0A8033306359EA8137A6E2F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b224c3b1c0a8033306359ea8137a6e2f

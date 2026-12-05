@@ -1,0 +1,16 @@
+id: CNH-42-0024
+name: 十堰市人民医院
+province: 湖北省
+city: 十堰市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000356
+  status: filed
+  cfdi_company_id: DF73ED59C0A803334AAFBE6AB76FC10E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-df73ed59c0a803334aafbe6ab76fc10e
+  ror: https://ror.org/02t268r72

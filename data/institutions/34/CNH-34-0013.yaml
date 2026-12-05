@@ -1,0 +1,15 @@
+id: CNH-34-0013
+name: 合肥市第二人民医院
+province: 安徽省
+city: 合肥市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000831
+  status: filed
+  cfdi_company_id: D703F7B2C0A80333000B45283E25B2A3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d703f7b2c0a80333000b45283e25b2a3

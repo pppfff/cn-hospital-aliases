@@ -1,0 +1,15 @@
+id: CNH-46-0017
+name: 树兰（博鳌）医院
+province: 海南省
+city: 琼海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000061
+  status: filed
+  cfdi_company_id: 5FF3EFB1C0A80333538F1D8EEBA87135
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5ff3efb1c0a80333538f1d8eeba87135

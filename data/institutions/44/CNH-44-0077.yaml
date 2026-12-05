@@ -1,0 +1,37 @@
+id: CNH-44-0077
+name: 广东省第二人民医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000894
+  status: filed
+  cfdi_company_id: D666AB32C0A803334CCFEF20528E62F8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d666ab32c0a803334ccfef20528e62f8
+aliases:
+- name: 广东省应急医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://www.gd2h.com/site/column/145_1_20.html
+    accessed: '2026-09-05'
+- name: 广东省177医院
+  kind: historical
+  grade: A
+  valid_from: '1998'
+  valid_to: '2004'
+  evidence:
+  - url: https://www.gd2h.com/site/column/145_1_20.html
+    accessed: '2026-09-05'
+- name: 解放军177医院
+  kind: historical
+  grade: A
+  valid_to: '1998'
+  evidence:
+  - url: https://www.gd2h.com/site/column/145_1_20.html
+    accessed: '2026-09-05'

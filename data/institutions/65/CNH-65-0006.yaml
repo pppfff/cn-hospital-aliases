@@ -1,0 +1,16 @@
+id: CNH-65-0006
+name: 新疆医科大学第一附属医院
+province: 新疆维吾尔自治区
+city: 乌鲁木齐市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000068
+  status: filed
+  cfdi_company_id: C96CB6CFC0A80333106C5822B7F9113E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c96cb6cfc0a80333106c5822b7f9113e
+  ror: https://ror.org/02qx1ae98

@@ -1,0 +1,15 @@
+id: CNH-15-0018
+name: 赤峰市宁城县中心医院
+province: 内蒙古自治区
+city: 赤峰市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000157
+  status: filed
+  cfdi_company_id: 02BBB58BC0A8033357A4AD26C04C44EA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-02bbb58bc0a8033357a4ad26c04c44ea

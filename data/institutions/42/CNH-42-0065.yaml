@@ -1,0 +1,15 @@
+id: CNH-42-0065
+name: 中国人民解放军联勤保障部队第九九一医院
+province: 湖北省
+city: 襄阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000162
+  status: filed
+  cfdi_company_id: 1323705DC0A8033308B92CD05283F3F1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1323705dc0a8033308b92cd05283f3f1

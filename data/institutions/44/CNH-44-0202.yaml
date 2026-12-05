@@ -1,0 +1,15 @@
+id: CNH-44-0202
+name: 台山市人民医院
+province: 广东省
+city: 台山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000082
+  status: filed
+  cfdi_company_id: 29003C6AC0A803331BF9CFEAC37EDF81
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-29003c6ac0a803331bf9cfeac37edf81

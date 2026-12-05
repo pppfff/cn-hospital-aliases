@@ -1,0 +1,16 @@
+id: CNH-35-0018
+name: 福建医科大学附属第二医院
+province: 福建省
+city: 泉州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000850
+  status: filed
+  cfdi_company_id: 3CC724A6C0A80333710DD56A968DEC12
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3cc724a6c0a80333710dd56a968dec12
+  ror: https://ror.org/03wnxd135

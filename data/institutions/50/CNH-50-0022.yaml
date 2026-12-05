@@ -1,0 +1,15 @@
+id: CNH-50-0022
+name: 重庆市公共卫生医疗救治中心（重庆市传染病医院、重庆市公共卫生医疗救治中心医云在线互联网医院）
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000519
+  status: filed
+  cfdi_company_id: 3CAD4E85C0A8033356A27EC398BA7505
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3cad4e85c0a8033356a27ec398ba7505

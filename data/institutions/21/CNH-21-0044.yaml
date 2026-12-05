@@ -1,0 +1,15 @@
+id: CNH-21-0044
+name: 辽宁省健康产业集团铁煤总医院
+province: 辽宁省
+city: 铁岭市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000088
+  status: filed
+  cfdi_company_id: 755372F8C0A80333627D883716D6E4D4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-755372f8c0a80333627d883716d6e4d4

@@ -1,0 +1,15 @@
+id: CNH-52-0002
+name: 贵州医科大学附属医院
+province: 贵州省
+city: 贵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000034
+  status: filed
+  cfdi_company_id: 315D9BD6C0A803330FC5790F1CD2B3F3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-315d9bd6c0a803330fc5790f1cd2b3f3

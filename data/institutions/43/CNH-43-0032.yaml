@@ -1,0 +1,16 @@
+id: CNH-43-0032
+name: 长沙市第一医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000809
+  status: filed
+  cfdi_company_id: 13CD3688C0A8033335A695C8D55C6E3D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-13cd3688c0a8033335a695c8d55c6e3d
+  ror: https://ror.org/01sy5t684

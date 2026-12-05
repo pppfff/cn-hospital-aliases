@@ -1,0 +1,15 @@
+id: CNH-44-0100
+name: 阳江市人民医院
+province: 广东省
+city: 阳江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000157
+  status: filed
+  cfdi_company_id: B094FD32C0A803330B6C73EDFD444A15
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b094fd32c0a803330b6c73edfd444a15

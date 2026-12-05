@@ -1,0 +1,15 @@
+id: CNH-44-0141
+name: 广东医科大学附属第二医院
+province: 广东省
+city: 湛江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000011
+  status: filed
+  cfdi_company_id: 176C6B9AC0A80333499E44D94C9E2274
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-176c6b9ac0a80333499e44d94c9e2274

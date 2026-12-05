@@ -1,0 +1,15 @@
+id: CNH-44-0142
+name: 普宁市人民医院
+province: 广东省
+city: 揭阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000013
+  status: filed
+  cfdi_company_id: 87781A0CC0A8033358E62D5C29BFD6A8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-87781a0cc0a8033358e62d5c29bfd6a8

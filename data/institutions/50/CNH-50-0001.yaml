@@ -1,0 +1,22 @@
+id: CNH-50-0001
+name: 重庆市红十字会医院（江北区人民医院）
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000014
+  status: filed
+  cfdi_company_id: 29A0505AC0A8033367DA5B7F0B11734C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-29a0505ac0a8033367da5b7f0b11734c
+aliases:
+- name: 重庆市红十字会医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'

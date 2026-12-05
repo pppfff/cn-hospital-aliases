@@ -1,0 +1,15 @@
+id: CNH-45-0040
+name: 北海市人民医院
+province: 广西壮族自治区
+city: 北海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000150
+  status: filed
+  cfdi_company_id: AFD64064C0A8033330A63D213B95B3CF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-afd64064c0a8033330a63d213b95b3cf

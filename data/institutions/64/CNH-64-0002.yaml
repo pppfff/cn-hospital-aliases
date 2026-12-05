@@ -1,0 +1,16 @@
+id: CNH-64-0002
+name: 宁夏医科大学总医院
+province: 宁夏回族自治区
+city: 银川市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000212
+  status: filed
+  cfdi_company_id: 478DB37EC0A803334631163EC9328565
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-478db37ec0a803334631163ec9328565
+  ror: https://ror.org/049dkqr57

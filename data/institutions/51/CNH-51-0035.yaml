@@ -1,0 +1,15 @@
+id: CNH-51-0035
+name: 攀枝花市中西医结合医院
+province: 四川省
+city: 攀枝花市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000665
+  status: filed
+  cfdi_company_id: 55A74110C0A803330A342F23565EE0FC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-55a74110c0a803330a342f23565ee0fc

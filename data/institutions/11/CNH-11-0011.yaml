@@ -1,0 +1,24 @@
+id: CNH-11-0011
+name: 北京大学第三医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000091
+  status: filed
+  cfdi_company_id: 37551ED6C0A803335A0094CA2F2A9999
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+english_name: Peking University Third Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-37551ed6c0a803335a0094ca2f2a9999
+  ror: https://ror.org/04wwqze12
+aliases:
+- name: Peking University Third Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.puh3.net.cn/english/
+    accessed: '2026-09-05'

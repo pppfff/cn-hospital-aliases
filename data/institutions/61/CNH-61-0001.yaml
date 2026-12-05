@@ -1,0 +1,16 @@
+id: CNH-61-0001
+name: 陕西中医药大学附属医院
+province: 陕西省
+city: 咸阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000047
+  status: filed
+  cfdi_company_id: 55DCF7D2C0A8033343C3319E939E4D05
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-55dcf7d2c0a8033343c3319e939e4d05
+  ror: https://ror.org/041v5th48

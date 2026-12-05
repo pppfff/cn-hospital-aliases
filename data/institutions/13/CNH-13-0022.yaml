@@ -1,0 +1,15 @@
+id: CNH-13-0022
+name: 保定市第二中心医院
+province: 河北省
+city: 涿州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000442
+  status: filed
+  cfdi_company_id: 4B62B775C0A803335BEF7D675BD46C17
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4b62b775c0a803335bef7d675bd46c17

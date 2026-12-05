@@ -1,0 +1,15 @@
+id: CNH-36-0057
+name: 吉安市中心人民医院
+province: 江西省
+city: 吉安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000243
+  status: filed
+  cfdi_company_id: F80E8B52C0A803334AA0B0A3F8CC60E1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f80e8b52c0a803334aa0b0a3f8cc60e1

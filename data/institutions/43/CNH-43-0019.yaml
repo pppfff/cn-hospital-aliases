@@ -1,0 +1,15 @@
+id: CNH-43-0019
+name: 益阳市中心医院
+province: 湖南省
+city: 益阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000495
+  status: filed
+  cfdi_company_id: 0E380F7CC0A803334B87575EFC0CDDC9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0e380f7cc0a803334b87575efc0cddc9

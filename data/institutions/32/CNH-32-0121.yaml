@@ -1,0 +1,15 @@
+id: CNH-32-0121
+name: 南京市溧水区人民医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000106
+  status: filed
+  cfdi_company_id: E9F2206FC0A8033302D2F7B944F62685
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e9f2206fc0a8033302d2f7b944f62685

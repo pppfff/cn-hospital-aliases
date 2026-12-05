@@ -1,0 +1,15 @@
+id: CNH-36-0059
+name: 赣州市中医院
+province: 江西省
+city: 赣州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000210
+  status: filed
+  cfdi_company_id: 909E2FFEC0A803333E9AE7D980D60EF5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-909e2ffec0a803333e9ae7d980d60ef5

@@ -1,0 +1,15 @@
+id: CNH-50-0027
+name: 中国人民解放军陆军军医大学第一附属医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000733
+  status: filed
+  cfdi_company_id: A626D269C0A8033362210853C9CF33D2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a626d269c0a8033362210853c9cf33d2

@@ -1,0 +1,15 @@
+id: CNH-41-0005
+name: 新乡市中医院
+province: 河南省
+city: 新乡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000011
+  status: filed
+  cfdi_company_id: 0CDAC0CAC0A8033354B44B5530D6826B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0cdac0cac0a8033354b44b5530d6826b

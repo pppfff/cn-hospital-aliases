@@ -1,0 +1,15 @@
+id: CNH-36-0049
+name: 江西省疾病预防控制中心
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000142
+  status: filed
+  cfdi_company_id: 1DE8D8C8C0A803337D9A6E8A4F7357E5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1de8d8c8c0a803337d9a6e8a4f7357e5

@@ -1,0 +1,15 @@
+id: CNH-41-0143
+name: 汝州济仁糖尿病医院
+province: 河南省
+city: 汝州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000110
+  status: filed
+  cfdi_company_id: C90E7DD9C0A803330A1FBBB9057F39A8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c90e7dd9c0a803330a1fbbb9057f39a8

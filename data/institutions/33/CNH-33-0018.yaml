@@ -1,0 +1,25 @@
+id: CNH-33-0018
+name: 浙江大学医学院附属第二医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000192
+  status: filed
+  cfdi_company_id: 17BADD7FC0A8033348429F2C890AE1F6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+english_name: The Second Affiliated Hospital Zhejiang University School of Medicine
+identifiers:
+  legacy_v04: cnha-cfdi-17badd7fc0a8033348429f2c890ae1f6
+aliases:
+- name: The Second Affiliated Hospital Zhejiang University School of Medicine
+  kind: english
+  grade: A
+  evidence:
+  - url: https://en.z2hospital.com/
+    accessed: '2026-09-05'
+  - url: https://mse.zju.edu.cn/enmse/35303/list.htm
+    accessed: '2026-09-05'

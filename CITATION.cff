@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "cn-hospital-aliases: Filing-anchored Chinese hospital alias database"
+message: "If you use this dataset or library in clinical research or data engineering, please cite it as below."
+type: dataset
+authors:
+  - alias: pppfff
+repository-code: "https://github.com/pppfff/cn-hospital-aliases"
+url: "https://github.com/pppfff/cn-hospital-aliases"
+license: MIT
+version: "1.0.0"
+keywords:
+  - China
+  - hospital aliases
+  - clinical trials
+  - entity resolution
+  - NMPA
+  - CFDI

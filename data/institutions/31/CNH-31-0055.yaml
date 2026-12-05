@@ -1,0 +1,15 @@
+id: CNH-31-0055
+name: 上海市宝山区罗店医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000838
+  status: filed
+  cfdi_company_id: BF721F45C0A8033362EBB14485CA0B37
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bf721f45c0a8033362ebb14485ca0b37

@@ -1,0 +1,24 @@
+id: CNH-33-0024
+name: 浙江省肿瘤医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000300
+  status: filed
+  cfdi_company_id: 877DC8A7C0A803335E9CC239FA3A0B8D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+english_name: Zhejiang Cancer Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-877dc8a7c0a803335e9cc239fa3a0b8d
+  ror: https://ror.org/0144s0951
+aliases:
+- name: Zhejiang Cancer Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.zchospital.com/cn/scientific/info/134
+    accessed: '2026-09-05'

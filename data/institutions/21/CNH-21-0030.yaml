@@ -1,0 +1,15 @@
+id: CNH-21-0030
+name: 中国医科大学附属口腔医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000858
+  status: filed
+  cfdi_company_id: F8C1E47CC0A803334DBE2F6FBF805A37
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f8c1e47cc0a803334dbe2f6fbf805a37

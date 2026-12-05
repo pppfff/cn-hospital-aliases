@@ -1,0 +1,16 @@
+id: CNH-37-0030
+name: 潍坊市人民医院
+province: 山东省
+city: 潍坊市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000538
+  status: filed
+  cfdi_company_id: 0B707DD0C0A8033311CD017B78273291
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0b707dd0c0a8033311cd017b78273291
+  ror: https://ror.org/01xd2tj29

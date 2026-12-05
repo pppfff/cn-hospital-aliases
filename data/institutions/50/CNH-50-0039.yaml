@@ -1,0 +1,15 @@
+id: CNH-50-0039
+name: 重庆市长寿区人民医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000232
+  status: filed
+  cfdi_company_id: 5C73E70DC0A803333D1A6969D7B459FB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5c73e70dc0a803333d1a6969d7b459fb

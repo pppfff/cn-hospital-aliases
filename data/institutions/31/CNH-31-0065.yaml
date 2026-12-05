@@ -1,0 +1,15 @@
+id: CNH-31-0065
+name: 上海市第八人民医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000115
+  status: filed
+  cfdi_company_id: 87CF750CC0A80333063DC3B7B7C55E82
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-87cf750cc0a80333063dc3b7b7c55e82

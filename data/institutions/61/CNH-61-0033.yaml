@@ -1,0 +1,16 @@
+id: CNH-61-0033
+name: 咸阳市中心医院
+province: 陕西省
+city: 咸阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000077
+  status: filed
+  cfdi_company_id: B4BD52DEC0A803335D4F6537390BC5C7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b4bd52dec0a803335d4f6537390bc5c7
+  ror: https://ror.org/042g3qa69

@@ -1,0 +1,15 @@
+id: CNH-32-0123
+name: 淮安市第五人民医院
+province: 江苏省
+city: 淮安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000151
+  status: filed
+  cfdi_company_id: C992648CC0A803335B68281B994476BA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c992648cc0a803335b68281b994476ba

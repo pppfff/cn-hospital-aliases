@@ -1,0 +1,28 @@
+id: CNH-37-0013
+name: 山东第一医科大学附属皮肤病医院（山东省皮肤病性病防治研究所，山东省皮肤病医院）
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000138
+  status: filed
+  cfdi_company_id: E30CE946C0A8033351EE8F7C92FB0378
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e30ce946c0a8033351ee8f7c92fb0378
+aliases:
+- name: 山东省皮肤病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+- name: 山东第一医科大学附属皮肤病医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'

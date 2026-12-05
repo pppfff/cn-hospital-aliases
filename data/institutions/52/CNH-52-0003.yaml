@@ -1,0 +1,15 @@
+id: CNH-52-0003
+name: 贵州中医药大学第一附属医院
+province: 贵州省
+city: 贵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000108
+  status: filed
+  cfdi_company_id: 3F9AFE03C0A80333561B33321364B83A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3f9afe03c0a80333561b33321364b83a

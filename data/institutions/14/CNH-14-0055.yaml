@@ -1,0 +1,15 @@
+id: CNH-14-0055
+name: 运城市第二医院
+province: 山西省
+city: 运城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000150
+  status: filed
+  cfdi_company_id: 910AC4B8C0A803331F9A11CADEEBA039
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-910ac4b8c0a803331f9a11cadeeba039

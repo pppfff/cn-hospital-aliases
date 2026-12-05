@@ -1,0 +1,15 @@
+id: CNH-32-0066
+name: 苏州大学附属儿童医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000880
+  status: filed
+  cfdi_company_id: B315F94BC0A803331B06EF5F2A069D37
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b315f94bc0a803331b06ef5f2a069d37

@@ -1,0 +1,15 @@
+id: CNH-36-0037
+name: 赣州市第五人民医院
+province: 江西省
+city: 赣州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000098
+  status: filed
+  cfdi_company_id: BFEFB3CBC0A8033312ABF777594FAFB9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bfefb3cbc0a8033312abf777594fafb9

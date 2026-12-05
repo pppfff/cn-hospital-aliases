@@ -1,0 +1,23 @@
+id: CNH-37-0004
+name: 山东大学齐鲁医院
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000031
+  status: filed
+  cfdi_company_id: 3CA9EE0FC0A803331E2817E89DD297D8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: Qilu Hospital of Shandong University
+identifiers:
+  legacy_v04: cnha-cfdi-3ca9ee0fc0a803331e2817e89dd297d8
+aliases:
+- name: Qilu Hospital of Shandong University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://qiluhospital.com/show-313-17491-1.html
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-32-0122
+name: 淮安市第三人民医院
+province: 江苏省
+city: 淮安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000142
+  status: filed
+  cfdi_company_id: DF6D6A05C0A803330E1CF3BF096633F7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-df6d6a05c0a803330e1cf3bf096633f7

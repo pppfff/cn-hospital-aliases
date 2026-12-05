@@ -1,0 +1,15 @@
+id: CNH-37-0069
+name: 菏泽市中医医院
+province: 山东省
+city: 菏泽市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000094
+  status: filed
+  cfdi_company_id: 6CC58965C0A803332148357040486999
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6cc58965c0a803332148357040486999

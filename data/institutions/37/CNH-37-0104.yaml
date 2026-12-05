@@ -1,0 +1,15 @@
+id: CNH-37-0104
+name: 青岛市精神卫生中心（青岛市第七人民医院、青岛市心理咨询中心）
+province: 山东省
+city: 青岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000208
+  status: filed
+  cfdi_company_id: 5FAAA0C6C0A80333082904A534510FC9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5faaa0c6c0a80333082904a534510fc9

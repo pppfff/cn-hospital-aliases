@@ -1,0 +1,16 @@
+id: CNH-32-0082
+name: 常熟市第二人民医院
+province: 江苏省
+city: 常熟市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000128
+  status: filed
+  cfdi_company_id: 1D1F6FA7C0A803337DCA45F72AC95976
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1d1f6fa7c0a803337dca45f72ac95976
+  ror: https://ror.org/029ys9z53

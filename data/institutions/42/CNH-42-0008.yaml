@@ -1,0 +1,15 @@
+id: CNH-42-0008
+name: 武汉大学口腔医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000085
+  status: filed
+  cfdi_company_id: F4C8C944C0A803333B22ACDA975E3467
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f4c8c944c0a803333b22acda975e3467

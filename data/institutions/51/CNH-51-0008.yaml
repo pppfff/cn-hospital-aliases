@@ -1,0 +1,16 @@
+id: CNH-51-0008
+name: 绵阳市中心医院
+province: 四川省
+city: 绵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000123
+  status: filed
+  cfdi_company_id: 556FC35AC0A8033337B37344BCE4537D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-556fc35ac0a8033337b37344bce4537d
+  ror: https://ror.org/00s528j33

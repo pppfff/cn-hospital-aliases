@@ -1,0 +1,15 @@
+id: CNH-37-0059
+name: 日照市中医医院
+province: 山东省
+city: 日照市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000946
+  status: filed
+  cfdi_company_id: B4DDE559C0A8033361F23673FE528D16
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b4dde559c0a8033361f23673fe528d16

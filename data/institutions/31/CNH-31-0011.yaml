@@ -1,0 +1,16 @@
+id: CNH-31-0011
+name: 上海交通大学医学院附属仁济医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000105
+  status: filed
+  cfdi_company_id: D482F73EC0A8033332700273742C74B6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d482f73ec0a8033332700273742c74b6
+  ror: https://ror.org/03ypbx660

@@ -1,0 +1,28 @@
+id: CNH-37-0119
+name: 北京中医药大学东方医院枣庄医院（枣庄市中医医院）
+province: 山东省
+city: 枣庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000164
+  status: filed
+  cfdi_company_id: 3D748500C0A80333131B2536107362CE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3d748500c0a80333131b2536107362ce
+aliases:
+- name: 枣庄市中医医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'
+- name: 北京中医药大学东方医院枣庄医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'

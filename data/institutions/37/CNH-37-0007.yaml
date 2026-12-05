@@ -1,0 +1,16 @@
+id: CNH-37-0007
+name: 山东省立医院
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000083
+  status: filed
+  cfdi_company_id: FDAB536CC0A8033331F709E0EB34965D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fdab536cc0a8033331f709e0eb34965d
+  ror: https://ror.org/02ar2nf05

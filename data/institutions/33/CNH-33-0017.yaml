@@ -1,0 +1,15 @@
+id: CNH-33-0017
+name: 浙江大学医学院附属第四医院
+province: 浙江省
+city: 义乌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000183
+  status: filed
+  cfdi_company_id: 572039F3C0A803335BA6BA09AD91E06C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-572039f3c0a803335ba6ba09ad91e06c

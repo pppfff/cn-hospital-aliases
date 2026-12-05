@@ -1,0 +1,15 @@
+id: CNH-32-0052
+name: 江苏省中医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000760
+  status: filed
+  cfdi_company_id: 1EDC6A56C0A803335D7E58403B731B46
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1edc6a56c0a803335d7e58403b731b46

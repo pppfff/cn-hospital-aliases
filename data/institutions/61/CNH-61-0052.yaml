@@ -1,0 +1,15 @@
+id: CNH-61-0052
+name: 宝鸡市中医医院
+province: 陕西省
+city: 宝鸡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000274
+  status: filed
+  cfdi_company_id: C063E4A4C0A80333227F25D41A3147E3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c063e4a4c0a80333227f25d41a3147e3

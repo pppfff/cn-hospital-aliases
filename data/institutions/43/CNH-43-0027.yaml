@@ -1,0 +1,16 @@
+id: CNH-43-0027
+name: 常德市第一人民医院
+province: 湖南省
+city: 常德市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000747
+  status: filed
+  cfdi_company_id: 19E0F103C0A803336EBD2C700E31AC50
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-19e0f103c0a803336ebd2c700e31ac50
+  ror: https://ror.org/02h2ywm64

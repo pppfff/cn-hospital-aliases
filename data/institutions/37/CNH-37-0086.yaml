@@ -1,0 +1,16 @@
+id: CNH-37-0086
+name: 新泰市人民医院
+province: 山东省
+city: 泰安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000212
+  status: filed
+  cfdi_company_id: 1B72DDD0C0A8033374B1791F5E1FDE99
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1b72ddd0c0a8033374b1791f5e1fde99
+  ror: https://ror.org/02qyk0j27

@@ -1,0 +1,15 @@
+id: CNH-36-0030
+name: 井冈山大学附属医院
+province: 江西省
+city: 吉安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000971
+  status: filed
+  cfdi_company_id: 0D3C3EBCC0A803333EB862552E5B3C95
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0d3c3ebcc0a803333eb862552e5b3c95

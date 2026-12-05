@@ -1,0 +1,15 @@
+id: CNH-13-0065
+name: 邯郸邯钢医院
+province: 河北省
+city: 邯郸市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000263
+  status: filed
+  cfdi_company_id: BF07B66AC0A80333463A319B0550FFCC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bf07b66ac0a80333463a319b0550ffcc

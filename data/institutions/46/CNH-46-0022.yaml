@@ -1,0 +1,22 @@
+id: CNH-46-0022
+name: 儋州市人民医院（儋州市人民医院医疗集团总院）
+province: 海南省
+city: 儋州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000025
+  status: filed
+  cfdi_company_id: A47ED180C0A8033378B54C5FC15A2892
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a47ed180c0a8033378b54c5fc15a2892
+aliases:
+- name: 儋州市人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'

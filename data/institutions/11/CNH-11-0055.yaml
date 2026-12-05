@@ -1,0 +1,15 @@
+id: CNH-11-0055
+name: 中国人民解放军空军特色医学中心
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000790
+  status: filed
+  cfdi_company_id: FE7CBAD5C0A8033313800143E2D52FE0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fe7cbad5c0a8033313800143e2d52fe0

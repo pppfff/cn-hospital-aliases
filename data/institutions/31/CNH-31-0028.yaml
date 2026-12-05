@@ -1,0 +1,15 @@
+id: CNH-31-0028
+name: 上海健康医学院附属崇明医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000328
+  status: filed
+  cfdi_company_id: 4FDF6C36C0A803335941BBBC7FD14469
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4fdf6c36c0a803335941bbbc7fd14469

@@ -1,0 +1,15 @@
+id: CNH-43-0008
+name: 长沙市第三医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000156
+  status: filed
+  cfdi_company_id: F50251D2C0A803332759365EA2B859DE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f50251d2c0a803332759365ea2b859de

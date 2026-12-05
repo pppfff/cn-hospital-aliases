@@ -1,0 +1,15 @@
+id: CNH-44-0185
+name: 东莞市第七人民医院
+province: 广东省
+city: 东莞市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000182
+  status: filed
+  cfdi_company_id: D7DCF2D3C0A803336C1272D3E27E695D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d7dcf2d3c0a803336c1272d3e27e695d

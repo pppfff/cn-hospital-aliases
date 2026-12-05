@@ -1,0 +1,41 @@
+id: CNH-37-0092
+name: 淄博市传染病医院（淄博市第四人民医院、淄博市肿瘤医院、淄博市鲁中中医院）
+province: 山东省
+city: 淄博市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000028
+  status: filed
+  cfdi_company_id: A14C19F7C0A8033314A9AD2B71F5A68F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a14c19f7c0a8033314a9ad2b71f5a68f
+  ror: https://ror.org/00h626c53
+aliases:
+- name: 淄博市第四人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 淄博市肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 淄博市鲁中中医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 淄博市传染病医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

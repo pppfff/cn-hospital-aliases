@@ -1,0 +1,15 @@
+id: CNH-11-0009
+name: 首都医科大学附属北京天坛医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000060
+  status: filed
+  cfdi_company_id: 60A554D0C0A8033353C28BF5ACFAA1B1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-60a554d0c0a8033353c28bf5acfaa1b1

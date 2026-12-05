@@ -1,0 +1,15 @@
+id: CNH-44-0026
+name: 广东省疾病预防控制中心（广东省预防医学科学院）
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000143
+  status: filed
+  cfdi_company_id: AEB61B7FC0A803333B768C85014AD3E0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-aeb61b7fc0a803333b768c85014ad3e0

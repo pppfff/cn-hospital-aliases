@@ -1,0 +1,15 @@
+id: CNH-36-0061
+name: 玉山县中医院
+province: 江西省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000285
+  status: filed
+  cfdi_company_id: A130746FC0A8033305CB80E2AA956FAA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a130746fc0a8033305cb80e2aa956faa

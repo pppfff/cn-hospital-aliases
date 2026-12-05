@@ -1,0 +1,29 @@
+id: CNH-44-0073
+name: 中山市博爱医院（中山市妇幼保健院）
+province: 广东省
+city: 中山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000802
+  status: filed
+  cfdi_company_id: 6E097590C0A803337AD35F0DD5F34BA6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6e097590c0a803337ad35f0dd5f34ba6
+  ror: https://ror.org/0440kgc56
+aliases:
+- name: 中山市妇幼保健院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: 中山市博爱医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'

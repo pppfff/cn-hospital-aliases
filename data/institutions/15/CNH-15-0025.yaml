@@ -1,0 +1,28 @@
+id: CNH-15-0025
+name: 赤峰市肿瘤医院（赤峰大学第二附属医院）
+province: 内蒙古自治区
+city: 赤峰市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000001
+  status: filed
+  cfdi_company_id: F1C88EFEC0A80333725B47A733C1A079
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f1c88efec0a80333725b47a733c1a079
+aliases:
+- name: 赤峰大学第二附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+    accessed: '2026-09-05'
+- name: 赤峰市肿瘤医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+    accessed: '2026-09-05'

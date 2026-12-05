@@ -1,0 +1,16 @@
+id: CNH-51-0058
+name: 广元市第一人民医院
+province: 四川省
+city: 广元市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000038
+  status: filed
+  cfdi_company_id: 190386FCC0A803330E2442E89EA33FA7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-190386fcc0a803330e2442e89ea33fa7
+  ror: https://ror.org/004v3m339

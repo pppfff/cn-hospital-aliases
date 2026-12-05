@@ -1,0 +1,22 @@
+id: CNH-41-0127
+name: 登封市人民医院（登封市总医院）
+province: 河南省
+city: 登封市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000106
+  status: filed
+  cfdi_company_id: 4FA345FEC0A803330FF2441744C11A4A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4fa345fec0a803330ff2441744c11a4a
+aliases:
+- name: 登封市人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'

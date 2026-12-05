@@ -1,0 +1,24 @@
+id: CNH-35-0015
+name: 福建省肿瘤医院
+province: 福建省
+city: 福州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000620
+  status: filed
+  cfdi_company_id: 8943F31AC0A80333354A0DF6962A1108
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+english_name: Fujian Cancer Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-8943f31ac0a80333354a0df6962a1108
+  ror: https://ror.org/058ms9w43
+aliases:
+- name: Fujian Cancer Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://fjmuxb.fjmu.edu.cn/fjykdxxb/site/menus/20211222105233001
+    accessed: '2026-09-05'

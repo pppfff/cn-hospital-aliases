@@ -1,0 +1,22 @@
+id: CNH-33-0109
+name: 杭州市临安区第一人民医院（杭州市临安区第一人民医院医共体）
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000145
+  status: filed
+  cfdi_company_id: 5F712753C0A803331D370B9B32D5890F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5f712753c0a803331d370b9b32d5890f
+aliases:
+- name: 杭州市临安区第一人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'

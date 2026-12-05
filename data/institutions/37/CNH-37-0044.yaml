@@ -1,0 +1,15 @@
+id: CNH-37-0044
+name: 山东医药大学附属医院
+province: 山东省
+city: 滨州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000784
+  status: filed
+  cfdi_company_id: D4368104C0A803337AEDDA0CEBF8AF26
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d4368104c0a803337aedda0cebf8af26

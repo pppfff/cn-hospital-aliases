@@ -1,0 +1,16 @@
+id: CNH-12-0026
+name: 天津市海河医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000719
+  status: filed
+  cfdi_company_id: FEF887CDC0A803330C1EB15F1B49A708
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fef887cdc0a803330c1eb15f1b49a708
+  ror: https://ror.org/05m762q77

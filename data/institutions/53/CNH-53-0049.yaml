@@ -1,0 +1,28 @@
+id: CNH-53-0049
+name: 红河州滇南中心医院（个旧市人民医院）
+province: 云南省
+city: 红河州个旧市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000120
+  status: filed
+  cfdi_company_id: FA588F6AC0A803337E9E5605320DB207
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fa588f6ac0a803337e9e5605320db207
+aliases:
+- name: 个旧市人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'
+- name: 红河州滇南中心医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'

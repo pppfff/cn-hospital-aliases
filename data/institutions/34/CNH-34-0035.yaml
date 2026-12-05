@@ -1,0 +1,15 @@
+id: CNH-34-0035
+name: 淮南东方医院集团总医院
+province: 安徽省
+city: 淮南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000089
+  status: filed
+  cfdi_company_id: D56B7D1FC0A8033345B453762C44AD9F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d56b7d1fc0a8033345b453762c44ad9f

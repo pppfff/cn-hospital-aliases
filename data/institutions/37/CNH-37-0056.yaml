@@ -1,0 +1,15 @@
+id: CNH-37-0056
+name: 临沂市妇幼保健院
+province: 山东省
+city: 临沂市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000909
+  status: filed
+  cfdi_company_id: 019BD4FDC0A80333295037ED6C30E5EF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-019bd4fdc0a80333295037ed6c30e5ef

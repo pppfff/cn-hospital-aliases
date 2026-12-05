@@ -1,0 +1,15 @@
+id: CNH-32-0031
+name: 徐州市中心医院
+province: 江苏省
+city: 徐州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000635
+  status: filed
+  cfdi_company_id: 36B041DBC0A803331FC35DA69D2EB2BD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-36b041dbc0a803331fc35da69d2eb2bd

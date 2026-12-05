@@ -1,0 +1,16 @@
+id: CNH-32-0073
+name: 苏州市第五人民医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000940
+  status: filed
+  cfdi_company_id: F723A667C0A803337BBBD1A71A8A05C0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f723a667c0a803337bbbd1a71a8a05c0
+  ror: https://ror.org/05jy72h47

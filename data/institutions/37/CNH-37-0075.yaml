@@ -1,0 +1,15 @@
+id: CNH-37-0075
+name: 宁津县人民医院
+province: 山东省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000077
+  status: filed
+  cfdi_company_id: 63BED629C0A803330308A4A9D73CBBC6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-63bed629c0a803330308a4a9d73cbbc6

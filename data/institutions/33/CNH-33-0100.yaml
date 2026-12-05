@@ -1,0 +1,22 @@
+id: CNH-33-0100
+name: 宁波市奉化区人民医院（宁波市奉化区人民医院医共体总院）
+province: 浙江省
+city: 宁波市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000223
+  status: filed
+  cfdi_company_id: BB1CC0B4C0A8033314481F126E4CCA9A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bb1cc0b4c0a8033314481f126e4cca9a
+aliases:
+- name: 宁波市奉化区人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

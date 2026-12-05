@@ -1,0 +1,15 @@
+id: CNH-43-0034
+name: 湖南中医药大学第二附属医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000822
+  status: filed
+  cfdi_company_id: 769C4026C0A8033301555339308A3432
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-769c4026c0a8033301555339308a3432

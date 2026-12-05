@@ -1,0 +1,24 @@
+id: CNH-21-0004
+name: 中国医科大学附属第一医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000106
+  status: filed
+  cfdi_company_id: 066B931BC0A8033351202887A2FD71FA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+english_name: The First Hospital of China Medical University
+identifiers:
+  legacy_v04: cnha-cfdi-066b931bc0a8033351202887a2fd71fa
+  ror: https://ror.org/04wjghj95
+aliases:
+- name: The First Hospital of China Medical University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://yizhe.dmu.edu.cn/article/doi/10.12014/j.issn.1002-0772.2016.06a.17
+    accessed: '2026-09-05'

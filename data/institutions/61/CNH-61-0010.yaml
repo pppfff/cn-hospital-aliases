@@ -1,0 +1,15 @@
+id: CNH-61-0010
+name: 三二〇一医院
+province: 陕西省
+city: 汉中市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000335
+  status: filed
+  cfdi_company_id: AB43E0F9C0A803330E4FCFC4B379E775
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ab43e0f9c0a803330e4fcfc4b379e775

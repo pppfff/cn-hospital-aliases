@@ -1,0 +1,15 @@
+id: CNH-41-0118
+name: 兰考县中医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000031
+  status: filed
+  cfdi_company_id: C085A3A8C0A803332AAD7B77B9F60BBF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c085a3a8c0a803332aad7b77b9f60bbf

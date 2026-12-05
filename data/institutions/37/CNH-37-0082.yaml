@@ -1,0 +1,15 @@
+id: CNH-37-0082
+name: 青岛市公共卫生临床中心（山东省公共卫生临床中心青岛分中心、青岛市第六人民医院、青岛市传染病医院、青岛肝病研究所）
+province: 山东省
+city: 青岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000109
+  status: filed
+  cfdi_company_id: 0E4A6687C0A803333186D8EFFEE283F2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0e4a6687c0a803333186d8effee283f2

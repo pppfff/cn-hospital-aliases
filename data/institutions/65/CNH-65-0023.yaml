@@ -1,0 +1,15 @@
+id: CNH-65-0023
+name: 阿克苏地区第一人民医院
+province: 新疆维吾尔自治区
+city: 阿克苏地区
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000081
+  status: filed
+  cfdi_company_id: AD1F9A0FC0A803331FF2591D7A43FA61
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ad1f9a0fc0a803331ff2591d7a43fa61

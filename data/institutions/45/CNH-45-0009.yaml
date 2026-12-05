@@ -1,0 +1,16 @@
+id: CNH-45-0009
+name: 广西壮族自治区人民医院
+province: 广西壮族自治区
+city: 南宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000564
+  status: filed
+  cfdi_company_id: 178E4AF7C0A80333007A1E99B7A2DA53
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-178e4af7c0a80333007a1e99b7a2da53
+  ror: https://ror.org/02aa8kj12

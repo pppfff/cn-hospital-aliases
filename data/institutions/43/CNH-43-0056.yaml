@@ -1,0 +1,28 @@
+id: CNH-43-0056
+name: 湘西土家族苗族自治州人民医院（吉首大学第一附属医院）
+province: 湖南省
+city: 吉首市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000051
+  status: filed
+  cfdi_company_id: B674E3DEC0A803337A4B8EEA5625FEE6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b674e3dec0a803337a4b8eea5625fee6
+aliases:
+- name: 吉首大学第一附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'
+- name: 湘西土家族苗族自治州人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'

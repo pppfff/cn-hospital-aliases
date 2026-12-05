@@ -1,0 +1,15 @@
+id: CNH-32-0079
+name: 靖江市人民医院
+province: 江苏省
+city: 泰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000095
+  status: filed
+  cfdi_company_id: F92BCF02C0A8033346E10FEE4EEDA16C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f92bcf02c0a8033346e10fee4eeda16c

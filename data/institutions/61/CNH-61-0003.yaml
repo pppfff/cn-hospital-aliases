@@ -1,0 +1,15 @@
+id: CNH-61-0003
+name: 陕西省疾病预防控制中心（陕西省预防医学研究所）免疫规划所（疫苗临床评价中心）
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000128
+  status: filed
+  cfdi_company_id: CBE52C70C0A8033341F21F22C171D5BE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cbe52c70c0a8033341f21f22c171d5be

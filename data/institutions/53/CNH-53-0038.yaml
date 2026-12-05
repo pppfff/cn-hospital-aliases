@@ -1,0 +1,15 @@
+id: CNH-53-0038
+name: 大理白族自治州人民医院 云南省滇西中心医院
+province: 云南省
+city: 大理市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000033
+  status: filed
+  cfdi_company_id: 5FC1C993C0A803332DECB90ADBB6586B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5fc1c993c0a803332decb90adbb6586b

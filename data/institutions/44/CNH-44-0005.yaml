@@ -1,0 +1,15 @@
+id: CNH-44-0005
+name: 广州中医药大学深圳医院（福田）
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000039
+  status: filed
+  cfdi_company_id: E4B875C9C0A803337EBFF76A357C57C5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e4b875c9c0a803337ebff76a357c57c5

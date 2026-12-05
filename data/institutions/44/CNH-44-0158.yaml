@@ -1,0 +1,15 @@
+id: CNH-44-0158
+name: 汕头大学精神卫生中心
+province: 广东省
+city: 汕头市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000207
+  status: filed
+  cfdi_company_id: ED1DA4A7C0A803333AB6ACEA7F85382C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ed1da4a7c0a803333ab6acea7f85382c

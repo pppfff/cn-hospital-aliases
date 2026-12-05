@@ -1,0 +1,28 @@
+id: CNH-43-0082
+name: 醴陵市中医院(醴陵市一医院)
+province: 湖南省
+city: 株洲市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000064
+  status: filed
+  cfdi_company_id: 19CC8567C0A80333065EB186FF823080
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-19cc8567c0a80333065eb186ff823080
+aliases:
+- name: 醴陵市一医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'
+- name: 醴陵市中医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'

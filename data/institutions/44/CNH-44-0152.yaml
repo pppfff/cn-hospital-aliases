@@ -1,0 +1,16 @@
+id: CNH-44-0152
+name: 开平市中心医院
+province: 广东省
+city: 开平市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000115
+  status: filed
+  cfdi_company_id: B2C8B7B4C0A80333148B83D0D809FD72
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b2c8b7b4c0a80333148b83d0d809fd72
+  ror: https://ror.org/04ac7y941

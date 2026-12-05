@@ -1,0 +1,15 @@
+id: CNH-32-0042
+name: 连云港市中医院
+province: 江苏省
+city: 连云港市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000724
+  status: filed
+  cfdi_company_id: 9CEB039FC0A803336F8D64DE0F412917
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9ceb039fc0a803336f8d64de0f412917

@@ -1,0 +1,15 @@
+id: CNH-14-0017
+name: 阳泉煤业（集团）有限责任公司总医院
+province: 山西省
+city: 阳泉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000609
+  status: filed
+  cfdi_company_id: 32E224F3C0A803330EFDDB7C1113C22F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-32e224f3c0a803330efddb7c1113c22f

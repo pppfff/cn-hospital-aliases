@@ -1,0 +1,15 @@
+id: CNH-43-0028
+name: 长沙珂信肿瘤医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000754
+  status: filed
+  cfdi_company_id: B17664B2C0A803333D0E9A546366DBE5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b17664b2c0a803333d0e9a546366dbe5

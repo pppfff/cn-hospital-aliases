@@ -1,0 +1,15 @@
+id: CNH-33-0001
+name: 嘉兴市第二医院
+province: 浙江省
+city: 嘉兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000011
+  status: filed
+  cfdi_company_id: 4D13BAE6C0A803331AD359E36420EEB3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4d13bae6c0a803331ad359e36420eeb3

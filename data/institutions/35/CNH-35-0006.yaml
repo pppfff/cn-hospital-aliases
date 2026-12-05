@@ -1,0 +1,23 @@
+id: CNH-35-0006
+name: 福建医科大学附属协和医院
+province: 福建省
+city: 福州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000314
+  status: filed
+  cfdi_company_id: D9FC6752C0A8033353AB9A1CFB4D52FE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+english_name: Fujian Medical University Union Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-d9fc6752c0a8033353ab9a1cfb4d52fe
+aliases:
+- name: Fujian Medical University Union Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://fjmuxb.fjmu.edu.cn/fjykdxxb/site/menus/20211222105233001
+    accessed: '2026-09-05'

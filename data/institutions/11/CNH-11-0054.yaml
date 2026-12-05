@@ -1,0 +1,15 @@
+id: CNH-11-0054
+name: 中国人民解放军火箭军特色医学中心
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000777
+  status: filed
+  cfdi_company_id: 02938FD2C0A803335BA593D7D4DACE72
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-02938fd2c0a803335ba593d7d4dace72

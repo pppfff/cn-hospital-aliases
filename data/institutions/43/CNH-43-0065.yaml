@@ -1,0 +1,15 @@
+id: CNH-43-0065
+name: 湘潭市中医医院
+province: 湖南省
+city: 湘潭市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000267
+  status: filed
+  cfdi_company_id: FAF6FC6FC0A803333140DDD1F9C26882
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-faf6fc6fc0a803333140ddd1f9c26882

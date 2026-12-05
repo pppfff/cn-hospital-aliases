@@ -1,0 +1,15 @@
+id: CNH-43-0018
+name: 郴州市第一人民医院
+province: 湖南省
+city: 郴州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000472
+  status: filed
+  cfdi_company_id: FE6A18C2C0A803330C03FDF400490605
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fe6a18c2c0a803330c03fdf400490605

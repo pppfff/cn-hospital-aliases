@@ -1,0 +1,15 @@
+id: CNH-32-0075
+name: 昆山市中医医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000028
+  status: filed
+  cfdi_company_id: E38D31EBC0A8033326320B4DE0F7F871
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e38d31ebc0a8033326320b4de0f7f871

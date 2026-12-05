@@ -1,0 +1,15 @@
+id: CNH-37-0021
+name: 山东省精神卫生中心
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000376
+  status: filed
+  cfdi_company_id: 418CEA56C0A80333432FE39A629B9E90
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-418cea56c0a80333432fe39a629b9e90

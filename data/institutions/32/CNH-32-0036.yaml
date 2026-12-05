@@ -1,0 +1,15 @@
+id: CNH-32-0036
+name: 苏州市广济医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000693
+  status: filed
+  cfdi_company_id: 5F8BA16BC0A8033370791480D951BFFA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5f8ba16bc0a8033370791480d951bffa

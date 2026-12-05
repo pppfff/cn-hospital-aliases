@@ -1,0 +1,15 @@
+id: CNH-23-0004
+name: 大庆市第三医院
+province: 黑龙江省
+city: 大庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000057
+  status: filed
+  cfdi_company_id: 95D3D8F0C0A8033340B23482AD945906
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-95d3d8f0c0a8033340b23482ad945906

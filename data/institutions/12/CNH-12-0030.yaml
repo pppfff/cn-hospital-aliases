@@ -1,0 +1,15 @@
+id: CNH-12-0030
+name: 天津市肿瘤医院空港医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000099
+  status: filed
+  cfdi_company_id: BCF621DCC0A8033317E2B063548F94A6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bcf621dcc0a8033317e2b063548f94a6

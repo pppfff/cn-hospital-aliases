@@ -1,0 +1,28 @@
+id: CNH-35-0028
+name: 莆田学院附属医院（莆田市第二医院）
+province: 福建省
+city: 莆田市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000103
+  status: filed
+  cfdi_company_id: E9F3CD71C0A803336663E3219A622134
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e9f3cd71c0a803336663e3219a622134
+aliases:
+- name: 莆田市第二医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'
+- name: 莆田学院附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'

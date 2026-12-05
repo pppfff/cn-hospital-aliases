@@ -1,0 +1,22 @@
+id: CNH-41-0130
+name: 郑州市妇幼保健院（郑州市妇幼保健计划生育服务中心）
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000191
+  status: filed
+  cfdi_company_id: 0EB2C497C0A80333678FD52655B5932E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0eb2c497c0a80333678fd52655b5932e
+aliases:
+- name: 郑州市妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+    accessed: '2026-09-05'

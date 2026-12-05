@@ -1,0 +1,16 @@
+id: CNH-41-0056
+name: 郑州大学第三附属医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000953
+  status: filed
+  cfdi_company_id: 5A977001C0A803332E59A866F980F41F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5a977001c0a803332e59a866f980f41f
+  ror: https://ror.org/039nw9e11

@@ -1,0 +1,15 @@
+id: CNH-14-0033
+name: 晋城市人民医院
+province: 山西省
+city: 晋城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000152
+  status: filed
+  cfdi_company_id: C0E57AC3C0A80333317C18C04A1DF27C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c0e57ac3c0a80333317c18c04a1df27c

@@ -1,0 +1,16 @@
+id: CNH-51-0042
+name: 川北医学院附属医院
+province: 四川省
+city: 南充市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000762
+  status: filed
+  cfdi_company_id: 464B547AC0A8033331338D0E08E74859
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-464b547ac0a8033331338d0e08e74859
+  ror: https://ror.org/01673gn35

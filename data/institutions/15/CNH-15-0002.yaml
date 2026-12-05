@@ -1,0 +1,16 @@
+id: CNH-15-0002
+name: 包头市中心医院
+province: 内蒙古自治区
+city: 包头市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000210
+  status: filed
+  cfdi_company_id: 5C297385C0A803334317FC3900954E03
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5c297385c0a803334317fc3900954e03
+  ror: https://ror.org/031pkxq11

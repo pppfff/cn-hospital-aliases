@@ -1,0 +1,15 @@
+id: CNH-33-0088
+name: 平湖市第一人民医院
+province: 浙江省
+city: 平湖市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000291
+  status: filed
+  cfdi_company_id: 0C836A42C0A803335DDEE99C02A0D6F0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0c836a42c0a803335ddee99c02a0d6f0

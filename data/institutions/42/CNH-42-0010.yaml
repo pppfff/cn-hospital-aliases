@@ -1,0 +1,29 @@
+id: CNH-42-0010
+name: 武汉市中西医结合医院（武汉市第一医院）
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000096
+  status: filed
+  cfdi_company_id: 60F5B325C0A803331A6F8A0D94E41C3C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-60f5b325c0a803331a6f8a0d94e41c3c
+  ror: https://ror.org/021ty3131
+aliases:
+- name: 武汉市第一医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'
+- name: 武汉市中西医结合医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,28 @@
+id: CNH-32-0139
+name: 常州市老年病医院(常州市第七人民医院)
+province: 江苏省
+city: 常州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000192
+  status: filed
+  cfdi_company_id: F8468903C0A8033357740B0165FCDABF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f8468903c0a8033357740b0165fcdabf
+aliases:
+- name: 常州市第七人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+    accessed: '2026-09-05'
+- name: 常州市老年病医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+    accessed: '2026-09-05'

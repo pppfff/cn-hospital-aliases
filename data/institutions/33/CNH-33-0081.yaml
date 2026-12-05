@@ -1,0 +1,15 @@
+id: CNH-33-0081
+name: 永康市第一人民医院
+province: 浙江省
+city: 永康市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000167
+  status: filed
+  cfdi_company_id: CA580B2BC0A803331037A23AF565E552
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ca580b2bc0a803331037a23af565e552

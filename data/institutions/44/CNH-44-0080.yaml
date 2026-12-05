@@ -1,0 +1,15 @@
+id: CNH-44-0080
+name: 中山大学附属第八医院（深圳福田）
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000922
+  status: filed
+  cfdi_company_id: 01E7C530C0A8033376DFCFBB36ACA1E9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-01e7c530c0a8033376dfcfbb36aca1e9

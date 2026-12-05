@@ -1,0 +1,15 @@
+id: CNH-21-0010
+name: 沈阳市骨科医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000280
+  status: filed
+  cfdi_company_id: 9B169B4EC0A803331FC40E01381D5928
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9b169b4ec0a803331fc40e01381d5928

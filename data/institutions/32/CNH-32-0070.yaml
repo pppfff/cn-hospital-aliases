@@ -1,0 +1,15 @@
+id: CNH-32-0070
+name: 连云港市立东方医院
+province: 江苏省
+city: 连云港市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000895
+  status: filed
+  cfdi_company_id: 0D2D831BC0A8033307B3882B495D0999
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0d2d831bc0a8033307b3882b495d0999

@@ -1,0 +1,15 @@
+id: CNH-32-0129
+name: 常州市儿童医院
+province: 江苏省
+city: 常州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000072
+  status: filed
+  cfdi_company_id: 5CA01337C0A803333A3F96EF613C7C7A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5ca01337c0a803333a3f96ef613c7c7a

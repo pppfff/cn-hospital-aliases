@@ -1,0 +1,29 @@
+id: CNH-43-0024
+name: 长沙市第四医院(长沙市中西医结合医院）
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000650
+  status: filed
+  cfdi_company_id: 0F96CA2BC0A80333003C85B5667DFB42
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0f96ca2bc0a80333003c85b5667dfb42
+  ror: https://ror.org/01wkath48
+aliases:
+- name: 长沙市中西医结合医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'
+- name: 长沙市第四医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'

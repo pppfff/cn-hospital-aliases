@@ -1,0 +1,15 @@
+id: CNH-32-0064
+name: 中国医学科学院皮肤病医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000835
+  status: filed
+  cfdi_company_id: E9EC44CBC0A8033372A23AE1D040DB1E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e9ec44cbc0a8033372a23ae1d040db1e

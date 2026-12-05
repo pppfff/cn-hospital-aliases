@@ -1,0 +1,15 @@
+id: CNH-34-0020
+name: 马鞍山市人民医院
+province: 安徽省
+city: 马鞍山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000929
+  status: filed
+  cfdi_company_id: 10F45D32C0A803331BD14D4CC712D232
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-10f45d32c0a803331bd14d4cc712d232

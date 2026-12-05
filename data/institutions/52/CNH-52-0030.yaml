@@ -1,0 +1,15 @@
+id: CNH-52-0030
+name: 黔东南苗族侗族自治州人民医院国家药物临床试验机构
+province: 贵州省
+city: 凯里市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000113
+  status: filed
+  cfdi_company_id: 45F00527C0A80333591DE54480937C58
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-45f00527c0a80333591de54480937c58

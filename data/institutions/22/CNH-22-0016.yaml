@@ -1,0 +1,15 @@
+id: CNH-22-0016
+name: 吉林国文医院
+province: 吉林省
+city: 长春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000515
+  status: filed
+  cfdi_company_id: AB64FAB8C0A8033345CC5706D725BE6F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ab64fab8c0a8033345cc5706d725be6f

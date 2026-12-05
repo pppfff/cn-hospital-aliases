@@ -1,0 +1,15 @@
+id: CNH-15-0021
+name: 赤峰市中医蒙医医院
+province: 内蒙古自治区
+city: 赤峰市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000093
+  status: filed
+  cfdi_company_id: 03B10E4FC0A8033303B0CF0FB68F7311
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-03b10e4fc0a8033303b0cf0fb68f7311

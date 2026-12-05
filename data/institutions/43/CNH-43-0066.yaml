@@ -1,0 +1,15 @@
+id: CNH-43-0066
+name: 石门县人民医院
+province: 湖南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000064
+  status: filed
+  cfdi_company_id: A2071C70C0A803337A110D09AC66BB75
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a2071c70c0a803337a110d09ac66bb75

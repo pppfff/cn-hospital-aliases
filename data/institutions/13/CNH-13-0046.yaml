@@ -1,0 +1,15 @@
+id: CNH-13-0046
+name: 廊坊市人民医院
+province: 河北省
+city: 廊坊市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000116
+  status: filed
+  cfdi_company_id: E8C2A0FFC0A80333791DBBE86B48D9F4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e8c2a0ffc0a80333791dbbe86b48d9f4

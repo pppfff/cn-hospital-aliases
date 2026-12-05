@@ -1,0 +1,16 @@
+id: CNH-61-0026
+name: 宝鸡市中心医院
+province: 陕西省
+city: 宝鸡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000759
+  status: filed
+  cfdi_company_id: 16DA30A1C0A80333093840CBB76504FE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-16da30a1c0a80333093840cbb76504fe
+  ror: https://ror.org/05xfh8p29

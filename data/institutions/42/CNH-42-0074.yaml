@@ -1,0 +1,15 @@
+id: CNH-42-0074
+name: 公安县中医医院
+province: 湖北省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000166
+  status: filed
+  cfdi_company_id: 70E612ECC0A803333BFECDC7F8019EA6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-70e612ecc0a803333bfecdc7f8019ea6

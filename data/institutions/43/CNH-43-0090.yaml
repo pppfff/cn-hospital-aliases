@@ -1,0 +1,15 @@
+id: CNH-43-0090
+name: 岳阳市中医医院
+province: 湖南省
+city: 岳阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000283
+  status: filed
+  cfdi_company_id: F6D4F248C0A8033318713EAA8A8E7123
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f6d4f248c0a8033318713eaa8a8e7123

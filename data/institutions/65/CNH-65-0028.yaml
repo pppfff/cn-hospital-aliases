@@ -1,0 +1,28 @@
+id: CNH-65-0028
+name: 新疆生产建设兵团医院（石河子大学医学院第二附属医院）
+province: 新疆维吾尔自治区
+city: 乌鲁木齐市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000036
+  status: filed
+  cfdi_company_id: FD4209BDC0A8033342568B65C9526B28
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fd4209bdc0a8033342568b65c9526b28
+aliases:
+- name: 石河子大学医学院第二附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 新疆生产建设兵团医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

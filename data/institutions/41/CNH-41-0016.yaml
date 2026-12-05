@@ -1,0 +1,15 @@
+id: CNH-41-0016
+name: 河南（郑州）中汇心血管病医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000198
+  status: filed
+  cfdi_company_id: 3A324779C0A803336F86E03D0A556E1B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3a324779c0a803336f86e03d0a556e1b

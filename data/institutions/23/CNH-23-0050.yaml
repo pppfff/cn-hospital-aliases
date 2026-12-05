@@ -1,0 +1,15 @@
+id: CNH-23-0050
+name: 鹤岗鹤矿医院
+province: 黑龙江省
+city: 鹤岗市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000173
+  status: filed
+  cfdi_company_id: CA72F98DC0A8033365A8E98BC07C2ADE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ca72f98dc0a8033365a8e98bc07c2ade

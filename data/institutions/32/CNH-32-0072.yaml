@@ -1,0 +1,15 @@
+id: CNH-32-0072
+name: 苏北人民医院
+province: 江苏省
+city: 扬州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000906
+  status: filed
+  cfdi_company_id: 8CF484ACC0A803336B68A369AFC9A472
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8cf484acc0a803336b68a369afc9a472

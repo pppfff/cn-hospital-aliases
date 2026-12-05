@@ -1,0 +1,29 @@
+id: CNH-44-0081
+name: 揭阳市人民医院（中山大学附属揭阳医院）
+province: 广东省
+city: 揭阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000933
+  status: filed
+  cfdi_company_id: 4754F3D4C0A803331CD8FDB4F4406AC0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4754f3d4c0a803331cd8fdb4f4406ac0
+  ror: https://ror.org/03mpy3k07
+aliases:
+- name: 中山大学附属揭阳医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+    accessed: '2026-09-05'
+- name: 揭阳市人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+    accessed: '2026-09-05'

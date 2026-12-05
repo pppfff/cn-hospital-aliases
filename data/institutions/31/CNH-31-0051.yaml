@@ -1,0 +1,15 @@
+id: CNH-31-0051
+name: 上海国际医学中心
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000761
+  status: filed
+  cfdi_company_id: 0A1917E2C0A80333691F8E18199BC311
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0a1917e2c0a80333691f8e18199bc311

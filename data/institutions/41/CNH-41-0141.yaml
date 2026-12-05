@@ -1,0 +1,15 @@
+id: CNH-41-0141
+name: 延津县人民医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000098
+  status: filed
+  cfdi_company_id: 17EB92EDC0A8033306661AEB1FABE07A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-17eb92edc0a8033306661aeb1fabe07a

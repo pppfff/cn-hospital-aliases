@@ -1,0 +1,15 @@
+id: CNH-41-0121
+name: 洛阳市第六人民医院
+province: 河南省
+city: 洛阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000051
+  status: filed
+  cfdi_company_id: BFC4C167C0A803334E623D9849C839F5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bfc4c167c0a803334e623d9849c839f5

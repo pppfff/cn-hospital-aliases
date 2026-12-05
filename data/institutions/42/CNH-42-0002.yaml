@@ -1,0 +1,38 @@
+id: CNH-42-0002
+name: 华中科技大学同济医学院附属协和医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000009
+  status: filed
+  cfdi_company_id: CFC87CFDC0A8033370F2B59EA8BF5206
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: Union Hospital, Tongji Medical College, Huazhong University of Science and Technology
+identifiers:
+  legacy_v04: cnha-cfdi-cfc87cfdc0a8033370f2b59ea8bf5206
+  ror: https://ror.org/0371fqr87
+aliases:
+- name: Hankow Union Hospital
+  kind: historical
+  grade: A
+  evidence:
+  - url: https://www.whuh.com/en/About_Us1/History.htm
+    accessed: '2026-09-05'
+- name: Union Hospital, Tongji Medical University
+  kind: historical
+  grade: A
+  valid_from: '1985'
+  valid_to: '2000'
+  evidence:
+  - url: https://www.whuh.com/en/About_Us1/History.htm
+    accessed: '2026-09-05'
+- name: Union Hospital, Tongji Medical College, Huazhong University of Science and Technology
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.whuh.com/en/index.htm
+    accessed: '2026-09-05'

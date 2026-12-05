@@ -1,0 +1,15 @@
+id: CNH-44-0061
+name: 深圳爱尔眼科医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000626
+  status: filed
+  cfdi_company_id: 56923F56C0A803335680DB43D1E94F08
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-56923f56c0a803335680db43d1e94f08

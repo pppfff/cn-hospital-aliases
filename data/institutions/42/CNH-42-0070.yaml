@@ -1,0 +1,15 @@
+id: CNH-42-0070
+name: 英山县人民医院
+province: 湖北省
+city: 黄冈市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000084
+  status: filed
+  cfdi_company_id: 33DD0CD0C0A803335A4818CF80BADB77
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-33dd0cd0c0a803335a4818cf80badb77

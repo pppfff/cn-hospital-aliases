@@ -1,0 +1,15 @@
+id: CNH-44-0181
+name: 清远市中医院
+province: 广东省
+city: 清远市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000119
+  status: filed
+  cfdi_company_id: E8E38BA2C0A803335ED64828A63DA809
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e8e38ba2c0a803335ed64828a63da809

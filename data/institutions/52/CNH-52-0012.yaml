@@ -1,0 +1,15 @@
+id: CNH-52-0012
+name: 遵义医科大学第二附属医院
+province: 贵州省
+city: 遵义市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000093
+  status: filed
+  cfdi_company_id: F01DC8D3C0A8033347C2B1B652D415A0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f01dc8d3c0a8033347c2b1b652d415a0

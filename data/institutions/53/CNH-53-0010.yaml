@@ -1,0 +1,16 @@
+id: CNH-53-0010
+name: 云南省阜外心血管病医院
+province: 云南省
+city: 昆明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000712
+  status: filed
+  cfdi_company_id: 3A2E5326C0A80333570115A701AE0590
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3a2e5326c0a80333570115a701ae0590
+  ror: https://ror.org/000r80389

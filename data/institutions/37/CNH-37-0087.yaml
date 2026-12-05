@@ -1,0 +1,15 @@
+id: CNH-37-0087
+name: 宁阳县第一人民医院
+province: 山东省
+city: 泰安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000222
+  status: filed
+  cfdi_company_id: 5A74C22AC0A80333040AA4BF50FA25AB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5a74c22ac0a80333040aa4bf50fa25ab

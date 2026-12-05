@@ -1,0 +1,16 @@
+id: CNH-12-0022
+name: 天津市第四中心医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000582
+  status: filed
+  cfdi_company_id: 83C0860BC0A8033360F9794DF56395FD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-83c0860bc0a8033360f9794df56395fd
+  ror: https://ror.org/02m9tqe79

@@ -1,0 +1,16 @@
+id: CNH-44-0087
+name: 深圳市妇幼保健院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000027
+  status: filed
+  cfdi_company_id: 3CF2B7AFC0A803330527FA5F697D7524
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3cf2b7afc0a803330527fa5f697d7524
+  ror: https://ror.org/01me2d674

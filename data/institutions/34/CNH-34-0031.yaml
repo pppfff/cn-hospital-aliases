@@ -1,0 +1,15 @@
+id: CNH-34-0031
+name: 皖南医科大学第二附属医院
+province: 安徽省
+city: 芜湖市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000046
+  status: filed
+  cfdi_company_id: A14E787AC0A803337E6022C8242E9964
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a14e787ac0a803337e6022c8242e9964

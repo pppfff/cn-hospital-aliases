@@ -1,0 +1,29 @@
+id: CNH-32-0096
+name: 苏州大学附属第四医院（苏州市独墅湖医院）
+province: 江苏省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000075
+  status: filed
+  cfdi_company_id: 1D696D32C0A803331506764268553B23
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1d696d32c0a803331506764268553b23
+  ror: https://ror.org/04n3e7v86
+aliases:
+- name: 苏州市独墅湖医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'
+- name: 苏州大学附属第四医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'

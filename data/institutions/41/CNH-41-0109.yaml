@@ -1,0 +1,15 @@
+id: CNH-41-0109
+name: 滑县骨科医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000229
+  status: filed
+  cfdi_company_id: 8CDDDD6FC0A8033354096FD53789713F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8cdddd6fc0a8033354096fd53789713f

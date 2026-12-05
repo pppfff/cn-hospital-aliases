@@ -1,0 +1,15 @@
+id: CNH-32-0039
+name: 无锡市第八人民医院
+province: 江苏省
+city: 无锡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000713
+  status: filed
+  cfdi_company_id: CC8D660EC0A803337AB947CACADB43C6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cc8d660ec0a803337ab947cacadb43c6

@@ -1,0 +1,15 @@
+id: CNH-11-0097
+name: 北京市房山区良乡医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000145
+  status: filed
+  cfdi_company_id: F41CC7CEC0A803335B9E1856EE51764A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f41cc7cec0a803335b9e1856ee51764a

@@ -1,0 +1,15 @@
+id: CNH-34-0014
+name: 安庆市立医院
+province: 安徽省
+city: 安庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000877
+  status: filed
+  cfdi_company_id: 03069DF4C0A80333388554DEFF76C9FA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-03069df4c0a80333388554deff76c9fa

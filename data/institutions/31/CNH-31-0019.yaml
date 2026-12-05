@@ -1,0 +1,16 @@
+id: CNH-31-0019
+name: 上海中医药大学附属龙华医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000214
+  status: filed
+  cfdi_company_id: 6D86801DC0A8033309FE64ED2F53A5F6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6d86801dc0a8033309fe64ed2f53a5f6
+  ror: https://ror.org/016yezh07

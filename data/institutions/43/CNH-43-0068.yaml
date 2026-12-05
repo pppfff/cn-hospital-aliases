@@ -1,0 +1,15 @@
+id: CNH-43-0068
+name: 株洲市妇幼保健院
+province: 湖南省
+city: 株洲市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000120
+  status: filed
+  cfdi_company_id: 00D6817BC0A8033337402001AF0A9DB9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-00d6817bc0a8033337402001af0a9db9

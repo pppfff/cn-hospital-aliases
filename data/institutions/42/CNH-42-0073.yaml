@@ -1,0 +1,16 @@
+id: CNH-42-0073
+name: 大冶市人民医院
+province: 湖北省
+city: 大冶市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000135
+  status: filed
+  cfdi_company_id: D4996488C0A8033325A3E53943DBB474
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d4996488c0a8033325a3e53943dbb474
+  ror: https://ror.org/05rc73571

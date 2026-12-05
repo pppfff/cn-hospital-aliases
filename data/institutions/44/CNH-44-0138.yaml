@@ -1,0 +1,28 @@
+id: CNH-44-0138
+name: 潮州市人民医院(潮州医院)
+province: 广东省
+city: 潮州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000276
+  status: filed
+  cfdi_company_id: B1A3122CC0A803336ED3B732A1969F61
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b1a3122cc0a803336ed3b732a1969f61
+aliases:
+- name: 潮州医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'
+- name: 潮州市人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'

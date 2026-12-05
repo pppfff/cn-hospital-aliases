@@ -1,0 +1,15 @@
+id: CNH-11-0073
+name: 北京市大兴区人民医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000150
+  status: filed
+  cfdi_company_id: 1AEE15BFC0A803334B6F8C2EB7F1C545
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1aee15bfc0a803334b6f8c2eb7f1c545

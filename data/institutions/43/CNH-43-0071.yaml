@@ -1,0 +1,15 @@
+id: CNH-43-0071
+name: 长沙经开医院
+province: 湖南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000171
+  status: filed
+  cfdi_company_id: F8537C5BC0A8033373CE2E9D1E4991FF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f8537c5bc0a8033373ce2e9d1e4991ff

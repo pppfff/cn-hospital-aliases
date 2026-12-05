@@ -1,0 +1,28 @@
+id: CNH-22-0011
+name: 吉林大学第一医院梅河医院（梅河口市中心医院）
+province: 吉林省
+city: 梅河口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000377
+  status: filed
+  cfdi_company_id: CF53D4C6C0A80333279518D25893A2F2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cf53d4c6c0a80333279518d25893a2f2
+aliases:
+- name: 梅河口市中心医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 吉林大学第一医院梅河医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,29 @@
+id: CNH-32-0046
+name: 苏州科技城医院
+province: 江苏省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000728
+  status: filed
+  cfdi_company_id: 974762CFC0A803334DD40CA549D38FED
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-974762cfc0a803334dd40ca549d38fed
+  ror: https://ror.org/01wcs0854
+aliases:
+- name: 南京大学医学院附属苏州医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://www.nju.edu.cn/info/1055/334701.htm
+    accessed: '2026-09-05'
+- name: 南京鼓楼医院集团苏州医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://www.nju.edu.cn/info/1055/334701.htm
+    accessed: '2026-09-05'

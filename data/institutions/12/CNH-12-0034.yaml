@@ -1,0 +1,15 @@
+id: CNH-12-0034
+name: 天津市蓟州区人民医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000253
+  status: filed
+  cfdi_company_id: 09CE6907C0A803336077CB96A9AD7A29
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-09ce6907c0a803336077cb96a9ad7a29

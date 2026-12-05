@@ -1,0 +1,15 @@
+id: CNH-32-0141
+name: 南京市浦口区中医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000204
+  status: filed
+  cfdi_company_id: 84E83273C0A803330E0F562FEE47BFF7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-84e83273c0a803330e0f562fee47bff7

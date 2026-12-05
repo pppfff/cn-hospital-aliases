@@ -1,0 +1,15 @@
+id: CNH-14-0045
+name: 吕梁市第一人民医院/吕梁市职业病防治院
+province: 山西省
+city: 吕梁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000249
+  status: filed
+  cfdi_company_id: 0D75A2FDC0A803330407FB36972D9D6D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0d75a2fdc0a803330407fb36972d9d6d

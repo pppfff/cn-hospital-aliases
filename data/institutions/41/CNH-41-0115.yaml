@@ -1,0 +1,15 @@
+id: CNH-41-0115
+name: 沁阳市人民医院
+province: 河南省
+city: 沁阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000019
+  status: filed
+  cfdi_company_id: 488AEAF4C0A8033358DC3FE8DCF64BC1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-488aeaf4c0a8033358dc3fe8dcf64bc1

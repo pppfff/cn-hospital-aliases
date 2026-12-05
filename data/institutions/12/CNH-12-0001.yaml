@@ -1,0 +1,24 @@
+id: CNH-12-0001
+name: 天津医科大学总医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000017
+  status: filed
+  cfdi_company_id: 214A1071C0A8033329DECD493FE7EC5E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: Tianjin Medical University General Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-214a1071c0a8033329decd493fe7ec5e
+  ror: https://ror.org/003sav965
+aliases:
+- name: Tianjin Medical University General Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://gs.tmu.edu.cn/_upload/article/files/25/92/b1ddeac8440d816796748f7f9544/6b270462-3758-4b0a-85f4-f306c880f31e.pdf
+    accessed: '2026-09-05'

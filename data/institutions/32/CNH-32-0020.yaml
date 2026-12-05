@@ -1,0 +1,28 @@
+id: CNH-32-0020
+name: 镇江市第三人民医院（镇江市传染病医院）
+province: 江苏省
+city: 镇江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000552
+  status: filed
+  cfdi_company_id: 5FB9C26BC0A803335007B6031A133D58
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5fb9c26bc0a803335007b6031a133d58
+aliases:
+- name: 镇江市传染病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'
+- name: 镇江市第三人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'

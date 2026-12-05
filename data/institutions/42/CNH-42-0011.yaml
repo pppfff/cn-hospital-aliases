@@ -1,0 +1,15 @@
+id: CNH-42-0011
+name: 湖北省疾病预防控制中心
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000020
+  status: filed
+  cfdi_company_id: 428C6080C0A803330819639413C85168
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-428c6080c0a803330819639413c85168

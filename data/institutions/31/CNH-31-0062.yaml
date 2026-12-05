@@ -1,0 +1,15 @@
+id: CNH-31-0062
+name: 上海市疾病预防控制中心
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000064
+  status: filed
+  cfdi_company_id: EE43C2D5C0A8033379677C330EFCA969
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ee43c2d5c0a8033379677c330efca969

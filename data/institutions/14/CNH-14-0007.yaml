@@ -1,0 +1,15 @@
+id: CNH-14-0007
+name: 山西医科大学第一医院
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000033
+  status: filed
+  cfdi_company_id: B49E3821C0A80333748EF73E34F0C177
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b49e3821c0a80333748ef73e34f0c177

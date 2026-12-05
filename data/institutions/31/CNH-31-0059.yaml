@@ -1,0 +1,15 @@
+id: CNH-31-0059
+name: 中国人民解放军海军第九〇五医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000964
+  status: filed
+  cfdi_company_id: 5AA2D699C0A8033329CE2C9B6893068D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5aa2d699c0a8033329ce2c9b6893068d

@@ -1,0 +1,15 @@
+id: CNH-45-0003
+name: 中国人民解放军联勤保障部队第九二三医院
+province: 广西壮族自治区
+city: 南宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000067
+  status: filed
+  cfdi_company_id: 4D0D93DCC0A8033373FAF69B5839DDBD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4d0d93dcc0a8033373faf69b5839ddbd

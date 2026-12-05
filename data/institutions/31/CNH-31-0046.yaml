@@ -1,0 +1,23 @@
+id: CNH-31-0046
+name: 华东医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000628
+  status: filed
+  cfdi_company_id: FD54BFF1C0A803330407365647D0FCEA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+english_name: Huadong Hospital Affiliated to Fudan University
+identifiers:
+  legacy_v04: cnha-cfdi-fd54bff1c0a803330407365647d0fcea
+aliases:
+- name: Huadong Hospital Affiliated to Fudan University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://shmc.fudan.edu.cn/eng/2094/list.htm
+    accessed: '2026-09-05'

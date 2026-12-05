@@ -1,0 +1,15 @@
+id: CNH-32-0093
+name: 东台市人民医院  东台市人民医院互联网医院
+province: 江苏省
+city: 东台市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000156
+  status: filed
+  cfdi_company_id: CD90057DC0A80333625D7B875703B06D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cd90057dc0a80333625d7b875703b06d

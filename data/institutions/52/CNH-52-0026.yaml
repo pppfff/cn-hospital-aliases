@@ -1,0 +1,15 @@
+id: CNH-52-0026
+name: 六枝特区人民医院
+province: 贵州省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000279
+  status: filed
+  cfdi_company_id: 6CF5DB38C0A803333DEBA393114B58C6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6cf5db38c0a803333deba393114b58c6

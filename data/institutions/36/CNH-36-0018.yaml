@@ -1,0 +1,16 @@
+id: CNH-36-0018
+name: 赣州市人民医院
+province: 江西省
+city: 赣州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000589
+  status: filed
+  cfdi_company_id: 85EBD49EC0A80333553A4190A0080EA0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-85ebd49ec0a80333553a4190a0080ea0
+  ror: https://ror.org/00r398124

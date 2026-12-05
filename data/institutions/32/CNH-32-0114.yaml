@@ -1,0 +1,15 @@
+id: CNH-32-0114
+name: 常州市第三人民医院
+province: 江苏省
+city: 常州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000249
+  status: filed
+  cfdi_company_id: EE795E20C0A803337AB1B105873841EB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ee795e20c0a803337ab1b105873841eb

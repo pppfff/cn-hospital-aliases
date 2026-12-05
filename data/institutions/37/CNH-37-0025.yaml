@@ -1,0 +1,16 @@
+id: CNH-37-0025
+name: 山东中医药大学附属医院
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000479
+  status: filed
+  cfdi_company_id: 601A3506C0A803332C09E912A6ED6A6F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-601a3506c0a803332c09e912a6ed6a6f
+  ror: https://ror.org/052q26725

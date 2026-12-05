@@ -1,0 +1,35 @@
+id: CNH-11-0033
+name: 首都医科大学附属北京儿童医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000311
+  status: filed
+  cfdi_company_id: 42D95032C0A80333133ED997A11B066F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-42d95032c0a80333133ed997a11b066f
+  legacy_project_id: cnha-110102-beijing-childrens
+  ror: https://ror.org/04skmn292
+aliases:
+- name: 北京儿童医院
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://ncrcr.bch.com.cn/Doctors/Main/ExpertTeamIndex/1005
+    accessed: '2026-09-04'
+  status: proposed
+  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation
+- name: 北平私立儿童医院
+  kind: historical
+  grade: A
+  valid_from: '1942'
+  evidence:
+  - url: https://ncrcr.bch.com.cn/Doctors/Main/ExpertTeamIndex/1005
+    accessed: '2026-09-04'
+  status: proposed
+  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation

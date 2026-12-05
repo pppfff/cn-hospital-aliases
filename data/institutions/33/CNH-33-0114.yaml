@@ -1,0 +1,22 @@
+id: CNH-33-0114
+name: 绍兴市上虞区中医医院（绍兴市上虞区中医医院医共体总院）
+province: 浙江省
+city: 绍兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000070
+  status: filed
+  cfdi_company_id: 26F5FB1CC0A803332688FA69C56016B9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-26f5fb1cc0a803332688fa69c56016b9
+aliases:
+- name: 绍兴市上虞区中医医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'

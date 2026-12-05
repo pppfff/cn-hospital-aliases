@@ -1,0 +1,16 @@
+id: CNH-12-0023
+name: 天津市胸科医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000638
+  status: filed
+  cfdi_company_id: F3C097FEC0A803334A989B63C800827F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f3c097fec0a803334a989b63c800827f
+  ror: https://ror.org/05r9v1368

@@ -1,0 +1,15 @@
+id: CNH-21-0062
+name: 葫芦岛市第二人民医院
+province: 辽宁省
+city: 葫芦岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000094
+  status: filed
+  cfdi_company_id: 603E60FEC0A80333729EF575DF644B4F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-603e60fec0a80333729ef575df644b4f

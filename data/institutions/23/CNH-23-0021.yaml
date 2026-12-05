@@ -1,0 +1,15 @@
+id: CNH-23-0021
+name: 哈尔滨市第二医院
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000059
+  status: filed
+  cfdi_company_id: 31AC1056C0A803332D41C718B414EAFD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-31ac1056c0a803332d41c718b414eafd

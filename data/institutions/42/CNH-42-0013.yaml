@@ -1,0 +1,15 @@
+id: CNH-42-0013
+name: 武汉亚心总医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000089
+  status: filed
+  cfdi_company_id: 3F02C795C0A803331AC81AE499ED1BD2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3f02c795c0a803331ac81ae499ed1bd2

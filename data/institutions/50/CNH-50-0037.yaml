@@ -1,0 +1,15 @@
+id: CNH-50-0037
+name: 重庆市沙坪坝区人民医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000194
+  status: filed
+  cfdi_company_id: B4CF403CC0A80333277E2B0A6A62AE18
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b4cf403cc0a80333277e2b0a6a62ae18

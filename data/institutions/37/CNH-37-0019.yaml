@@ -1,0 +1,15 @@
+id: CNH-37-0019
+name: 山东省公共卫生临床中心
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000330
+  status: filed
+  cfdi_company_id: DBE03936C0A803334A4723EF320FC92A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dbe03936c0a803334a4723ef320fc92a

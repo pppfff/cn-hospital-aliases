@@ -1,0 +1,15 @@
+id: CNH-21-0001
+name: 盘锦辽油宝石花医院
+province: 辽宁省
+city: 盘锦市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000029
+  status: filed
+  cfdi_company_id: 88B3352BC0A8033344A4674A0E0FBD16
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-88b3352bc0a8033344a4674a0e0fbd16

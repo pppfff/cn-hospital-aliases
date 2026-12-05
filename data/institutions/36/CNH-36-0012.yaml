@@ -1,0 +1,15 @@
+id: CNH-36-0012
+name: 南昌市第一医院
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000246
+  status: filed
+  cfdi_company_id: 46D088F1C0A803335FDDB3AA99F9FAEB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-46d088f1c0a803335fddb3aa99f9faeb

@@ -1,0 +1,15 @@
+id: CNH-21-0014
+name: 大连大学附属新华医院
+province: 辽宁省
+city: 大连市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000346
+  status: filed
+  cfdi_company_id: C894B6C3C0A8033347C48075481BAE8C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c894b6c3c0a8033347c48075481bae8c

@@ -1,0 +1,29 @@
+id: CNH-46-0003
+name: 三亚中心医院（海南省第三人民医院）
+province: 海南省
+city: 三亚市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000023
+  status: filed
+  cfdi_company_id: 019D275EC0A803337282D3A0C06B7C4C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-019d275ec0a803337282d3a0c06b7c4c
+  ror: https://ror.org/03t65z939
+aliases:
+- name: 海南省第三人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'
+- name: 三亚中心医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'

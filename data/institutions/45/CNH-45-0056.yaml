@@ -1,0 +1,15 @@
+id: CNH-45-0056
+name: 中国人民解放军联勤保障部队第九二四医院
+province: 广西壮族自治区
+city: 桂林市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000085
+  status: filed
+  cfdi_company_id: 1C8837DEC0A8033312450BEB2DBC7712
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1c8837dec0a8033312450beb2dbc7712

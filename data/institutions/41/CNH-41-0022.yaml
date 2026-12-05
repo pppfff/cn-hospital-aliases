@@ -1,0 +1,28 @@
+id: CNH-41-0022
+name: 驻马店市第二人民医院（驻马店市精神病医院）
+province: 河南省
+city: 驻马店市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000258
+  status: filed
+  cfdi_company_id: CC851DFDC0A803335B89AA1946A2130A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cc851dfdc0a803335b89aa1946a2130a
+aliases:
+- name: 驻马店市精神病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'
+- name: 驻马店市第二人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-43-0035
+name: 湖南医药学院总医院
+province: 湖南省
+city: 怀化市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000825
+  status: filed
+  cfdi_company_id: 5B20C92CC0A8033310A5D370835E4699
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5b20c92cc0a8033310a5d370835e4699

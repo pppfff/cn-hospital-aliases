@@ -1,0 +1,15 @@
+id: CNH-43-0070
+name: 张家界市人民医院
+province: 湖南省
+city: 张家界市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000170
+  status: filed
+  cfdi_company_id: 3A307ECBC0A8033373956862C3C7977B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3a307ecbc0a8033373956862c3c7977b

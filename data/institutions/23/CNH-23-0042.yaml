@@ -1,0 +1,15 @@
+id: CNH-23-0042
+name: 大庆市中医医院
+province: 黑龙江省
+city: 大庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000277
+  status: filed
+  cfdi_company_id: 26270DEDC0A8033355213CB0D1EC0C84
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-26270dedc0a8033355213cb0d1ec0c84

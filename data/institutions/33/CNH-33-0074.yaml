@@ -1,0 +1,16 @@
+id: CNH-33-0074
+name: 宁波市第六医院
+province: 浙江省
+city: 宁波市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000086
+  status: filed
+  cfdi_company_id: 037384D3C0A803331F397CBB06C31C7E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-037384d3c0a803331f397cbb06c31c7e
+  ror: https://ror.org/054qnke07

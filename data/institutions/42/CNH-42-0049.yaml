@@ -1,0 +1,15 @@
+id: CNH-42-0049
+name: 武汉艾格眼科医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000163
+  status: filed
+  cfdi_company_id: C5671870C0A803334C621286A5309C96
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c5671870c0a803334c621286a5309c96

@@ -1,0 +1,15 @@
+id: CNH-34-0015
+name: 六安市人民医院
+province: 安徽省
+city: 六安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000882
+  status: filed
+  cfdi_company_id: D9601F1AC0A803337ADC86F0B3E2B77C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d9601f1ac0a803337adc86f0b3e2b77c

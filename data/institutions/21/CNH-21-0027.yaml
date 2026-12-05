@@ -1,0 +1,16 @@
+id: CNH-21-0027
+name: 沈阳市第一人民医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000757
+  status: filed
+  cfdi_company_id: D35EEBD7C0A8033371AFAADA8883B6D4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d35eebd7c0a8033371afaada8883b6d4
+  ror: https://ror.org/022aez802

@@ -1,0 +1,15 @@
+id: CNH-45-0050
+name: 桂平市人民医院
+province: 广西壮族自治区
+city: 桂平市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000169
+  status: filed
+  cfdi_company_id: 9CEAB55BC0A80333531FFF5E979D8BC7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9ceab55bc0a80333531fff5e979d8bc7

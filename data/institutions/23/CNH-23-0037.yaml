@@ -1,0 +1,15 @@
+id: CNH-23-0037
+name: 齐齐哈尔医学院附属第二医院
+province: 黑龙江省
+city: 齐齐哈尔市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000221
+  status: filed
+  cfdi_company_id: 41499411C0A8033301EA3D0EB04870FB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-41499411c0a8033301ea3d0eb04870fb

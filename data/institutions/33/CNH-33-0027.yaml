@@ -1,0 +1,25 @@
+id: CNH-33-0027
+name: 浙江大学医学院附属第一医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000348
+  status: filed
+  cfdi_company_id: B409A9E9C0A803333B97A6234872ADF7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+english_name: The First Affiliated Hospital, Zhejiang University School of Medicine
+identifiers:
+  legacy_v04: cnha-cfdi-b409a9e9c0a803333b97a6234872adf7
+aliases:
+- name: The First Affiliated Hospital, Zhejiang University School of Medicine
+  kind: english
+  grade: A
+  evidence:
+  - url: https://person.zju.edu.cn/en/renhaoli
+    accessed: '2026-09-05'
+  - url: https://mse.zju.edu.cn/enmse/35303/list.htm
+    accessed: '2026-09-05'

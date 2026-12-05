@@ -1,0 +1,15 @@
+id: CNH-32-0140
+name: 如皋市人民医院
+province: 江苏省
+city: 如皋市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000200
+  status: filed
+  cfdi_company_id: D1CBD5A0C0A80333642087A673B30388
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d1cbd5a0c0a80333642087a673b30388

@@ -1,0 +1,15 @@
+id: CNH-37-0077
+name: 滨州市人民医院
+province: 山东省
+city: 滨州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000201
+  status: filed
+  cfdi_company_id: 6E3C698FC0A803333B27EC80AC24C7B6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6e3c698fc0a803333b27ec80ac24c7b6

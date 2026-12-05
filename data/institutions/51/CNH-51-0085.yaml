@@ -1,0 +1,15 @@
+id: CNH-51-0085
+name: 雅安市人民医院
+province: 四川省
+city: 雅安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000123
+  status: filed
+  cfdi_company_id: E387839FC0A8033374675F0C23832E13
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e387839fc0a8033374675f0c23832e13

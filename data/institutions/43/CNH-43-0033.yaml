@@ -1,0 +1,15 @@
+id: CNH-43-0033
+name: 湘潭市第一人民医院
+province: 湖南省
+city: 湘潭市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000817
+  status: filed
+  cfdi_company_id: 40AB0D00C0A803331EFF33043A7F2A9F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-40ab0d00c0a803331eff33043a7f2a9f

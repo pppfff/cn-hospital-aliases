@@ -1,0 +1,15 @@
+id: CNH-44-0033
+name: 深圳大学总医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000207
+  status: filed
+  cfdi_company_id: A29FD1F5C0A8033364B5227C65B0D44D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a29fd1f5c0a8033364b5227c65b0d44d
