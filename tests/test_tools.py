@@ -3,18 +3,29 @@
 from __future__ import annotations
 
 import csv
+import json
+import re
 import sys
 from pathlib import Path
 
+import pytest
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "service"))
+
+from app.feedback import GRADE_LABELS, KIND_LABELS, build_issue_payload  # noqa: E402
 
 from tools.apply_review import apply_review_file  # noqa: E402
 from tools.cfdi_diff import apply_cfdi_snapshot, format_markdown  # noqa: E402
 from tools.issue_to_pr import apply_alias_issue, parse_issue_body  # noqa: E402
 from tools.release_notes import diff_bundles  # noqa: E402
+from tools.validate import validate_repo  # noqa: E402
+
+SCHEMA_PATH = ROOT / "schema" / "institution.schema.json"
+ALIAS_TEMPLATE_PATH = ROOT / ".github" / "ISSUE_TEMPLATE" / "alias.yml"
+FEEDBACK_HTML_PATH = ROOT / "service" / "app" / "templates" / "feedback.html"
 
 
 def _setup_mini_data(tmp_path: Path) -> Path:
@@ -175,3 +186,148 @@ def test_release_notes_diff() -> None:
     md = diff_bundles(old, new)
     assert "湘雅二院" in md
     assert "+1" in md
+
+
+def _render_alias_issue_form(values_by_id: dict[str, str]) -> str:
+    template = yaml.safe_load(ALIAS_TEMPLATE_PATH.read_text(encoding="utf-8"))
+    sections = []
+    for item in template["body"]:
+        field_id = item.get("id")
+        if not field_id:
+            continue
+        label = item["attributes"]["label"]
+        val = values_by_id.get(field_id, "") or "_No response_"
+        sections.append(f"### {label}\n\n{val}")
+    return "\n\n".join(sections) + "\n"
+
+
+def test_alias_form_schema_and_feedback_in_sync() -> None:
+    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+    alias_props = schema["properties"]["aliases"]["items"]["properties"]
+    schema_kinds = set(alias_props["kind"]["enum"])
+    schema_grades = set(alias_props["grade"]["enum"])
+
+    assert set(KIND_LABELS) == schema_kinds
+    assert set(GRADE_LABELS) == schema_grades
+
+    template = yaml.safe_load(ALIAS_TEMPLATE_PATH.read_text(encoding="utf-8"))
+    by_id = {item["id"]: item for item in template["body"] if "id" in item}
+    assert set(by_id["kind"]["attributes"]["options"]) == set(KIND_LABELS.values())
+    assert set(by_id["grade"]["attributes"]["options"]) == set(GRADE_LABELS.values())
+
+    html = FEEDBACK_HTML_PATH.read_text(encoding="utf-8")
+    kind_block = re.search(r'<select[^>]*name="kind"[^>]*>(.*?)</select>', html, re.S)
+    grade_block = re.search(r'<select[^>]*name="grade"[^>]*>(.*?)</select>', html, re.S)
+    assert kind_block is not None and grade_block is not None
+    assert set(re.findall(r'value="([^"]+)"', kind_block.group(1))) == schema_kinds
+    assert set(re.findall(r'value="([^"]+)"', grade_block.group(1))) == schema_grades
+
+    kind_tokens = {opt.split("（", 1)[0].strip() for opt in by_id["kind"]["attributes"]["options"]}
+    assert kind_tokens == schema_kinds
+
+    _, body, _ = build_issue_payload(
+        feedback_type="alias",
+        institution="CNH-43-0001",
+        alias="湘雅二院",
+        kind="english_variant",
+        grade="B",
+        evidence="https://clinicaltrials.gov/study/NCT00000001",
+    )
+    parsed = parse_issue_body(body)
+    for item in template["body"]:
+        if "id" not in item:
+            continue
+        assert item["attributes"]["label"] in parsed
+
+
+@pytest.mark.parametrize("source", ["issue_template", "web_feedback"])
+def test_issue_to_pr_roundtrip_all_kinds_and_grades(tmp_path: Path, source: str) -> None:
+    data = _setup_mini_data(tmp_path)
+    cases = [
+        ("short_name", "C", "湘雅二院简称", "", "https://www.xyeyy.com/c-ref"),
+        ("official_variant", "A", "中南大学湘雅第二附属医院", "", "https://www.xyeyy.com/official"),
+        ("parallel_name", "A", "湖南省精神卫生中心", "", "https://www.xyeyy.com/parallel"),
+        ("historical", "B", "湖南医科大学附属第二医院", "", "https://www.xyeyy.com/history"),
+        ("campus", "A", "湘雅二医院芙蓉院区", "芙蓉院区", "https://www.xyeyy.com/campus"),
+        ("english", "A", "The Second Xiangya Hospital of Central South University", "", "https://www.xyeyy.com/en"),
+        ("english_variant", "B", "Second Xiangya Hospital, CSU", "", "https://clinicaltrials.gov/study/NCT00000001"),
+    ]
+
+    for idx, (kind, grade, alias, campus, evidence) in enumerate(cases, start=1):
+        if source == "issue_template":
+            body = _render_alias_issue_form({
+                "institution": "CNH-43-0001",
+                "alias": alias,
+                "kind": KIND_LABELS[kind],
+                "campus": campus,
+                "grade": GRADE_LABELS[grade],
+                "evidence": evidence,
+                "note": f"case {idx}",
+            })
+        else:
+            _, body, _ = build_issue_payload(
+                feedback_type="alias",
+                institution="CNH-43-0001",
+                alias=alias,
+                kind=kind,
+                campus=campus,
+                grade=grade,
+                evidence=evidence,
+                note=f"case {idx}",
+            )
+
+        path, entry = apply_alias_issue(
+            body=body,
+            data_dir=data,
+            reviewer="pppfff",
+            issue_number=100 + idx,
+        )
+        assert entry["kind"] == kind
+        assert entry["grade"] == grade
+        assert entry["evidence"][0]["url"] == evidence
+        if kind == "campus":
+            assert entry["campus"] == campus
+
+    rec = yaml.safe_load(path.read_text(encoding="utf-8"))
+    assert rec["english_name"] == "The Second Xiangya Hospital of Central South University"
+    errors, _, _ = validate_repo(data_dir=data, schema_path=SCHEMA_PATH)
+    assert errors == []
+
+
+def test_issue_to_pr_heading_order_chinese_kind_and_unknown_kind(tmp_path: Path) -> None:
+    data = _setup_mini_data(tmp_path)
+    reordered_body = """### 别名类型
+
+并列挂牌名称
+
+### 建议别名
+
+中南大学附属湘雅二院
+
+### 所属机构（ID 或完整备案名称）
+
+CNH-43-0001
+
+### 建议证据等级
+
+A（官方来源：医院官网/备案/卫健委）
+
+### 证据链接（A/B 级必填）
+
+https://www.xyeyy.com/about
+"""
+    _, entry = apply_alias_issue(body=reordered_body, data_dir=data, reviewer="pppfff", issue_number=201)
+    assert entry["name"] == "中南大学附属湘雅二院"
+    assert entry["kind"] == "parallel_name"
+    assert entry["grade"] == "A"
+    assert entry["evidence"][0]["url"] == "https://www.xyeyy.com/about"
+
+    bad_kind_body = _render_alias_issue_form({
+        "institution": "CNH-43-0001",
+        "alias": "未知类型测试",
+        "kind": "not_a_real_kind",
+        "grade": GRADE_LABELS["C"],
+    })
+    with pytest.raises(ValueError, match="Unrecognized alias kind"):
+        apply_alias_issue(body=bad_kind_body, data_dir=data, reviewer="pppfff", issue_number=202)
+
