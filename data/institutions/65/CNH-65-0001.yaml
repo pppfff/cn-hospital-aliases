@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-4f0ed4cac0a803333ee9974b1e6f6636
   ror: https://ror.org/02r247g67
+aliases:
+- name: People's Hospital of Xinjiang Uygur Autonomous Region
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02r247g67
+    accessed: '2026-09-05'
+english_name: People's Hospital of Xinjiang Uygur Autonomous Region

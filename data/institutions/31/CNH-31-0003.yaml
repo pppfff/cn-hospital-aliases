@@ -21,3 +21,15 @@ aliases:
   evidence:
   - url: https://med.tongji.edu.cn/english/HEALTH_CARE/Affiliated_Hospitals1/Shanghai_Pulmonary_Hospital_Affiliated_To_Tongji.htm
     accessed: '2026-09-05'
+- name: 上海肺科医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 肺癌临床试验高频简称
+- name: 同济大学附属上海市肺科医院
+  kind: parallel_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-447c2c0fc0a8033306e7455935ce5d05
   ror: https://ror.org/01zyn4z03
+aliases:
+- name: Beijing Luhe Hospital Affiliated to Capital Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01zyn4z03
+    accessed: '2026-09-05'
+english_name: Beijing Luhe Hospital Affiliated to Capital Medical University

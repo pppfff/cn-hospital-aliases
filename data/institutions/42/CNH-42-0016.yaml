@@ -27,3 +27,10 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
     accessed: '2026-09-05'
+- name: Xianning Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0138a8a04
+    accessed: '2026-09-05'
+english_name: Xianning Central Hospital

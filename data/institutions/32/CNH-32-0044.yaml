@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-3a82f5aec0a80333558d48cdf85b8d1e
   ror: https://ror.org/000xvke80
+aliases:
+- name: Nanjing Children's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/000xvke80
+    accessed: '2026-09-05'
+english_name: Nanjing Children's Hospital

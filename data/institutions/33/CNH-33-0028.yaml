@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-b7d8b816c0a80333148e2d188b047f39
   ror: https://ror.org/042t7yh44
+aliases:
+- name: Women's Hospital, School of Medicine, Zhejiang University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/042t7yh44
+    accessed: '2026-09-05'
+- name: Zhejiang Women's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/042t7yh44
+    accessed: '2026-09-05'
+english_name: Women's Hospital, School of Medicine, Zhejiang University

@@ -14,3 +14,23 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-558f64c8c0a803333b2960fdbcb95bb7
   ror: https://ror.org/02yng3249
+aliases:
+- name: IMPH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/02yng3249
+    accessed: '2026-09-05'
+- name: Inner Mongolia Autonomous Region People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02yng3249
+    accessed: '2026-09-05'
+- name: Inner Mongolia People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02yng3249
+    accessed: '2026-09-05'
+english_name: Inner Mongolia Autonomous Region People's Hospital

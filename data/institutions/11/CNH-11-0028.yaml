@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-b463d2bec0a803336b5465344a9bd2eb
   ror: https://ror.org/02yacz525
+aliases:
+- name: Dongzhimen Hospital Affiliated to Beijing University of Chinese Medicine
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02yacz525
+    accessed: '2026-09-05'
+english_name: Dongzhimen Hospital Affiliated to Beijing University of Chinese Medicine

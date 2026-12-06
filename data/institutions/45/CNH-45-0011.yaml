@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-d3a7de8ac0a803332ae265949d8bca90
   ror: https://ror.org/02qmhct90
+aliases:
+- name: The Second Nanning People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02qmhct90
+    accessed: '2026-09-05'
+english_name: The Second Nanning People's Hospital

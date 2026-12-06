@@ -40,3 +40,33 @@ aliases:
   evidence:
   - url: https://research.bjmu.edu.cn/jdpt/jdml/bwjkyjd/jybzdsys/db6fda93d7b548ee841293259ba29f77.htm
     accessed: '2026-09-05'
+- name: 北大一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 北医一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 北京医科大学第一医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2000年前曾用名
+- name: PKUFH
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常见英文缩写
+- name: Beida Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02z1vqm45
+    accessed: '2026-09-05'

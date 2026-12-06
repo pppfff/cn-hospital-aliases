@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-6d86801dc0a8033309fe64ed2f53a5f6
   ror: https://ror.org/016yezh07
+aliases:
+- name: Longhua Hospital Shanghai University of Traditional Chinese Medicine
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/016yezh07
+    accessed: '2026-09-05'
+english_name: Longhua Hospital Shanghai University of Traditional Chinese Medicine

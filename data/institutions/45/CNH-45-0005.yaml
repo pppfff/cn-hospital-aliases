@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-81f985e5c0a803337f61a0d25febb6a6
   ror: https://ror.org/01qh7se39
+aliases:
+- name: The First Affiliated Hospital of Guangxi University of Traditional Chinese Medicine
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01qh7se39
+    accessed: '2026-09-05'
+english_name: The First Affiliated Hospital of Guangxi University of Traditional Chinese Medicine

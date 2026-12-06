@@ -40,3 +40,45 @@ aliases:
   evidence:
   - url: https://www.bjcancer.org/Html/News/Articles/1000208.html
     accessed: '2026-09-05'
+- name: 北肿
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 肿瘤临床试验同行高频简称
+- name: 北大肿瘤
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 北大肿瘤医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 北京市肿瘤防治研究所
+  kind: parallel_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 请核对官网后决定是否升A级
+- name: 北京大学肿瘤医院互联网医院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'
+- name: Beijing Institute for Cancer Research
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00nyxxr91
+    accessed: '2026-09-05'
+- name: Peking University School of Oncology
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00nyxxr91
+    accessed: '2026-09-05'

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-85ebd49ec0a80333553a4190a0080ea0
   ror: https://ror.org/00r398124
+aliases:
+- name: Ganzhou People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00r398124
+    accessed: '2026-09-05'
+english_name: Ganzhou People's Hospital

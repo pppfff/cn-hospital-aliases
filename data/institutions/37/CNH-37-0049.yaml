@@ -14,3 +14,13 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a10466e9c0a803333b937f30e488fed6
   ror: https://ror.org/011r8ce56
+aliases:
+- name: American Mission Hospital
+  status: rejected
+  reason: 冷僻历史英文名（临沂教会医院旧称），误匹配风险高
+- name: Linyi People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/011r8ce56
+    accessed: '2026-09-05'

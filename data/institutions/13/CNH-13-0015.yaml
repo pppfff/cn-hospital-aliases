@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-2378a801c0a8033344aab2495f5daaf2
   ror: https://ror.org/049vsq398
+aliases:
+- name: Affiliated Hospital of Hebei University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/049vsq398
+    accessed: '2026-09-05'
+english_name: Affiliated Hospital of Hebei University

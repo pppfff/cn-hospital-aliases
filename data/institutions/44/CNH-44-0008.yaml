@@ -22,3 +22,47 @@ aliases:
   evidence:
   - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
     accessed: '2026-09-05'
+- name: 中山一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 中山附一
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 中山大学附属第一医院东院
+  kind: campus
+  grade: C
+  campus: 东院
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述
+- name: 中山大学附属第一医院南沙院区
+  kind: campus
+  grade: C
+  campus: 南沙院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述
+- name: Affiliated Hospital of Guangdong Public Institution of Medicine
+  status: rejected
+  reason: 冷僻历史英文名，误匹配风险高
+- name: First Affiliated Hospital of Sun Yat-Sen University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/037p24858
+    accessed: '2026-09-05'
+- name: Sun Yat-sen University First Affiliated Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/037p24858
+    accessed: '2026-09-05'
+- name: Zhongshan Hospital
+  status: rejected
+  reason: 机构张冠李戴：此为上海中山医院英文名，非中山一院

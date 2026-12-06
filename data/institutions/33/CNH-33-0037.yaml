@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a110ca6fc0a8033361d8961082e5e19e
   ror: https://ror.org/00trnhw76
+aliases:
+- name: Tongde Hospital of Zhejiang Province
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00trnhw76
+    accessed: '2026-09-05'
+english_name: Tongde Hospital of Zhejiang Province

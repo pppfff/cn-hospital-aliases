@@ -14,3 +14,14 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a77f73acc0a8033351ef676fcbe2692c
   ror: https://ror.org/01n3v7c44
+aliases:
+- name: Liaoning Provincial People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01n3v7c44
+    accessed: '2026-09-05'
+- name: Worker's Hospital
+  status: rejected
+  reason: 冷僻历史英文名，误匹配风险高
+english_name: Liaoning Provincial People's Hospital

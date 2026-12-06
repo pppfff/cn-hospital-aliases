@@ -51,3 +51,16 @@ aliases:
   evidence:
   - url: http://www.gzbrain.cn/
     accessed: '2026-09-05'
+- name: Guangzhou Brain Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03k4xgp92
+    accessed: '2026-09-05'
+- name: Guangzhou Psychiatric Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/03k4xgp92
+    accessed: '2026-09-05'
+english_name: Guangzhou Brain Hospital

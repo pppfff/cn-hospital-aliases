@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-b797ac6ec0a8033377b0e5412a0d24da
   ror: https://ror.org/01egmr022
+aliases:
+- name: Nantong Tumor Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01egmr022
+    accessed: '2026-09-05'
+english_name: Nantong Tumor Hospital

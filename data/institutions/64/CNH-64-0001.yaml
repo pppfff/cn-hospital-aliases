@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-19a53ca3c0a80333786702fab1fece99
   ror: https://ror.org/01g8cdp94
+aliases:
+- name: Ningxia Hui Autonomous Region Peoples Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01g8cdp94
+    accessed: '2026-09-05'
+- name: Ningxia Peoples Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01g8cdp94
+    accessed: '2026-09-05'
+english_name: Ningxia Hui Autonomous Region Peoples Hospital

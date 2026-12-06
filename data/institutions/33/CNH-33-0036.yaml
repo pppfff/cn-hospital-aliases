@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-91ae13e4c0a803334363b0261c5172c2
   ror: https://ror.org/04z13ha89
+aliases:
+- name: Jinhua Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04z13ha89
+    accessed: '2026-09-05'
+english_name: Jinhua Central Hospital

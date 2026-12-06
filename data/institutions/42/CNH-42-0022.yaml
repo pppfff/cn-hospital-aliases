@@ -22,3 +22,9 @@ aliases:
   evidence:
   - url: https://www.hbch.com.cn/english.html
     accessed: '2026-09-05'
+- name: HBCH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/05p38yh32
+    accessed: '2026-09-05'

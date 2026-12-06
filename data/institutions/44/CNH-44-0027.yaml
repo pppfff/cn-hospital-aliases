@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a67a543cc0a80333715ff1453326cb61
   ror: https://ror.org/035rs9v13
+aliases:
+- name: Second Affiliated Hospital of Shantou University Medical College
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/035rs9v13
+    accessed: '2026-09-05'
+english_name: Second Affiliated Hospital of Shantou University Medical College

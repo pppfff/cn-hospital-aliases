@@ -67,18 +67,54 @@ aliases:
 - name: 四川大学华西临床医学院
   kind: parallel_name
   grade: A
-  valid_from: '2001'
   evidence:
   - url: https://www.wchscu.cn/public/about/281.html
     accessed: '2026-09-04'
-  status: proposed
-  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation
+  valid_from: '2001'
 - name: 华西协合大学医院
   kind: historical
   grade: A
-  valid_to: '1953'
   evidence:
   - url: https://www.wchscu.cn/bnhx.html
     accessed: '2026-09-04'
-  status: proposed
-  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation
+  valid_to: '1953'
+- name: 川大华西医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 临床试验同行常用简称
+- name: 华西医院温江院区
+  kind: campus
+  grade: C
+  campus: 温江院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常用院区表述，建议核对官网升级A级
+- name: 四川大学华西医院温江院区
+  kind: campus
+  grade: C
+  campus: 温江院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常用院区表述
+- name: 四川大学华西医院锦江院区
+  kind: campus
+  grade: C
+  campus: 锦江院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常用院区表述
+- name: WCHSCU
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://www.wchscu.cn/
+    accessed: '2026-12-06'
+  note: 官网域名缩写
+- name: WCH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/007mrxy13
+    accessed: '2026-09-05'

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-e4d6ed53c0a802330656196a6089dd05
   ror: https://ror.org/0476td389
+aliases:
+- name: Tibet Autonomous Region People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0476td389
+    accessed: '2026-09-05'
+english_name: Tibet Autonomous Region People's Hospital

@@ -27,3 +27,16 @@ aliases:
   evidence:
   - url: http://www.hnjsby.cn/
     accessed: '2026-09-05'
+- name: Henan Psychiatric Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/015qzwq73
+    accessed: '2026-09-05'
+- name: Second Affiliated Hospital of Xinxiang Medical College
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/015qzwq73
+    accessed: '2026-09-05'
+english_name: Henan Psychiatric Hospital

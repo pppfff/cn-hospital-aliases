@@ -27,3 +27,16 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
     accessed: '2026-09-05'
+- name: Henan Provincial Orthopedic Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05br7cm44
+    accessed: '2026-09-05'
+- name: Luoyang Orthopedic-Traumatological Hospital of Henan Province
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05br7cm44
+    accessed: '2026-09-05'
+english_name: Henan Provincial Orthopedic Hospital

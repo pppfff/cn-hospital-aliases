@@ -27,3 +27,22 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
     accessed: '2026-09-05'
+- name: Jinyintan Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/038p1ty61
+    accessed: '2026-09-05'
+- name: Wuhan Jinyintan Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/038p1ty61
+    accessed: '2026-09-05'
+- name: Wuhan Medical Treatment Center
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/038p1ty61
+    accessed: '2026-09-05'
+english_name: Jinyintan Hospital

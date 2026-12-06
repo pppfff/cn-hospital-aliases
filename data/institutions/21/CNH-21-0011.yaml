@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-4a7f74e8c0a8033314a7aadf1c8aa2b7
   ror: https://ror.org/055w74b96
+aliases:
+- name: First Affiliated Hospital of Dalian Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/055w74b96
+    accessed: '2026-09-05'
+english_name: First Affiliated Hospital of Dalian Medical University

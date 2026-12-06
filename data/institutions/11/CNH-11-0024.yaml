@@ -13,3 +13,23 @@ filings:
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-bb247d30c0a8033358fc7ccd7ded5264
+aliases:
+- name: 宣武医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 神经领域高频简称
+- name: 北京宣武医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Xuanwu Hospital Capital Medical University
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Xuanwu Hospital Capital Medical University

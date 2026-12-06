@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-13c9eaf7c0a8033352df6dbdc89113dd
   ror: https://ror.org/00q6wbs64
+aliases:
+- name: Tianjin Huanhu Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00q6wbs64
+    accessed: '2026-09-05'
+- name: Tianjin Lake Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00q6wbs64
+    accessed: '2026-09-05'
+english_name: Tianjin Huanhu Hospital

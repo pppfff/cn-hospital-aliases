@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-fc254ab5c0a80333398c3d47efac2e86
   ror: https://ror.org/03f99vf20
+aliases:
+- name: JSIEC
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/03f99vf20
+    accessed: '2026-09-05'
+- name: Joint Shantou International Eye Center
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03f99vf20
+    accessed: '2026-09-05'
+english_name: Joint Shantou International Eye Center

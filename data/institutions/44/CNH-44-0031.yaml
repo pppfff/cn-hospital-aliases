@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-3bbb9b13c0a80333757b560b5ab9e182
   ror: https://ror.org/02gr42472
+aliases:
+- name: First Affiliated Hospital of Guangdong Pharmaceutical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02gr42472
+    accessed: '2026-09-05'
+- name: 广东药学院第一附属医院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02gr42472
+    accessed: '2026-09-05'
+english_name: First Affiliated Hospital of Guangdong Pharmaceutical University

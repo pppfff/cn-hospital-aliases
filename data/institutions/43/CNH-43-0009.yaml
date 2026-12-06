@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-cf62400cc0a8033342d992903809dafe
   ror: https://ror.org/05szwcv45
+aliases:
+- name: Hunan Provincial Maternal and Child Health Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05szwcv45
+    accessed: '2026-09-05'
+english_name: Hunan Provincial Maternal and Child Health Hospital

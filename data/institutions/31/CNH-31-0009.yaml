@@ -21,3 +21,15 @@ aliases:
   evidence:
   - url: https://www.shsmu.edu.cn/english/info/1085/1225.htm
     accessed: '2026-09-05'
+- name: 上海胸科医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 胸部肿瘤/心血管高频简称
+- name: 上海交通大学医学院附属胸科医院
+  kind: parallel_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级

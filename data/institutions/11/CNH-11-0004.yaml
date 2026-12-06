@@ -13,3 +13,23 @@ filings:
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-139487f0c0a803334975987b8e59c63f
+aliases:
+- name: 北京地坛医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 感染领域高频简称
+- name: 地坛医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Beijing Ditan Hospital, Capital Medical University
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Beijing Ditan Hospital, Capital Medical University

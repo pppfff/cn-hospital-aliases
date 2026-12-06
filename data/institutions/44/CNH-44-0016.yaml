@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-f9ba3bf5c0a80333382b791d42fb79e1
   ror: https://ror.org/04xfsbk97
+aliases:
+- name: Shenzhen Third People’s Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04xfsbk97
+    accessed: '2026-09-05'
+english_name: Shenzhen Third People’s Hospital

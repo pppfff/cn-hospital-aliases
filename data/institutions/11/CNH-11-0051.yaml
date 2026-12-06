@@ -13,3 +13,17 @@ filings:
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-4081bd87c0a80333377fc61b8410805a
+aliases:
+- name: 卫生部北京医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 原卫生部直属称谓
+- name: Beijing Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Beijing Hospital

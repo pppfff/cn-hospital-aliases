@@ -13,3 +13,23 @@ filings:
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-60a554d0c0a8033353c28bf5acfaa1b1
+aliases:
+- name: 北京天坛医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 天坛医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 神经领域高频简称
+- name: Beijing Tiantan Hospital, Capital Medical University
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Beijing Tiantan Hospital, Capital Medical University

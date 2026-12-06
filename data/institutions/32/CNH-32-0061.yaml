@@ -34,3 +34,21 @@ aliases:
   evidence:
   - url: https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000940.html
     accessed: '2026-09-05'
+- name: 江苏省医
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 南医大一附院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: First Affiliated Hospital of Nanjing Medical University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04py1g812
+    accessed: '2026-09-05'

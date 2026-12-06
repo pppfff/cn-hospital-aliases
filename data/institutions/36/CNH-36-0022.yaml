@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-31c31344c0a803337cc19b734c5cf1ef
   ror: https://ror.org/03tws3217
+aliases:
+- name: Jiangxi Provincial Children's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03tws3217
+    accessed: '2026-09-05'
+english_name: Jiangxi Provincial Children's Hospital

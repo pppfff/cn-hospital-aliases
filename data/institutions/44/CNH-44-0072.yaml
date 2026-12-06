@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-37b9443cc0a803331404f539fffb780c
   ror: https://ror.org/04bwajd86
+aliases:
+- name: Huizhou Central People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04bwajd86
+    accessed: '2026-09-05'
+english_name: Huizhou Central People's Hospital

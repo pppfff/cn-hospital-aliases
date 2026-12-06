@@ -27,3 +27,12 @@ aliases:
   evidence:
   - url: https://www.gdghospital.org.cn/EN/
     accessed: '2026-09-05'
+- name: 广东省医
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 省医
+  status: rejected
+  reason: 各省口语通称，原表备注即建议谨慎或否决

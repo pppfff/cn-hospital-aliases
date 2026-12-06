@@ -27,3 +27,16 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
     accessed: '2026-09-05'
+- name: Jieyang People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03mpy3k07
+    accessed: '2026-09-05'
+- name: Sun Yat-sen University Affiliated Jieyang Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/03mpy3k07
+    accessed: '2026-09-05'
+english_name: Jieyang People's Hospital

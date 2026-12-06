@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-1b0d359fc0a803334a1c241e97d2032c
   ror: https://ror.org/01nxv5c88
+aliases:
+- name: No.2 Affiliated Hospital of Nanchang University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01nxv5c88
+    accessed: '2026-09-05'
+- name: Second Affiliated Hospital of Nanchang University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01nxv5c88
+    accessed: '2026-09-05'
+english_name: No.2 Affiliated Hospital of Nanchang University

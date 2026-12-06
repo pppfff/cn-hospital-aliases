@@ -14,3 +14,13 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-473fe7d4c0a80333369e1812752d6f58
   ror: https://ror.org/04jmrra88
+aliases:
+- name: Affiliated Hospital of Shantou
+  status: rejected
+  reason: 残缺名，且易与汕头大学医学院附属医院混淆
+- name: Shantou Central Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04jmrra88
+    accessed: '2026-09-05'

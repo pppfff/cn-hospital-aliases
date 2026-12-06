@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-458e8225c0a803335ec2506c0d2b3ce8
   ror: https://ror.org/04bkhy554
+aliases:
+- name: Changzhou No.2 People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04bkhy554
+    accessed: '2026-09-05'
+english_name: Changzhou No.2 People's Hospital

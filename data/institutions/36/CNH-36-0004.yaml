@@ -27,3 +27,22 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
     accessed: '2026-09-05'
+- name: Jiangxi Chest Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02895kk89
+    accessed: '2026-09-05'
+- name: Jiangxi Provincial Pulmonary Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02895kk89
+    accessed: '2026-09-05'
+- name: Jiangxi Provincial Third People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02895kk89
+    accessed: '2026-09-05'
+english_name: Jiangxi Chest Hospital

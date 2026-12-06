@@ -14,3 +14,14 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a8ca5ae4c0a803332f40cb299fdbe61d
   ror: https://ror.org/022s5gm85
+aliases:
+- name: China Christian Lixian Association Dongguan Puji Hospital
+  status: rejected
+  reason: 冷僻历史英文全称，无试验使用场景
+- name: Dongguan People’s Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/022s5gm85
+    accessed: '2026-09-05'
+english_name: Dongguan People’s Hospital

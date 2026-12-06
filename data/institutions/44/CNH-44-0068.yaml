@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-b0e294e2c0a8033365254668ebd20dbc
   ror: https://ror.org/01k1x3b35
+aliases:
+- name: Zhuhai People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01k1x3b35
+    accessed: '2026-09-05'
+english_name: Zhuhai People's Hospital

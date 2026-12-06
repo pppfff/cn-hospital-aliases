@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-e9cabd3dc0a803335c3d6f6cf27e207c
   ror: https://ror.org/02ftdsn70
+aliases:
+- name: Taihe Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02ftdsn70
+    accessed: '2026-09-05'
+- name: Yunyang Region People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02ftdsn70
+    accessed: '2026-09-05'
+english_name: Taihe Hospital

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-26ddbb23c0a803332da8fc9bf4f5384a
   ror: https://ror.org/015kdfj59
+aliases:
+- name: North China University of Science and Technology Affiliated Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/015kdfj59
+    accessed: '2026-09-05'
+english_name: North China University of Science and Technology Affiliated Hospital

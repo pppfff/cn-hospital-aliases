@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-178e4af7c0a80333007a1e99b7a2da53
   ror: https://ror.org/02aa8kj12
+aliases:
+- name: The People's Hospital of Guangxi Zhuang Autonomous Region
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02aa8kj12
+    accessed: '2026-09-05'
+english_name: The People's Hospital of Guangxi Zhuang Autonomous Region

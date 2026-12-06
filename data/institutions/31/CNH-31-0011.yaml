@@ -14,3 +14,32 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-d482f73ec0a8033332700273742c74b6
   ror: https://ror.org/03ypbx660
+aliases:
+- name: 仁济医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 上海仁济医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Renji Hospital, Shanghai Jiao Tong University School of Medicine
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: Renji Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/03ypbx660
+    accessed: '2026-09-05'
+- name: Rénjì Yīyuàn
+  status: rejected
+  reason: 拼音转写（ROR罗马化产物）
+english_name: Renji Hospital, Shanghai Jiao Tong University School of Medicine

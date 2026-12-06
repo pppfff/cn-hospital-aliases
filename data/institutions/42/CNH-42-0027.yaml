@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-be58dd73c0a803333d3a61f48bdbad55
   ror: https://ror.org/05ncqj764
+aliases:
+- name: Huangshi Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05ncqj764
+    accessed: '2026-09-05'
+- name: Pu Ai Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05ncqj764
+    accessed: '2026-09-05'
+english_name: Huangshi Central Hospital

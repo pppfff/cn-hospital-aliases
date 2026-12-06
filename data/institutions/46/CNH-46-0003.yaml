@@ -27,3 +27,16 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
     accessed: '2026-09-05'
+- name: Sanya Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03t65z939
+    accessed: '2026-09-05'
+- name: The Third People's Hospital of Hainan Province
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/03t65z939
+    accessed: '2026-09-05'
+english_name: Sanya Central Hospital

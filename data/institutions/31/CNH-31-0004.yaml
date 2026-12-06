@@ -14,3 +14,29 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-4b02cdbcc0a803336e9d94419358241e
   ror: https://ror.org/05bd2wa15
+aliases:
+- name: SMHC
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/05bd2wa15
+    accessed: '2026-09-05'
+- name: Shanghai Mental Health Center
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05bd2wa15
+    accessed: '2026-09-05'
+- name: Shanghai Psychiatric Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05bd2wa15
+    accessed: '2026-09-05'
+- name: Shanghai Psychological Consultative Center
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05bd2wa15
+    accessed: '2026-09-05'
+english_name: Shanghai Mental Health Center

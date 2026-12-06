@@ -27,3 +27,34 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
     accessed: '2026-09-05'
+- name: 山东肿瘤医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Shandong Cancer Hospital and Institute
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: 山东省肿瘤防治研究院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'
+- name: Shandong Cancer Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01413r497
+    accessed: '2026-09-05'
+- name: Shandong Tumor Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01413r497
+    accessed: '2026-09-05'
+english_name: Shandong Cancer Hospital and Institute

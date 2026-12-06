@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-f723a667c0a803337bbbd1a71a8a05c0
   ror: https://ror.org/05jy72h47
+aliases:
+- name: The Fifth People’s Hospital of Suzhou
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05jy72h47
+    accessed: '2026-09-05'
+english_name: The Fifth People’s Hospital of Suzhou

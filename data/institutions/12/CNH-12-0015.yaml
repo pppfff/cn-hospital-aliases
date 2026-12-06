@@ -14,3 +14,35 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a55325c3c0a8033354d620afa20ac26c
   ror: https://ror.org/04n16t016
+aliases:
+- name: 天津血研所
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 血液领域高频简称
+- name: 血研所
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 血液领域高频简称
+- name: Institute of Hematology & Blood Diseases Hospital, Chinese Academy of Medical Sciences
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: Institute of Hematology & Blood Diseases Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04n16t016
+    accessed: '2026-09-05'
+- name: Institute of Hematology and Blood Diseases Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04n16t016
+    accessed: '2026-09-05'
+english_name: Institute of Hematology & Blood Diseases Hospital, Chinese Academy of Medical Sciences

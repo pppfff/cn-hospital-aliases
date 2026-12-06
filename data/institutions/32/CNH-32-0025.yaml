@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-f37348c4c0a803336341ac6f21808c84
   ror: https://ror.org/01gaj0s81
+aliases:
+- name: The First People's Hospital of Changzhou
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01gaj0s81
+    accessed: '2026-09-05'
+english_name: The First People's Hospital of Changzhou

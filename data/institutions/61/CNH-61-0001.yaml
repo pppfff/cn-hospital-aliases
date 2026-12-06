@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-55dcf7d2c0a8033343c3319e939e4d05
   ror: https://ror.org/041v5th48
+aliases:
+- name: Affiliated Hospital of Shaanxi University of Chinese Medicine
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/041v5th48
+    accessed: '2026-09-05'
+- name: Affiliated Hospital of Shaanxi University of Traditional Chinese Medicine
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/041v5th48
+    accessed: '2026-09-05'
+english_name: Affiliated Hospital of Shaanxi University of Chinese Medicine

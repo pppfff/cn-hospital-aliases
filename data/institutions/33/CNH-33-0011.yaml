@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-f338e66cc0a803337adcdf3ac9b68fa1
   ror: https://ror.org/02kzr5g33
+aliases:
+- name: Zhejiang Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02kzr5g33
+    accessed: '2026-09-05'
+english_name: Zhejiang Hospital

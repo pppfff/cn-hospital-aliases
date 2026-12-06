@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-fe2311f4c0a803333539d49197e1634b
   ror: https://ror.org/02cdyrc89
+aliases:
+- name: Suzhou Municipal Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02cdyrc89
+    accessed: '2026-09-05'
+english_name: Suzhou Municipal Hospital

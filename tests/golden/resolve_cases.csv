@@ -127,7 +127,7 @@ f u s c c,,,matched,CNH-31-0010,spaced acronym
 Peking Union Medical College Hosp,,,suggested,,fuzzy truncated english
 复旦大学肿瘤医院,,,suggested,,fuzzy omitted fushu
 浙江大学第一附属医院,,,suggested,,fuzzy omitted yixueyuan
-湘雅二院,,,suggested,,unapproved short name -> fuzzy until confirmed
+湘雅二院,,,matched,CNH-43-0017,short_name grade=C (Top300 reviewed)
 ,,,unmatched,,empty query
    ,,,unmatched,,blank query
 ZZZ Nonexistent Clinical Center 99999,,,unmatched,,nonexistent english
@@ -155,3 +155,52 @@ ZZZ Nonexistent Clinical Center 99999,,,unmatched,,nonexistent english
 广西壮族自治区疾病预防控制中心,广西壮族自治区,南宁市,matched,CNH-45-0001,canonical 广西壮族自治区
 海南医科大学第一附属医院,海南省,海口市,matched,CNH-46-0001,canonical 海南省
 重庆市红十字会医院（江北区人民医院）,重庆市,重庆市,matched,CNH-50-0001,canonical 重庆市
+北肿,,,matched,CNH-11-0002,Top300 short_name C
+中肿,,,matched,CNH-44-0035,Top300 short_name C
+复旦肿瘤,,,matched,CNH-31-0010,Top300 short_name C
+医科院肿瘤,,,matched,CNH-11-0036,Top300 short_name C
+浙一,,,matched,CNH-33-0027,Top300 short_name C
+浙大二院,,,matched,CNH-33-0018,Top300 short_name C
+邵逸夫医院,,,matched,CNH-33-0015,Top300 short_name C
+301医院,,,matched,CNH-11-0031,Top300 short_name C
+302医院,,,matched,CNH-11-0006,Top300 short_name C
+307医院,,,matched,CNH-11-0006,Top300 short_name C
+瑞金医院,,,matched,CNH-31-0022,v0.4 seed approved A
+广慈医院,,,matched,CNH-31-0022,v0.4 seed historical A
+哈医大三院,,,matched,CNH-23-0007,v0.4 seed approved A
+北京儿童医院,,,matched,CNH-11-0033,v0.4 seed approved A
+北医三院,,,matched,CNH-11-0011,Top300 short_name C
+郑大一附院,,,matched,CNH-41-0010,Top300 short_name C
+中山一院,,,matched,CNH-44-0008,Top300 short_name C
+中山二院,,,matched,CNH-44-0056,Top300 short_name C
+上海中山医院,,,matched,CNH-31-0008,Top300 disambiguated short_name C
+武汉协和医院,,,matched,CNH-42-0002,Top300 disambiguated short_name C
+福建协和医院,,,matched,CNH-35-0006,Top300 disambiguated short_name C
+武汉同济医院,,,matched,CNH-42-0028,Top300 disambiguated short_name C
+北京同仁医院,,,matched,CNH-11-0029,Top300 disambiguated short_name C
+齐鲁医院,,,matched,CNH-37-0004,Top300 short_name C
+吉大一院,,,matched,CNH-22-0006,Top300 short_name C
+苏大附一院,,,matched,CNH-32-0065,Top300 short_name C
+西京医院,,,matched,CNH-61-0014,existing parallel/short
+唐都医院,,,matched,CNH-61-0028,Top300 short_name C
+西南医院,,,matched,CNH-50-0027,Top300 short_name C
+新桥医院,,,matched,CNH-50-0010,Top300 short_name C
+Shenzhen People's Hospital,,,matched,CNH-44-0032,Top300 rewrite B
+Second Affiliated Hospital of Sun Yat-sen University,,,matched,CNH-44-0056,Top300 rewrite B
+兰大一院,,,matched,CNH-62-0004,Top300 rewrite C
+北京协和医院西单院区,,,matched,CNH-11-0038,Top300 campus
+华西医院温江院区,,,matched,CNH-51-0011,Top300 campus
+浙大一院之江院区,,,matched,CNH-33-0027,Top300 campus
+中山大学肿瘤防治中心黄埔院区,,,matched,CNH-44-0035,Top300 campus
+Queen Mary Hospital,,,matched,CNH-81-0004,Top300 HK english
+Prince of Wales Hospital,,,matched,CNH-81-0002,Top300 HK english
+养和医院,,,matched,CNH-81-0001,Top300 HK short_name
+协和医院,,,suggested,,rejected bare ambiguous name
+中山医院,,,suggested,,rejected bare ambiguous name
+同仁医院,,,suggested,,rejected bare ambiguous name
+同济医院,,,suggested,,rejected bare ambiguous name
+省医,,,suggested,,rejected overly generic name
+第一人民医院,,,suggested,,rejected overly generic name
+医大一院,,,suggested,,rejected cross-province generic
+中央医院,,,suggested,,rejected overly generic historical
+Zhongshan Hospital,,,matched,CNH-31-0008,"approved for Fudan Zhongshan, rejected for SYSU 1st"

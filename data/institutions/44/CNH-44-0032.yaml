@@ -14,3 +14,18 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-583d67e0c0a803331ff29cfe5c8fdebd
   ror: https://ror.org/01hcefx46
+aliases:
+- name: 2nd Clinical Medical College of Jinan University
+  status: rejected
+  reason: 临床医学院名称，非医院别名
+- name: Bao'an County People's Hospital
+  status: rejected
+  reason: 县级旧称的英文转写，年代久远，无试验使用场景
+- name: Shenzhen People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01hcefx46
+    accessed: '2026-09-05'
+  note: 大小写拼写修正：ShenZhen→Shenzhen
+english_name: Shenzhen People's Hospital

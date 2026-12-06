@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-ca7f6785c0a803337e2d0ee1130a6e8b
   ror: https://ror.org/01hq7pd83
+aliases:
+- name: Kunming First People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01hq7pd83
+    accessed: '2026-09-05'
+- name: The First Hospital of Kunming
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01hq7pd83
+    accessed: '2026-09-05'
+english_name: Kunming First People's Hospital

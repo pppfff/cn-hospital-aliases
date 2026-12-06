@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-d707cae9c0a8033355a48dc114d9c7e4
   ror: https://ror.org/01yb3sb52
+aliases:
+- name: ASCH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/01yb3sb52
+    accessed: '2026-09-05'
+- name: Aerospace Center Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01yb3sb52
+    accessed: '2026-09-05'
+english_name: Aerospace Center Hospital

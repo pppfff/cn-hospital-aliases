@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-ad94b118c0a80333719526c741366821
   ror: https://ror.org/00c099g34
+aliases:
+- name: First People's Hospital of Yunnan Province
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00c099g34
+    accessed: '2026-09-05'
+english_name: First People's Hospital of Yunnan Province

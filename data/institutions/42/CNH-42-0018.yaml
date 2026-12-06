@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-223461ecc0a8033359a1966478d511c5
   ror: https://ror.org/04cr34a11
+aliases:
+- name: Yichang Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04cr34a11
+    accessed: '2026-09-05'
+- name: Yichang Central People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04cr34a11
+    accessed: '2026-09-05'
+english_name: Yichang Central Hospital

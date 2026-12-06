@@ -27,3 +27,28 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
     accessed: '2026-09-05'
+- name: 河北医大四院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 河北四院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Fourth Hospital of Hebei Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01mdjbm03
+    accessed: '2026-09-05'
+- name: Tumor Hospital of Hebei
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01mdjbm03
+    accessed: '2026-09-05'
+english_name: Fourth Hospital of Hebei Medical University

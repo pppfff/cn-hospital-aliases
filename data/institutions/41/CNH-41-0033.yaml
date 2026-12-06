@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-8d5e7d36c0a80333718f051d3ecd4885
   ror: https://ror.org/03hqvqf51
+aliases:
+- name: Xinyang Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03hqvqf51
+    accessed: '2026-09-05'
+english_name: Xinyang Central Hospital

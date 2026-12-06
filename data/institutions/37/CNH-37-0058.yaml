@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-0f27c805c0a803332ce19ba6a765712a
   ror: https://ror.org/04gs6v336
+aliases:
+- name: Jining First People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04gs6v336
+    accessed: '2026-09-05'
+- name: Third Branch of Shandong Provincial Hospital
+  status: rejected
+  reason: 分院旧称作别名，易与山东省立医院混淆
+- name: United Church of Christ Barco Gate Hospital
+  status: rejected
+  reason: 冷僻历史英文名，误匹配风险高
+english_name: Jining First People's Hospital

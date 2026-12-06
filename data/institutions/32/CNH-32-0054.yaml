@@ -21,3 +21,13 @@ aliases:
   evidence:
   - url: http://www.jdfy.cn/
     accessed: '2026-09-05'
+- name: Affiliated Hospital of Jiangsu University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/028pgd321
+    accessed: '2026-09-05'
+- name: Zhenjiang Riverside Hospital
+  status: rejected
+  reason: 冷僻历史英文名，误匹配风险高
+english_name: Affiliated Hospital of Jiangsu University

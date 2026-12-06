@@ -47,3 +47,16 @@ aliases:
   evidence:
   - url: https://www.puaihospital.cn/view/14.html
     accessed: '2026-09-06'
+- name: Wuhan Fourth Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00qavst65
+    accessed: '2026-09-05'
+- name: Wuhan Puai Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00qavst65
+    accessed: '2026-09-05'
+english_name: Wuhan Fourth Hospital

@@ -21,3 +21,10 @@ aliases:
   evidence:
   - url: http://www.fjsl.com.cn/
     accessed: '2026-09-05'
+- name: Fujian Provincial Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/045wzwx52
+    accessed: '2026-09-05'
+english_name: Fujian Provincial Hospital

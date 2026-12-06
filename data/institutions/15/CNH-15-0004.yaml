@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-5688a594c0a8033332d74ef231918790
   ror: https://ror.org/02j136k79
+aliases:
+- name: Chifeng Municipal Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02j136k79
+    accessed: '2026-09-05'
+english_name: Chifeng Municipal Hospital

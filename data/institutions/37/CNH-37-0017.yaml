@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-377cbc83c0a8033328258152d0df5c96
   ror: https://ror.org/01fr19c68
+aliases:
+- name: Jinan Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01fr19c68
+    accessed: '2026-09-05'
+- name: Jinan Central Hospital Affiliated to Shandong University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01fr19c68
+    accessed: '2026-09-05'
+english_name: Jinan Central Hospital

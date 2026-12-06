@@ -22,3 +22,15 @@ aliases:
   evidence:
   - url: https://international.zzu.edu.cn/en/school/detail?cid=3&detail=18&pid=3
     accessed: '2026-09-05'
+- name: 郑大一附院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 郑大一
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称

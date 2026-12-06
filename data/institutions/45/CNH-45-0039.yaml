@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-87a361ebc0a8033332c5e8986e853e18
   ror: https://ror.org/059wqqf58
+aliases:
+- name: Wuzhou Red Cross Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/059wqqf58
+    accessed: '2026-09-05'
+english_name: Wuzhou Red Cross Hospital

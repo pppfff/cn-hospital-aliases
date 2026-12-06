@@ -32,18 +32,34 @@ aliases:
 - name: 北京中央医院
   kind: historical
   grade: A
-  valid_from: '1918'
   evidence:
   - url: https://www.pkuph.cn/about
     accessed: '2026-09-04'
-  status: proposed
-  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation
-- name: 中央医院
-  kind: historical
-  grade: A
   valid_from: '1918'
+- name: 中央医院
+  status: rejected
+  reason: 裸名通用词；同机构已收带地名限定的‘北京中央医院’
+- name: 北大人民医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 北大人民
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: PKUPH
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常见英文缩写
+- name: 北京大学第二临床医学院
+  kind: official_variant
+  grade: B
   evidence:
-  - url: https://www.pkuph.cn/Uploads/File/2022/08/17/u62fc978fdbefa.pdf
-    accessed: '2026-09-04'
-  status: proposed
-  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'

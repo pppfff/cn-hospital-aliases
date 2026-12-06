@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-ce825239c0a80333050e076a5993cb1e
   ror: https://ror.org/0409k5a27
+aliases:
+- name: Shenzhen Children's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0409k5a27
+    accessed: '2026-09-05'
+english_name: Shenzhen Children's Hospital

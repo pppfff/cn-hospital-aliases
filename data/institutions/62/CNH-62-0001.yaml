@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-5577712bc0a8033304fcb807dbd904e0
   ror: https://ror.org/02axars19
+aliases:
+- name: Gansu Provincial Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02axars19
+    accessed: '2026-09-05'
+english_name: Gansu Provincial Hospital

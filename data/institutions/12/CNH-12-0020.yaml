@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-4513d0e5c0a80333752f89bce81d221b
   ror: https://ror.org/011n2s048
+aliases:
+- name: Tianjin Anding Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/011n2s048
+    accessed: '2026-09-05'
+- name: Tianjin Mental Health Center
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/011n2s048
+    accessed: '2026-09-05'
+english_name: Tianjin Anding Hospital

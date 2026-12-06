@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-13cd3688c0a8033335a695c8d55c6e3d
   ror: https://ror.org/01sy5t684
+aliases:
+- name: The First Hospital of Changsha
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01sy5t684
+    accessed: '2026-09-05'
+english_name: The First Hospital of Changsha

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-9a4828d4c0a803336d65b0548efdace5
   ror: https://ror.org/030zcqn97
+aliases:
+- name: Ningbo Medical Center Lihuili Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/030zcqn97
+    accessed: '2026-09-05'
+english_name: Ningbo Medical Center Lihuili Hospital

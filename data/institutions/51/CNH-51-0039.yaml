@@ -33,3 +33,22 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
     accessed: '2026-09-05'
+- name: 成都市第二人民医院互联网医院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+    accessed: '2026-09-05'
+- name: CSPH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/02q28q956
+    accessed: '2026-09-05'
+- name: Chengdu Second People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02q28q956
+    accessed: '2026-09-05'
+english_name: Chengdu Second People's Hospital

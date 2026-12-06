@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-111a51ebc0a8033351ddc3e578d4d069
   ror: https://ror.org/03prq2784
+aliases:
+- name: Zhuzhou Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03prq2784
+    accessed: '2026-09-05'
+- name: Zhuzhou City First Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/03prq2784
+    accessed: '2026-09-05'
+english_name: Zhuzhou Central Hospital

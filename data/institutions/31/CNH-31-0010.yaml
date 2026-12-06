@@ -28,3 +28,35 @@ aliases:
   evidence:
   - url: https://www.shca.org.cn/english/channel/index/1108.shtml
     accessed: '2026-09-05'
+- name: 复旦肿瘤
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 肿瘤临床试验同行高频简称
+- name: 复旦肿瘤医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 上海肿瘤医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 复旦大学附属肿瘤医院徐汇院区
+  kind: campus
+  grade: C
+  campus: 徐汇院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述
+- name: 复旦大学附属肿瘤医院浦东院区
+  kind: campus
+  grade: C
+  campus: 浦东院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述

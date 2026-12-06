@@ -22,3 +22,12 @@ aliases:
   evidence:
   - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
     accessed: '2026-09-05'
+- name: 广医一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 呼吸领域高频简称
+- name: 广州呼吸健康研究院
+  status: rejected
+  reason: 研究院为院内机构，原表备注即未定是否按医院级收录

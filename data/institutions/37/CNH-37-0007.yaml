@@ -14,3 +14,23 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-fdab536cc0a8033331f709e0eb34965d
   ror: https://ror.org/02ar2nf05
+aliases:
+- name: 山东第一医科大学附属省立医院
+  kind: parallel_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: Shandong Provincial Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: SPH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/02ar2nf05
+    accessed: '2026-09-05'
+english_name: Shandong Provincial Hospital

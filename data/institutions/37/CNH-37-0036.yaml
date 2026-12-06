@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-d5d0a870c0a8033365bd187136c16c8c
   ror: https://ror.org/05vawe413
+aliases:
+- name: Yantai Yuhuangding Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05vawe413
+    accessed: '2026-09-05'
+- name: Yuhuangding Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05vawe413
+    accessed: '2026-09-05'
+english_name: Yantai Yuhuangding Hospital

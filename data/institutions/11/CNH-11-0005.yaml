@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-1e4d48ddc0a803331fd38588d727499e
   ror: https://ror.org/040rwep31
+aliases:
+- name: Peking University Shougang Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/040rwep31
+    accessed: '2026-09-05'
+english_name: Peking University Shougang Hospital

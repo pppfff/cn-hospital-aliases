@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-b45b220cc0a803337480611370b57181
   ror: https://ror.org/05d2xpa49
+aliases:
+- name: First Hospital of Lanzhou University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05d2xpa49
+    accessed: '2026-09-05'
+- name: 兰大一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 网页标题抓取残留，改写为实际简称‘兰大一院’（按C级收录）
+english_name: First Hospital of Lanzhou University

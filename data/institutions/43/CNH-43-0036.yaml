@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a68dae61c0a803330aa87c8efde9c72b
   ror: https://ror.org/04jref587
+aliases:
+- name: Loudi Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04jref587
+    accessed: '2026-09-05'
+english_name: Loudi Central Hospital

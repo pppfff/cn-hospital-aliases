@@ -33,3 +33,16 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
     accessed: '2026-09-05'
+- name: 广州市第八人民医院互联网医院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: Guangzhou Eighth People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0534awx66
+    accessed: '2026-09-05'
+english_name: Guangzhou Eighth People's Hospital

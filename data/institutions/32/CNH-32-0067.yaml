@@ -27,3 +27,16 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
     accessed: '2026-09-05'
+- name: Huai'an No.1 People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00xpfw690
+    accessed: '2026-09-05'
+- name: Huaian First People’s Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00xpfw690
+    accessed: '2026-09-05'
+english_name: Huai'an No.1 People's Hospital

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a900ffadc0a803333486f23102c2e40e
   ror: https://ror.org/01x62kg38
+aliases:
+- name: Tianjin People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01x62kg38
+    accessed: '2026-09-05'
+english_name: Tianjin People's Hospital

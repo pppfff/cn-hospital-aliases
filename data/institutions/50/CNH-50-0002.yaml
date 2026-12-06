@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-330a5a5dc0a8033377e4178e3d5a8695
   ror: https://ror.org/00r67fz39
+aliases:
+- name: Second Affiliated Hospital of Chongqing Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00r67fz39
+    accessed: '2026-09-05'
+english_name: Second Affiliated Hospital of Chongqing Medical University

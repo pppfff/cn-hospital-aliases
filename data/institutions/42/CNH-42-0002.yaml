@@ -36,3 +36,33 @@ aliases:
   evidence:
   - url: https://www.whuh.com/en/index.htm
     accessed: '2026-09-05'
+- name: 武汉协和医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 武汉协和
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 协和医院
+  status: rejected
+  reason: 跨机构同名，裸名不可解析
+- name: Hankow Renji Hospital
+  status: rejected
+  reason: 汉口仁济旧称，与上海仁济医院英文名冲突风险高
+- name: Union Hospital of Tongji Medical College of Huazhong University of Science and Technology
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/0371fqr87
+    accessed: '2026-09-05'
+- name: Wuhan Union Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/0371fqr87
+    accessed: '2026-09-05'

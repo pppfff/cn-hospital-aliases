@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-318dc62bc0a8033361606bba37a83140
   ror: https://ror.org/02hw73q19
+aliases:
+- name: NFH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/02hw73q19
+    accessed: '2026-09-05'
+- name: Nanjing First Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02hw73q19
+    accessed: '2026-09-05'
+english_name: Nanjing First Hospital

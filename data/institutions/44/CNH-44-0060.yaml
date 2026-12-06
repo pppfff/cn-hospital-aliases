@@ -21,3 +21,10 @@ aliases:
   evidence:
   - url: http://www.szknyy.com/
     accessed: '2026-09-05'
+- name: Shenzhen KangNing Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02skpkw64
+    accessed: '2026-09-05'
+english_name: Shenzhen KangNing Hospital

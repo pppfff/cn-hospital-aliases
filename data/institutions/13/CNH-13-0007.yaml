@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-31278b94c0a803333d226ab8b1471a8c
   ror: https://ror.org/01nv7k942
+aliases:
+- name: Hebei General Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01nv7k942
+    accessed: '2026-09-05'
+english_name: Hebei General Hospital

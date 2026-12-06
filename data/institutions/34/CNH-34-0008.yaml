@@ -34,3 +34,6 @@ aliases:
   evidence:
   - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
     accessed: '2026-09-05'
+- name: Hefei Christ's Hospital
+  status: rejected
+  reason: 冷僻历史英文名，无临床试验使用场景，误匹配风险高

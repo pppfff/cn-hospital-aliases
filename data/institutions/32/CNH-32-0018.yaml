@@ -29,3 +29,25 @@ aliases:
   evidence:
   - url: https://ntdxxb.ntu.edu.cn/2017/0301/c2453a56107/page.htm
     accessed: '2026-09-06'
+- name: Affiliated Hospital 2 of Nantong University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05pdn2z45
+    accessed: '2026-09-05'
+- name: Nantong First People’s Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05pdn2z45
+    accessed: '2026-09-05'
+- name: Second Affiliated Hospital of Nantong University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05pdn2z45
+    accessed: '2026-09-05'
+- name: 第一人民医院
+  status: rejected
+  reason: 全国通用裸名，不可解析
+english_name: Affiliated Hospital 2 of Nantong University

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-5c297385c0a803334317fc3900954e03
   ror: https://ror.org/031pkxq11
+aliases:
+- name: Baotou Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/031pkxq11
+    accessed: '2026-09-05'
+english_name: Baotou Central Hospital

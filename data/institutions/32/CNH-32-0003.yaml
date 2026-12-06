@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-b1b916e1c0a803337959d7fcacbd5db1
   ror: https://ror.org/0399zkh42
+aliases:
+- name: Wuxi No.2 People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0399zkh42
+    accessed: '2026-09-05'
+english_name: Wuxi No.2 People's Hospital

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-fdd05094c0a803332e4470a4901a5db0
   ror: https://ror.org/00fjv1g65
+aliases:
+- name: Kunming Children's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00fjv1g65
+    accessed: '2026-09-05'
+english_name: Kunming Children's Hospital

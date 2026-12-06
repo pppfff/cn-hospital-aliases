@@ -27,3 +27,12 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
     accessed: '2026-09-05'
+- name: Kawakita Hospital
+  status: rejected
+  reason: 冷僻历史英文名（川北医院旧称），误匹配风险高
+- name: Nanchong Central Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05n50qc07
+    accessed: '2026-09-05'

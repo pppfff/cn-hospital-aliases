@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-0b0c702ac0a803331bfa908b88234450
   ror: https://ror.org/00n5w1596
+aliases:
+- name: Jilin People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00n5w1596
+    accessed: '2026-09-05'
+- name: People 's Hospital of Jilin Province
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00n5w1596
+    accessed: '2026-09-05'
+english_name: Jilin People's Hospital

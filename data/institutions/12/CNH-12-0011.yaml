@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a2d79c24c0a803336726896fad70ebb6
   ror: https://ror.org/02ch1zb66
+aliases:
+- name: Tianjin First Center Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02ch1zb66
+    accessed: '2026-09-05'
+- name: Tianjin No.1 Center Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02ch1zb66
+    accessed: '2026-09-05'
+english_name: Tianjin First Center Hospital

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-601a3506c0a803332c09e912a6ed6a6f
   ror: https://ror.org/052q26725
+aliases:
+- name: Affiliated Hospital of Shandong University of Traditional Chinese Medicine
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/052q26725
+    accessed: '2026-09-05'
+english_name: Affiliated Hospital of Shandong University of Traditional Chinese Medicine

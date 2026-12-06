@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-aca5253cc0a803331756b31326d171c1
   ror: https://ror.org/008x2am79
+aliases:
+- name: Chengdu Women's and Children's Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/008x2am79
+    accessed: '2026-09-05'
+english_name: Chengdu Women's and Children's Central Hospital

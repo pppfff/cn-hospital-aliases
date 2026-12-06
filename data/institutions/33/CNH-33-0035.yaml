@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-350cb36ac0a803331b0d46566a10ed40
   ror: https://ror.org/05psp9534
+aliases:
+- name: Hangzhou Cancer Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05psp9534
+    accessed: '2026-09-05'
+english_name: Hangzhou Cancer Hospital

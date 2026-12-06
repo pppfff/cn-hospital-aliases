@@ -27,3 +27,22 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
     accessed: '2026-09-05'
+- name: Jiangxi Cancer Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00v8g0168
+    accessed: '2026-09-05'
+- name: Jiangxi Provincial Cancer Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00v8g0168
+    accessed: '2026-09-05'
+- name: Second People's Hospital of Jiangxi Province
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00v8g0168
+    accessed: '2026-09-05'
+english_name: Jiangxi Cancer Hospital

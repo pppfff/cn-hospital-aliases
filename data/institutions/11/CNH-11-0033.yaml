@@ -22,14 +22,17 @@ aliases:
   evidence:
   - url: https://ncrcr.bch.com.cn/Doctors/Main/ExpertTeamIndex/1005
     accessed: '2026-09-04'
-  status: proposed
-  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation
 - name: 北平私立儿童医院
   kind: historical
   grade: A
-  valid_from: '1942'
   evidence:
   - url: https://ncrcr.bch.com.cn/Doctors/Main/ExpertTeamIndex/1005
     accessed: '2026-09-04'
-  status: proposed
-  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation
+  valid_from: '1942'
+- name: Beijing Children’s Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04skmn292
+    accessed: '2026-09-05'
+english_name: Beijing Children’s Hospital

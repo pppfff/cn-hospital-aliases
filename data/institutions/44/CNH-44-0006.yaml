@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-e9603a52c0a803337902959920aa3a8d
   ror: https://ror.org/02bnz8785
+aliases:
+- name: First Affiliated Hospital of Shantou University Medical College
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02bnz8785
+    accessed: '2026-09-05'
+english_name: First Affiliated Hospital of Shantou University Medical College

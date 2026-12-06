@@ -23,3 +23,28 @@ aliases:
   evidence:
   - url: https://www.fuwaihospital.org/Sites/Uploaded/File/2025/3/2022%E5%B9%B4%E5%A4%96%E7%A7%91%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf
     accessed: '2026-09-05'
+- name: 阜外医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 心血管试验同行高频简称
+- name: 北京阜外医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称（用于区分深圳/云南阜外）
+- name: Fuwai Hospital, Chinese Academy of Medical Sciences
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对英文官网后升A级
+- name: Fu Wai Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/0590dnz19
+    accessed: '2026-09-05'
+english_name: Fuwai Hospital, Chinese Academy of Medical Sciences

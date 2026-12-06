@@ -27,3 +27,16 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
     accessed: '2026-09-05'
+- name: Guangdong Provincial Hospital of Traditional Chinese Medicine
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01gb3y148
+    accessed: '2026-09-05'
+- name: Second Affiliated Hospital of Guangzhou University of Traditional Chinese Medicine
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01gb3y148
+    accessed: '2026-09-05'
+english_name: Guangdong Provincial Hospital of Traditional Chinese Medicine

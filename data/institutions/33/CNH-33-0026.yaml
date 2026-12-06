@@ -21,3 +21,15 @@ aliases:
   evidence:
   - url: https://sis.wmu.edu.cn/info/7979/32003.htm
     accessed: '2026-09-05'
+- name: 温医大附一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 温附一
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称

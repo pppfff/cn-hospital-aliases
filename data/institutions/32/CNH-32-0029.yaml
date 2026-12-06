@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-0760f716c0a8033319b4c71d741cd396
   ror: https://ror.org/001rahr89
+aliases:
+- name: Affiliated Hospital of Nantong University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/001rahr89
+    accessed: '2026-09-05'
+english_name: Affiliated Hospital of Nantong University

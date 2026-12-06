@@ -33,3 +33,16 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
     accessed: '2026-09-05'
+- name: 安徽省儿科医学研究所
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: Anhui Provincial Children's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04je70584
+    accessed: '2026-09-05'
+english_name: Anhui Provincial Children's Hospital

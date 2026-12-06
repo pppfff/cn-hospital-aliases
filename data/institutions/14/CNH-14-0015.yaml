@@ -27,3 +27,25 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
     accessed: '2026-09-05'
+- name: 山西医科大学第二医院互联网医院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'
+- name: Second Hospital of Shanxi Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03tn5kh37
+    accessed: '2026-09-05'
+- name: Shanxi Medical University Second Clinical Medical College
+  status: rejected
+  reason: 临床医学院名称，非医院别名
+- name: Shanxi Red Cross Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/03tn5kh37
+    accessed: '2026-09-05'
+english_name: Second Hospital of Shanxi Medical University

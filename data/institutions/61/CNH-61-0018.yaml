@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-f39d1486c0a8033356e66cced185f148
   ror: https://ror.org/004cdc714
+aliases:
+- name: Xian Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/004cdc714
+    accessed: '2026-09-05'
+english_name: Xian Central Hospital

@@ -22,3 +22,15 @@ aliases:
   evidence:
   - url: https://shmc.fudan.edu.cn/eng/2094/list.htm
     accessed: '2026-09-05'
+- name: Obstetrics and Gynecology Hospital of Fudan University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04rhdtb47
+    accessed: '2026-09-05'
+- name: Shanghai Red House Obstetrics and Gynecology Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04rhdtb47
+    accessed: '2026-09-05'

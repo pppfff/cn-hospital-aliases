@@ -14,3 +14,35 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-27288bcdc0a8033311523e0dfe55b3ff
   ror: https://ror.org/005pe1772
+aliases:
+- name: 中山六院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 胃肠肿瘤领域高频简称
+- name: The Sixth Affiliated Hospital of Sun Yat-sen University
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: Gastrointestinal and Anal Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/005pe1772
+    accessed: '2026-09-05'
+- name: Guangdong Gastrointestinal Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/005pe1772
+    accessed: '2026-09-05'
+- name: Zhongshan Six Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/005pe1772
+    accessed: '2026-09-05'
+english_name: The Sixth Affiliated Hospital of Sun Yat-sen University

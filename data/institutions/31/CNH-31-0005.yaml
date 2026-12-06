@@ -14,3 +14,29 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-ea2747e5c0a80333638fd0970d6d734c
   ror: https://ror.org/04dzvks42
+aliases:
+- name: 上海新华医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 新华医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Xinhua Hospital, Shanghai Jiao Tong University School of Medicine
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: XinHua Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04dzvks42
+    accessed: '2026-09-05'
+english_name: Xinhua Hospital, Shanghai Jiao Tong University School of Medicine

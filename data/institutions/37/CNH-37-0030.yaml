@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-0b707dd0c0a8033311cd017b78273291
   ror: https://ror.org/01xd2tj29
+aliases:
+- name: Weifang People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01xd2tj29
+    accessed: '2026-09-05'
+english_name: Weifang People's Hospital

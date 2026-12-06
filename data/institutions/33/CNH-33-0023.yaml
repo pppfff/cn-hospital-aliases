@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a19cdcf4c0a8033304a04100126047c3
   ror: https://ror.org/023e72x78
+aliases:
+- name: Lishui Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/023e72x78
+    accessed: '2026-09-05'
+english_name: Lishui Central Hospital

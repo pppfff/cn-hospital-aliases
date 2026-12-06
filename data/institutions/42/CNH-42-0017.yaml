@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-e5ebc653c0a8033335b7e92a86ccd03c
   ror: https://ror.org/00vx54857
+aliases:
+- name: Ezhou Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00vx54857
+    accessed: '2026-09-05'
+english_name: Ezhou Central Hospital

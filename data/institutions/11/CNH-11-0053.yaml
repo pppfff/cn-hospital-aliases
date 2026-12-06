@@ -14,3 +14,14 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-90e8bfbcc0a8033311829d2674af920d
   ror: https://ror.org/05rzcwg85
+aliases:
+- name: Peking University Sixth Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05rzcwg85
+    accessed: '2026-09-05'
+- name: School of Mental Health, Peking University
+  status: rejected
+  reason: 学院名称，非医院别名
+english_name: Peking University Sixth Hospital

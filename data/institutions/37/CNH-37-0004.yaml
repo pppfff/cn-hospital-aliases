@@ -21,3 +21,21 @@ aliases:
   evidence:
   - url: https://qiluhospital.com/show-313-17491-1.html
     accessed: '2026-09-05'
+- name: 齐鲁医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 山大齐鲁医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 山东医科大学附属医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2000年前曾用名，建议核对院史升A级

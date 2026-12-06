@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-207c0e3cc0a80333422f4492f05bd844
   ror: https://ror.org/00911j719
+aliases:
+- name: Tianjin Third Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00911j719
+    accessed: '2026-09-05'
+english_name: Tianjin Third Central Hospital

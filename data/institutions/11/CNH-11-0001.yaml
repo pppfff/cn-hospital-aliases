@@ -14,3 +14,35 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-cac245e9c0a80333661ce99773e9b741
   ror: https://ror.org/04etaja30
+aliases:
+- name: 北京佑安医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 肝病/感染领域高频简称
+- name: 佑安医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Beijing YouAn Hospital, Capital Medical University
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: Beijing YouAn Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04etaja30
+    accessed: '2026-09-05'
+- name: Youan Hospital of Beijing
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04etaja30
+    accessed: '2026-09-05'
+english_name: Beijing YouAn Hospital, Capital Medical University

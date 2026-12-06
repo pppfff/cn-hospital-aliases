@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-6ef3ba1fc0a803335a951950d4a738de
   ror: https://ror.org/047aw1y82
+aliases:
+- name: Second Affiliated Hospital of Anhui Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/047aw1y82
+    accessed: '2026-09-05'
+- name: Second Hospital of Anhui Medical University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/047aw1y82
+    accessed: '2026-09-05'
+english_name: Second Affiliated Hospital of Anhui Medical University

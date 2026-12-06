@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-464b547ac0a8033331338d0e08e74859
   ror: https://ror.org/01673gn35
+aliases:
+- name: Affiliated Hospital of North Sichuan Medical College
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01673gn35
+    accessed: '2026-09-05'
+english_name: Affiliated Hospital of North Sichuan Medical College

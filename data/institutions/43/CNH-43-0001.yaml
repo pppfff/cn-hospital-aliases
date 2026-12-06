@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-258dea77c0a80333428d8659643222f4
   ror: https://ror.org/01ffek432
+aliases:
+- name: First Affiliated Hospital of Hunan University of Traditional Chinese Medicine
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01ffek432
+    accessed: '2026-09-05'
+english_name: First Affiliated Hospital of Hunan University of Traditional Chinese Medicine

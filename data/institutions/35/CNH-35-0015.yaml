@@ -22,3 +22,9 @@ aliases:
   evidence:
   - url: https://fjmuxb.fjmu.edu.cn/fjykdxxb/site/menus/20211222105233001
     accessed: '2026-09-05'
+- name: Fujian Provincial Cancer Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/058ms9w43
+    accessed: '2026-09-05'

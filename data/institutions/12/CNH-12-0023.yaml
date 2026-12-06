@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-f3c097fec0a803334a989b63c800827f
   ror: https://ror.org/05r9v1368
+aliases:
+- name: TJCH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/05r9v1368
+    accessed: '2026-09-05'
+- name: Tianjin Chest Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05r9v1368
+    accessed: '2026-09-05'
+english_name: Tianjin Chest Hospital

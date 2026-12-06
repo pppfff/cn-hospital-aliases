@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-4b83d9e7c0a803334076ba9db495e4b9
   ror: https://ror.org/03vpa9q11
+aliases:
+- name: Weihai Municipal Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03vpa9q11
+    accessed: '2026-09-05'
+english_name: Weihai Municipal Hospital

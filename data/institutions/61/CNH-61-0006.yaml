@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-fd46491cc0a80333759c158741f29de4
   ror: https://ror.org/052f2mx26
+aliases:
+- name: Xi'an Chest Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/052f2mx26
+    accessed: '2026-09-05'
+english_name: Xi'an Chest Hospital

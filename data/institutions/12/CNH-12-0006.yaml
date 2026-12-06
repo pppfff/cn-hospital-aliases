@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-56aefbecc0a8033339b855884e059fac
   ror: https://ror.org/0247xav12
+aliases:
+- name: TEDA International Cardiovascular Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0247xav12
+    accessed: '2026-09-05'
+english_name: TEDA International Cardiovascular Hospital

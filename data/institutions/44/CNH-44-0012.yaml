@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a31d20a3c0a803333f0784da0389236b
   ror: https://ror.org/00fb35g87
+aliases:
+- name: Third Affiliated Hospital of Guangzhou Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00fb35g87
+    accessed: '2026-09-05'
+english_name: Third Affiliated Hospital of Guangzhou Medical University

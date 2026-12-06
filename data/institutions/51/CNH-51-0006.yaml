@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-d69f82dcc0a803334d7d817d180f6075
   ror: https://ror.org/05qz7n275
+aliases:
+- name: Dazhou Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05qz7n275
+    accessed: '2026-09-05'
+english_name: Dazhou Central Hospital

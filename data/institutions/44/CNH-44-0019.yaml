@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-3d0b67a2c0a8033370b2e48f7b5c9870
   ror: https://ror.org/00a98yf63
+aliases:
+- name: Second Affiliated Hospital of Guangzhou Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00a98yf63
+    accessed: '2026-09-05'
+english_name: Second Affiliated Hospital of Guangzhou Medical University

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-556fc35ac0a8033337b37344bce4537d
   ror: https://ror.org/00s528j33
+aliases:
+- name: Mianyang Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00s528j33
+    accessed: '2026-09-05'
+english_name: Mianyang Central Hospital

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-8411957ac0a803331e837ff978318cf4
   ror: https://ror.org/030sr2v21
+aliases:
+- name: Hainan General Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/030sr2v21
+    accessed: '2026-09-05'
+english_name: Hainan General Hospital

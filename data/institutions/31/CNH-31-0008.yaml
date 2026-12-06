@@ -22,3 +22,27 @@ aliases:
   evidence:
   - url: https://shmc.fudan.edu.cn/eng/2094/list.htm
     accessed: '2026-09-05'
+- name: 上海中山医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 复旦中山医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 中山医院
+  status: rejected
+  reason: 跨机构同名（沪/厦/大连中山），裸名不可解析
+- name: Chung Shan Memorial Hospital
+  status: rejected
+  reason: 名称指向中山纪念医院体系，非复旦中山医院通行英文名
+- name: Zhongshan Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/032x22645
+    accessed: '2026-09-05'

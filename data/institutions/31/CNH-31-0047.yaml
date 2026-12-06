@@ -21,3 +21,16 @@ aliases:
   evidence:
   - url: https://www.shsmu.edu.cn/qnxzforum/info/1294/1565.htm
     accessed: '2026-09-05'
+- name: SCMC
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/00cd9s024
+    accessed: '2026-09-05'
+- name: Shanghai Children's Medical Center
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00cd9s024
+    accessed: '2026-09-05'
+english_name: Shanghai Children's Medical Center

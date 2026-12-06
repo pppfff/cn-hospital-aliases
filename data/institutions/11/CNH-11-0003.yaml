@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-eadc8d77c0a8033363cbc4f3f4dcc4c9
   ror: https://ror.org/050nfgr37
+aliases:
+- name: Beijing Tsinghua Chang Gung Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/050nfgr37
+    accessed: '2026-09-05'
+english_name: Beijing Tsinghua Chang Gung Hospital

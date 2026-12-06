@@ -22,3 +22,15 @@ aliases:
   evidence:
   - url: https://shmc.fudan.edu.cn/eng/2094/list.htm
     accessed: '2026-09-05'
+- name: CHFU
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/05n13be63
+    accessed: '2026-09-05'
+- name: Fudan Children's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05n13be63
+    accessed: '2026-09-05'

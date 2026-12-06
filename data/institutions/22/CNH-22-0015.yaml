@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-3340923cc0a803335613d72a9247a1b9
   ror: https://ror.org/00vgek070
+aliases:
+- name: Jilin Province Tumor Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00vgek070
+    accessed: '2026-09-05'
+english_name: Jilin Province Tumor Hospital

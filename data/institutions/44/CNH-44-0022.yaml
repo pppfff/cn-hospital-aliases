@@ -14,3 +14,14 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-021e8132c0a8033359bc9e716a57d0a7
   ror: https://ror.org/030xn5j74
+aliases:
+- name: Southern Hospital of Integrated Traditional Chinese and Western Medicine
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/030xn5j74
+    accessed: '2026-09-05'
+- name: TCM-Intigrated Cancer Center of Southern Medical University
+  status: rejected
+  reason: 院内中心且拼写错误（Intigrated），非医院别名
+english_name: Southern Hospital of Integrated Traditional Chinese and Western Medicine

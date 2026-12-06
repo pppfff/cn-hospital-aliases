@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-6021cae6c0a803330526f86552ac3b0f
   ror: https://ror.org/01hs21r74
+aliases:
+- name: Anyang Tumor Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01hs21r74
+    accessed: '2026-09-05'
+english_name: Anyang Tumor Hospital

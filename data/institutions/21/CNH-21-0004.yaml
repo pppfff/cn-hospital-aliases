@@ -22,3 +22,18 @@ aliases:
   evidence:
   - url: https://yizhe.dmu.edu.cn/article/doi/10.12014/j.issn.1002-0772.2016.06a.17
     accessed: '2026-09-05'
+- name: 中国医大一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 医大一院
+  status: rejected
+  reason: 跨省通用简称，歧义不可控；同机构已收‘中国医大一院’
+- name: First Affiliated Hospital of China Medical University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04wjghj95
+    accessed: '2026-09-05'

@@ -21,3 +21,15 @@ aliases:
   evidence:
   - url: https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000940.html
     accessed: '2026-09-05'
+- name: 南京鼓楼医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 鼓楼医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称

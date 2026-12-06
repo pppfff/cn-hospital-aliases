@@ -14,3 +14,23 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-d164b26bc0a803335e5e81c86205b5be
   ror: https://ror.org/049zrh188
+aliases:
+- name: 上海六院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 上海交通大学医学院附属第六人民医院
+  kind: parallel_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: Shanghai Sixth People's Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Shanghai Sixth People's Hospital

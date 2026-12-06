@@ -14,3 +14,14 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-637b975dc0a803333264020224c4f75d
   ror: https://ror.org/009czp143
+aliases:
+- name: Shaanxi Provincial People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/009czp143
+    accessed: '2026-09-05'
+- name: Third Affiliated Hospital of Xi'an Jiaotong University
+  status: rejected
+  reason: 以他校附属序号作别名，易与西交大附属医院混淆
+english_name: Shaanxi Provincial People's Hospital

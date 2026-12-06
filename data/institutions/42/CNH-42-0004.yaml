@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-8262816fc0a80333674bf72767903a94
   ror: https://ror.org/04qs2sz84
+aliases:
+- name: Central Hospital of Wuhan
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04qs2sz84
+    accessed: '2026-09-05'
+english_name: Central Hospital of Wuhan

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-035af3a9c0a80333643874c85a536742
   ror: https://ror.org/03jckbw05
+aliases:
+- name: First Affiliated Hospital of Chengdu Medical College
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03jckbw05
+    accessed: '2026-09-05'
+english_name: First Affiliated Hospital of Chengdu Medical College

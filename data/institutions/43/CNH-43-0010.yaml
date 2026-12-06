@@ -27,3 +27,10 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
     accessed: '2026-09-05'
+- name: Hunan Provincial People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03wwr4r78
+    accessed: '2026-09-05'
+english_name: Hunan Provincial People's Hospital

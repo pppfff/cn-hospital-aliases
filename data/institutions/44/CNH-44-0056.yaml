@@ -22,3 +22,34 @@ aliases:
   evidence:
   - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
     accessed: '2026-09-05'
+- name: 中山二院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 孙逸仙纪念医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 中山大学附属第二医院
+  kind: parallel_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: Second Affiliated Hospital of Sun Yat-sen University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01px77p81
+    accessed: '2026-09-05'
+  note: 残缺名补全 University
+- name: Sun Yat-sen Memorial Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01px77p81
+    accessed: '2026-09-05'

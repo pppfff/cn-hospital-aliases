@@ -14,3 +14,20 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-7cd5f605c0a8033313b6b64d97e193fe
   ror: https://ror.org/04jyt7608
+aliases:
+- name: First People's Hospital Taizhou
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04jyt7608
+    accessed: '2026-09-05'
+- name: Hospital of Wenzhou Medical College Huangyan
+  status: rejected
+  reason: 冷僻历史英文名，误匹配风险高
+- name: Taizhou First People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04jyt7608
+    accessed: '2026-09-05'
+english_name: First People's Hospital Taizhou

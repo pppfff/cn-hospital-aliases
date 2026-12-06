@@ -40,3 +40,35 @@ aliases:
   evidence:
   - url: https://english.sysucc.org.cn/index.aspx
     accessed: '2026-09-05'
+- name: 中肿
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 肿瘤临床试验同行高频简称
+- name: 中山肿瘤
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 中山大学肿瘤医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 中山大学肿瘤防治中心越秀院区
+  kind: campus
+  grade: C
+  campus: 越秀院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述
+- name: 中山大学肿瘤防治中心黄埔院区
+  kind: campus
+  grade: C
+  campus: 黄埔院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述

@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-7d91501ec0a8033358a9ffad44d0f532
   ror: https://ror.org/02taaxx56
+aliases:
+- name: Maternal and Child Health Hospital of Sichuan Province
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02taaxx56
+    accessed: '2026-09-05'
+- name: Sichuan MCH
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02taaxx56
+    accessed: '2026-09-05'
+english_name: Maternal and Child Health Hospital of Sichuan Province

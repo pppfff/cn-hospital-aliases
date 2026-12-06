@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-22a5b04ac0a8033307695169cc0ae397
   ror: https://ror.org/0156rhd17
+aliases:
+- name: Second Affiliated Hospital & Yuying Children's Hospital of Wenzhou Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0156rhd17
+    accessed: '2026-09-05'
+english_name: Second Affiliated Hospital & Yuying Children's Hospital of Wenzhou Medical University

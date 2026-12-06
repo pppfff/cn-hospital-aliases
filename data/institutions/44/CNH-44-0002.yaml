@@ -14,3 +14,29 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-8c9677c6c0a80333732f874986787cb3
   ror: https://ror.org/01eq10738
+aliases:
+- name: 南方医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 第一军医大学南方医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2004年移交地方前曾用名
+- name: Nanfang Hospital, Southern Medical University
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: Nanfang Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01eq10738
+    accessed: '2026-09-05'
+english_name: Nanfang Hospital, Southern Medical University

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-8cc8acb7c0a803337d9c8f8bc4ae361c
   ror: https://ror.org/02rbkz523
+aliases:
+- name: Yancheng First People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02rbkz523
+    accessed: '2026-09-05'
+english_name: Yancheng First People's Hospital

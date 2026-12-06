@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-c96cb6cfc0a80333106c5822b7f9113e
   ror: https://ror.org/02qx1ae98
+aliases:
+- name: First Affiliated Hospital of Xinjiang Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02qx1ae98
+    accessed: '2026-09-05'
+english_name: First Affiliated Hospital of Xinjiang Medical University

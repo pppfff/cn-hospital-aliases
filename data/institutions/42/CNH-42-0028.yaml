@@ -13,3 +13,32 @@ filings:
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-0cfc6e5ac0a8033343a80c5f6f68ba6d
+aliases:
+- name: 武汉同济医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 华中同济医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 同济医院
+  status: rejected
+  reason: 跨机构同名（汉/沪同济），裸名不可解析
+- name: 同济医科大学附属同济医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2000年前曾用名，建议核对院史升A级
+- name: Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology

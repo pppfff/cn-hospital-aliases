@@ -22,3 +22,39 @@ aliases:
   evidence:
   - url: https://www.puh3.net.cn/english/
     accessed: '2026-09-05'
+- name: 北医三院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 北大三院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 北京医科大学第三医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2000年前曾用名
+- name: PUTH
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常见英文缩写
+- name: PKU 3rd People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04wwqze12
+    accessed: '2026-09-05'
+- name: Sanyuan Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04wwqze12
+    accessed: '2026-09-05'

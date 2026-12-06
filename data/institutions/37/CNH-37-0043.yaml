@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-38d4d4c9c0a8033370f802154de28e76
   ror: https://ror.org/03b867n98
+aliases:
+- name: Tengzhou Central People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03b867n98
+    accessed: '2026-09-05'
+english_name: Tengzhou Central People's Hospital

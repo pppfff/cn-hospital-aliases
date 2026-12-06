@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-aa5e801bc0a80333103950ba923572ae
   ror: https://ror.org/01czx1v82
+aliases:
+- name: Huzhou Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01czx1v82
+    accessed: '2026-09-05'
+english_name: Huzhou Central Hospital

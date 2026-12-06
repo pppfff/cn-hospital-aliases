@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-26c490e9c0a8033323c1e1fc3cc3cb1a
   ror: https://ror.org/01cny4f98
+aliases:
+- name: Zhangzhou Municipal Hospital of Fujian Province
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01cny4f98
+    accessed: '2026-09-05'
+english_name: Zhangzhou Municipal Hospital of Fujian Province

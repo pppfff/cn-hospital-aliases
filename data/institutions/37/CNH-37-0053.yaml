@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-d624272dc0a80333145e4fbaf6f26c0a
   ror: https://ror.org/052vn2478
+aliases:
+- name: Liaocheng People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/052vn2478
+    accessed: '2026-09-05'
+english_name: Liaocheng People's Hospital

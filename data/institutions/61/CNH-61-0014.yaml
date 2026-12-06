@@ -26,3 +26,22 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
     accessed: '2026-09-05'
+- name: 第四军医大学西京医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2017年更名空军军医大学前曾用名
+- name: 第四军医大学第一附属医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 曾用名
+- name: Xijing Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: CTG 常见英文名
+english_name: Xijing Hospital

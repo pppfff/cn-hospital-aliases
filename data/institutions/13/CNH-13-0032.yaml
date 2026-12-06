@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-44db4bffc0a8033313e33b5544492482
   ror: https://ror.org/01bgds823
+aliases:
+- name: Affiliated Hospital of Chengde Medical College
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01bgds823
+    accessed: '2026-09-05'
+english_name: Affiliated Hospital of Chengde Medical College

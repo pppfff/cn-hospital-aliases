@@ -27,3 +27,16 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
     accessed: '2026-09-05'
+- name: 黑龙江省医院互联网医院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'
+- name: Heilongjiang Provincial Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03qrkhd32
+    accessed: '2026-09-05'
+english_name: Heilongjiang Provincial Hospital

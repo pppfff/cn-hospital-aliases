@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-a15cc9cbc0a8033339bd35fd623e7255
   ror: https://ror.org/02nptez24
+aliases:
+- name: Pudong Medical Center
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02nptez24
+    accessed: '2026-09-05'
+- name: Shanghai Pudong Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02nptez24
+    accessed: '2026-09-05'
+english_name: Pudong Medical Center

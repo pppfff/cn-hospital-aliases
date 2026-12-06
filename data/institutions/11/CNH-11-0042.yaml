@@ -22,3 +22,15 @@ aliases:
   evidence:
   - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
     accessed: '2026-09-05'
+- name: 中日医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: CJFH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/037cjxp13
+    accessed: '2026-09-05'

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-443b6fddc0a803334e068a5722e251fc
   ror: https://ror.org/046q1bp69
+aliases:
+- name: Guizhou Provincial People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/046q1bp69
+    accessed: '2026-09-05'
+english_name: Guizhou Provincial People's Hospital

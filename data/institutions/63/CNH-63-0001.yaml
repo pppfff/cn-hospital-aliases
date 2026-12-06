@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-6ec7f323c0a8033357cd9d8a9faa7c45
   ror: https://ror.org/000j1tr86
+aliases:
+- name: QUAH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/000j1tr86
+    accessed: '2026-09-05'
+- name: Qinghai University Affiliated Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/000j1tr86
+    accessed: '2026-09-05'
+english_name: Qinghai University Affiliated Hospital

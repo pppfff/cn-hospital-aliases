@@ -47,5 +47,15 @@ aliases:
   evidence:
   - url: https://hmucancerhospital.hrbmu.edu.cn/yygk/yyjj.htm
     accessed: '2026-09-04'
-  status: proposed
-  note: Migrated from v0.4 seed_source_reviewed; pending re-confirmation
+- name: 哈尔滨医科大学第三临床医学院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+- name: Third Affiliated Hospital of Harbin Medical University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01f77gp95
+    accessed: '2026-09-05'

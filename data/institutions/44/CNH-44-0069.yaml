@@ -14,3 +14,13 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-8dd7b9b9c0a80333785f0d8e2e12854d
   ror: https://ror.org/0149pmh27
+aliases:
+- name: People's Hospital of Shantou University
+  status: rejected
+  reason: 机构张冠李戴：粤北人民医院在韶关，非汕头大学
+- name: Yue Bei People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/0149pmh27
+    accessed: '2026-09-05'

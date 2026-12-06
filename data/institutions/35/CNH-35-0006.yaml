@@ -21,3 +21,18 @@ aliases:
   evidence:
   - url: https://fjmuxb.fjmu.edu.cn/fjykdxxb/site/menus/20211222105233001
     accessed: '2026-09-05'
+- name: 福建协和医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 福建协和
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 协和医院
+  status: rejected
+  reason: 跨机构同名，裸名不可解析

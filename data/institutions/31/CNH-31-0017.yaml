@@ -22,3 +22,27 @@ aliases:
   evidence:
   - url: https://shmc.fudan.edu.cn/eng/2094/list.htm
     accessed: '2026-09-05'
+- name: 华山医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 上海华山医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 复旦华山医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Huashan Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05201qm87
+    accessed: '2026-09-05'

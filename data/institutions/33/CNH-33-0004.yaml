@@ -21,3 +21,31 @@ aliases:
   evidence:
   - url: https://wsjkw.zj.gov.cn/art/2023/1/9/art_1229123470_59019349.html
     accessed: '2026-09-06'
+- name: HuaMei Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01apc5d07
+    accessed: '2026-09-05'
+- name: Hwa Mei Hospital, University of Chinese Academy of Sciences
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01apc5d07
+    accessed: '2026-09-05'
+- name: HwaMei Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01apc5d07
+    accessed: '2026-09-05'
+- name: Ningbo No. 2 Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01apc5d07
+    accessed: '2026-09-05'
+- name: Ramada Hospital
+  status: rejected
+  reason: 冷僻历史英文名，误匹配风险高
+english_name: HuaMei Hospital

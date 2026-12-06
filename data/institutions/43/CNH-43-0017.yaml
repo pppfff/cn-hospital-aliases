@@ -21,3 +21,21 @@ aliases:
   evidence:
   - url: https://xysm.csu.edu.cn/EN/Hospitals.htm
     accessed: '2026-09-05'
+- name: 湘雅二院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 湘雅二医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 湖南医科大学附属第二医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2000年并入中南大学前曾用名，建议核对院史升A级

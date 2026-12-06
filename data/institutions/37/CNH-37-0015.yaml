@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-67686738c0a803330b2a06e4664d1d5f
   ror: https://ror.org/04n3h0p93
+aliases:
+- name: Central Hospital of Zibo
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04n3h0p93
+    accessed: '2026-09-05'
+english_name: Central Hospital of Zibo

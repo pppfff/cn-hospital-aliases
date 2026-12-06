@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-fc8093c0c0a80333634c8842c417afb5
   ror: https://ror.org/04vtzbx16
+aliases:
+- name: Qinghai Provincial Peoples Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04vtzbx16
+    accessed: '2026-09-05'
+english_name: Qinghai Provincial Peoples Hospital

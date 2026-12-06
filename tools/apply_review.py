@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -24,6 +25,9 @@ sys.path.insert(0, str(ROOT))
 from cn_hospital_aliases.normalize import normalize  # noqa: E402
 from cn_hospital_aliases.xlsx import read_xlsx  # noqa: E402
 from tools.migrate_v04 import dump_yaml  # noqa: E402
+
+_HAS_CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+_GRADE_RANK = {"A": 0, "B": 1, "C": 2}
 
 
 def _read_rows(path: Path) -> list[dict[str, str]]:
@@ -39,6 +43,13 @@ def _read_rows(path: Path) -> list[dict[str, str]]:
         ]
     with path.open(encoding="utf-8-sig") as fh:
         return [{k.strip(): (v or "").strip() for k, v in row.items()} for row in csv.DictReader(fh)]
+
+
+def _has_approved_english(aliases: list[dict]) -> bool:
+    return any(
+        al.get("status", "approved") == "approved" and al.get("kind") == "english"
+        for al in aliases
+    )
 
 
 def apply_review_file(
@@ -85,7 +96,11 @@ def apply_review_file(
             note = row.get("note", "").strip()
 
             if dec_up in {"N", "NO", "REJECT", "REJECTED"}:
-                entry = {"name": cand_name, "status": "rejected", "reason": note or f"Rejected by {reviewer} on {today}"}
+                entry = {
+                    "name": cand_name,
+                    "status": "rejected",
+                    "reason": note or f"Rejected by {reviewer} on {today}",
+                }
                 _upsert_alias(aliases, cand_name, entry)
                 counts["rejected"] += 1
                 modified = True
@@ -103,6 +118,14 @@ def apply_review_file(
                 counts["skipped"] += 1
                 continue
 
+            # Fix Latin-only entries that were tagged official_variant due to smart quotes
+            if kind == "official_variant" and not _HAS_CJK_RE.search(alias_name):
+                kind = "english_variant" if _has_approved_english(aliases) else "english"
+
+            # Enforce at most one approved kind='english' per institution
+            if kind == "english" and _has_approved_english(aliases):
+                kind = "english_variant"
+
             # Fall back to C if A/B lacks URL
             if grade in {"A", "B"} and not (ev_url.startswith("http://") or ev_url.startswith("https://")):
                 grade = "C"
@@ -115,7 +138,7 @@ def apply_review_file(
             if grade == "C":
                 entry["reviewed_by"] = reviewer
                 entry["reviewed_at"] = today
-            if note and not note.startswith("Migrated from"):
+            if note and not note.startswith("Migrated from") and not note.startswith("ROR 参考线索"):
                 entry["note"] = note
 
             _upsert_alias(aliases, cand_name, entry)
@@ -125,6 +148,13 @@ def apply_review_file(
             modified = True
 
         if modified and not dry_run:
+            # Ensure top-level english_name stays synced with primary approved english alias
+            primary_en = next(
+                (a["name"] for a in aliases if a.get("status", "approved") == "approved" and a.get("kind") == "english"),
+                "",
+            )
+            if primary_en:
+                rec["english_name"] = primary_en
             yaml_path.write_text(dump_yaml(rec), encoding="utf-8")
 
     return counts
@@ -135,7 +165,26 @@ def _upsert_alias(aliases: list[dict], orig_name: str, new_entry: dict) -> None:
     new_norm = normalize(new_entry["name"])
     for i, al in enumerate(aliases):
         al_n = normalize(al["name"])
-        if al_n == new_norm or (al_n == orig_norm and al.get("status") == "proposed"):
+        if al_n == orig_norm and al.get("status") == "proposed":
+            if new_entry.get("status", "approved") == "approved":
+                for field in ("valid_from", "valid_to"):
+                    if al.get(field) and not new_entry.get(field):
+                        new_entry[field] = al[field]
+            aliases[i] = new_entry
+            return
+        if al_n == new_norm:
+            # Do not overwrite a higher-grade approved alias with a lower-grade one
+            if al.get("status", "approved") == "approved" and new_entry.get("status", "approved") == "approved":
+                old_rank = _GRADE_RANK.get(al.get("grade", "C"), 9)
+                new_rank = _GRADE_RANK.get(new_entry.get("grade", "C"), 9)
+                if old_rank <= new_rank:
+                    # Merge any new evidence URLs onto existing approved entry
+                    old_ev = al.setdefault("evidence", [])
+                    old_urls = {e["url"] for e in old_ev}
+                    for ev in new_entry.get("evidence", []):
+                        if ev["url"] not in old_urls:
+                            old_ev.append(ev)
+                    return
             aliases[i] = new_entry
             return
     aliases.append(new_entry)

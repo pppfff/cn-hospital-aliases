@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-ab94acb3c0a80333370367d2fac85029
   ror: https://ror.org/03e207173
+aliases:
+- name: Hunan Children's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03e207173
+    accessed: '2026-09-05'
+english_name: Hunan Children's Hospital

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-efcef543c0a803333bac3cae8cf3a7ca
   ror: https://ror.org/05e8kbn88
+aliases:
+- name: Affiliated Hospital of Jining Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05e8kbn88
+    accessed: '2026-09-05'
+english_name: Affiliated Hospital of Jining Medical University

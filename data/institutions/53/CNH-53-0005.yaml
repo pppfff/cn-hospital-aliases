@@ -14,3 +14,17 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-71459876c0a803331478331a585293db
   ror: https://ror.org/0555qme52
+aliases:
+- name: Third People's Hospital of Yunnan Province
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0555qme52
+    accessed: '2026-09-05'
+- name: Yunnan Third People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/0555qme52
+    accessed: '2026-09-05'
+english_name: Third People's Hospital of Yunnan Province

@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-52101297c0a8033368e548da094d0bcc
   ror: https://ror.org/03mmka096
+aliases:
+- name: Qinghai Tibetan Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03mmka096
+    accessed: '2026-09-05'
+english_name: Qinghai Tibetan Hospital

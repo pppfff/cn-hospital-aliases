@@ -21,3 +21,15 @@ aliases:
   evidence:
   - url: https://xysm.csu.edu.cn/EN/Hospitals.htm
     accessed: '2026-09-05'
+- name: 湘雅三院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 湘雅三医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称

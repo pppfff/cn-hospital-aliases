@@ -14,3 +14,11 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-b2ba4b41c0a80333455f44fef81c53c1
   ror: https://ror.org/02zzfj172
+aliases:
+- name: Wuhan Asia Heart Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02zzfj172
+    accessed: '2026-09-05'
+english_name: Wuhan Asia Heart Hospital

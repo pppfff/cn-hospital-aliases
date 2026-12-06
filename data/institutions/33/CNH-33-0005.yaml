@@ -14,3 +14,19 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-14f98835c0a8033379ddb915cbbb848e
   ror: https://ror.org/04jmysw33
+aliases:
+- name: Charity Catholic Church hospital
+  status: rejected
+  reason: 冷僻历史英文名且大小写/表述不规范，误匹配风险高
+- name: Wenzhou City People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04jmysw33
+    accessed: '2026-09-05'
+- name: Wenzhou Third People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04jmysw33
+    accessed: '2026-09-05'

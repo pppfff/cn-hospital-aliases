@@ -14,3 +14,22 @@ filings:
 identifiers:
   legacy_v04: cnha-cfdi-f75fef0bc0a803337fd6ece95424d9e8
   ror: https://ror.org/00w5h0n54
+aliases:
+- name: Wenzhou Cancer Hospital
+  status: rejected
+  reason: 机构张冠李戴：温州市肿瘤医院为另一机构
+- name: Wenzhou Central Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00w5h0n54
+    accessed: '2026-09-05'
+- name: Wenzhou City Central Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00w5h0n54
+    accessed: '2026-09-05'
+- name: Wenzhou No.6 People's Hospital
+  status: rejected
+  reason: 与温州市中心医院对应关系未证实，疑为他院旧名
