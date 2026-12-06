@@ -1,0 +1,29 @@
+id: CNH-32-0155
+name: 淮安市淮安医院(淮安市肿瘤医院)
+province: 江苏省
+city: 淮安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000068
+  status: filed
+  cfdi_company_id: ED4299ACC0A8033334C60AC1439148D5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ed4299acc0a8033334c60ac1439148d5
+  ror: https://ror.org/04xmrga76
+aliases:
+- name: 淮安市肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'
+- name: 淮安市淮安医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'

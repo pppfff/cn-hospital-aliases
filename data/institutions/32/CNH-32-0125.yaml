@@ -1,0 +1,15 @@
+id: CNH-32-0125
+name: 溧阳市人民医院
+province: 江苏省
+city: 常州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000172
+  status: filed
+  cfdi_company_id: 4624F611C0A803337FF1403330C67888
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4624f611c0a803337ff1403330c67888

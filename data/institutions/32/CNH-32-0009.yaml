@@ -1,0 +1,15 @@
+id: CNH-32-0009
+name: 无锡市人民医院
+province: 江苏省
+city: 无锡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000394
+  status: filed
+  cfdi_company_id: FCCAD924C0A80333274B4F733F8FA362
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fccad924c0a80333274b4f733f8fa362

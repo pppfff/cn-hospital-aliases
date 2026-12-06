@@ -1,0 +1,15 @@
+id: CNH-36-0056
+name: 赣州市第三人民医院
+province: 江西省
+city: 赣州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000112
+  status: filed
+  cfdi_company_id: 47EB54FFC0A8033337E51BBE35F7DED1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-47eb54ffc0a8033337e51bbe35f7ded1

@@ -1,0 +1,28 @@
+id: CNH-35-0033
+name: 福州市第一总医院（福州市第一医院）
+province: 福建省
+city: 福州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000233
+  status: filed
+  cfdi_company_id: 87A31891C0A803336F3D40679BBC0F9E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-87a31891c0a803336f3d40679bbc0f9e
+aliases:
+- name: 福州市第一医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 福州市第一总医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

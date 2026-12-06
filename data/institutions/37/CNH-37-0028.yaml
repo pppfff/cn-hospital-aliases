@@ -1,0 +1,28 @@
+id: CNH-37-0028
+name: 潍坊市高新康复医院(潍坊高新技术产业开发区人民医院)
+province: 山东省
+city: 潍坊市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000523
+  status: filed
+  cfdi_company_id: F907ABFFC0A803335501FD0D8E02A67F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f907abffc0a803335501fd0d8e02a67f
+aliases:
+- name: 潍坊高新技术产业开发区人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'
+- name: 潍坊市高新康复医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'

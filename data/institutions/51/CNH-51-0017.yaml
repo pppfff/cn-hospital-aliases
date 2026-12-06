@@ -1,0 +1,36 @@
+id: CNH-51-0017
+name: 自贡市第一人民医院（自贡市传染病医院）
+province: 四川省
+city: 自贡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000358
+  status: filed
+  cfdi_company_id: 417DD7D5C0A803332053DDB03E929A9E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-417dd7d5c0a803332053ddb03e929a9e
+  ror: https://ror.org/04khs3e04
+aliases:
+- name: 自贡市传染病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 自贡市第一人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: Zigong First People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04khs3e04
+    accessed: '2026-09-05'
+english_name: Zigong First People's Hospital

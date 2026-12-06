@@ -1,0 +1,15 @@
+id: CNH-35-0036
+name: 宁德市医院
+province: 福建省
+city: 宁德市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000056
+  status: filed
+  cfdi_company_id: 6730B8E3C0A803333FB2AB9702053BA7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6730b8e3c0a803333fb2ab9702053ba7

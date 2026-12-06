@@ -1,0 +1,15 @@
+id: CNH-44-0148
+name: 江门市新会区中医院
+province: 广东省
+city: 江门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000077
+  status: filed
+  cfdi_company_id: FFE6D10EC0A8033349E4BE187A0B928E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ffe6d10ec0a8033349e4be187a0b928e

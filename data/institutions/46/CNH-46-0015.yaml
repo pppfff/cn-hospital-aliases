@@ -1,0 +1,15 @@
+id: CNH-46-0015
+name: 海南省第五人民医院
+province: 海南省
+city: 海口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000221
+  status: filed
+  cfdi_company_id: D9D110C1C0A803332725657174D6B387
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d9d110c1c0a803332725657174d6b387

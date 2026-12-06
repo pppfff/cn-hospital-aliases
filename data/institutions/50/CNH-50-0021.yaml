@@ -1,0 +1,15 @@
+id: CNH-50-0021
+name: 重庆医科大学附属儿童医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000469
+  status: filed
+  cfdi_company_id: 822BA78BC0A803335881D7E97CF532B0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-822ba78bc0a803335881d7e97cf532b0

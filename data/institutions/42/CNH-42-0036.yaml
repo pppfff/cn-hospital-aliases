@@ -1,0 +1,16 @@
+id: CNH-42-0036
+name: 武汉市第五医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000716
+  status: filed
+  cfdi_company_id: B6AA117EC0A8033334EF2EC8E5CAF185
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b6aa117ec0a8033334ef2ec8e5caf185
+  ror: https://ror.org/02hpna219

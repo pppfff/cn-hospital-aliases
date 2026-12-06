@@ -1,0 +1,28 @@
+id: CNH-44-0180
+name: 东莞市厚街医院（东莞市应急医院）
+province: 广东省
+city: 东莞市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000116
+  status: filed
+  cfdi_company_id: 5FD33426C0A803332911F4C1822A57DF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5fd33426c0a803332911f4c1822a57df
+aliases:
+- name: 东莞市应急医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'
+- name: 东莞市厚街医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'

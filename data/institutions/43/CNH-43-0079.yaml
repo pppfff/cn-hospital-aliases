@@ -1,0 +1,28 @@
+id: CNH-43-0079
+name: 株洲市三医院（株洲市脑科医院）
+province: 湖南省
+city: 株洲市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000010
+  status: filed
+  cfdi_company_id: 20FE4E3AC0A8033352C52D5E66CFA8E0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-20fe4e3ac0a8033352c52d5e66cfa8e0
+aliases:
+- name: 株洲市脑科医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 株洲市三医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

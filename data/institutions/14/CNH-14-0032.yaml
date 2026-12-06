@@ -1,0 +1,15 @@
+id: CNH-14-0032
+name: 高平市人民医院
+province: 山西省
+city: 高平市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000144
+  status: filed
+  cfdi_company_id: D514C8CBC0A803337DCDCECD48EC87C9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d514c8cbc0a803337dcdcecd48ec87c9

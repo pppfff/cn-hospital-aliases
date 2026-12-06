@@ -1,0 +1,15 @@
+id: CNH-51-0071
+name: 四川省第四人民医院药物临床试验机构
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000092
+  status: filed
+  cfdi_company_id: 59A1639DC0A803332623DAFA018F9333
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-59a1639dc0a803332623dafa018f9333

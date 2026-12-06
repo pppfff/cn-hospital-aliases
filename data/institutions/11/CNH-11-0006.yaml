@@ -1,0 +1,46 @@
+id: CNH-11-0006
+name: 中国人民解放军总医院第五医学中心
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000010
+  status: filed
+  cfdi_company_id: 935E0A0CC0A8033348C4ACE3714C39D3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-935e0a0cc0a8033348c4ace3714c39d3
+aliases:
+- name: 302医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 原解放军第302医院（现第五医学中心南院区），临床肝病/肿瘤常用简称
+- name: 307医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 原解放军第307医院（现第五医学中心北院区），血液/肿瘤常用简称
+- name: 解放军总医院第五医学中心
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 中国人民解放军第302医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2018年整合前曾用名
+- name: 中国人民解放军第307医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2018年整合前曾用名

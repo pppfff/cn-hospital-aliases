@@ -1,0 +1,28 @@
+id: CNH-51-0087
+name: 三台县人民医院(川北医学院附属三台医院)
+province: 四川省
+city: 绵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000178
+  status: filed
+  cfdi_company_id: F95C92B2C0A803336C455DFC1A6B4D72
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f95c92b2c0a803336c455dfc1a6b4d72
+aliases:
+- name: 川北医学院附属三台医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'
+- name: 三台县人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'

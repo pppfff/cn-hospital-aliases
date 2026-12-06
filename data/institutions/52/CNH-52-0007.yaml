@@ -1,0 +1,15 @@
+id: CNH-52-0007
+name: 贵州医科大学第二附属医院
+province: 贵州省
+city: 黔东南苗族侗族自治州
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000631
+  status: filed
+  cfdi_company_id: DFCF08EEC0A80333378D951BC2FE4007
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dfcf08eec0a80333378d951bc2fe4007

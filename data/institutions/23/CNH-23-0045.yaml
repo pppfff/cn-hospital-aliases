@@ -1,0 +1,15 @@
+id: CNH-23-0045
+name: 哈尔滨市第五医院
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000095
+  status: filed
+  cfdi_company_id: 8CC64A1CC0A8033363A04B89594F4830
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8cc64a1cc0a8033363a04b89594f4830

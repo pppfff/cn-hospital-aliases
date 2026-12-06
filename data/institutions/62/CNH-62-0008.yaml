@@ -1,0 +1,16 @@
+id: CNH-62-0008
+name: 甘肃省中医院
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000610
+  status: filed
+  cfdi_company_id: 17C9C043C0A803330FAF5FF5D6EA395B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-17c9c043c0a803330faf5ff5d6ea395b
+  ror: https://ror.org/03j8e1479

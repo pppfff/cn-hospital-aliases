@@ -1,0 +1,15 @@
+id: CNH-32-0107
+name: 镇江市中西医结合医院
+province: 江苏省
+city: 镇江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000215
+  status: filed
+  cfdi_company_id: C5CC5D32C0A803335409463AA57C8584
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c5cc5d32c0a803335409463aa57c8584

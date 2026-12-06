@@ -1,0 +1,15 @@
+id: CNH-36-0026
+name: 九江学院附属医院
+province: 江西省
+city: 九江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000856
+  status: filed
+  cfdi_company_id: 515DAFAFC0A8033366C26299BB8FFED7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-515dafafc0a8033366c26299bb8ffed7

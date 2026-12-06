@@ -1,0 +1,24 @@
+id: CNH-42-0023
+name: 武汉亚洲心脏病医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000350
+  status: filed
+  cfdi_company_id: B2BA4B41C0A80333455F44FEF81C53C1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b2ba4b41c0a80333455f44fef81c53c1
+  ror: https://ror.org/02zzfj172
+aliases:
+- name: Wuhan Asia Heart Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02zzfj172
+    accessed: '2026-09-05'
+english_name: Wuhan Asia Heart Hospital

@@ -1,0 +1,28 @@
+id: CNH-36-0053
+name: 万载县人民医院（宜春学院第一附属医院）
+province: 江西省
+city: 宜春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000237
+  status: filed
+  cfdi_company_id: 3197CD21C0A8033352DF17303E32F787
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3197cd21c0a8033352df17303e32f787
+aliases:
+- name: 宜春学院第一附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'
+- name: 万载县人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'

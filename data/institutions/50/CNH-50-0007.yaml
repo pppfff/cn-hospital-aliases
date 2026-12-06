@@ -1,0 +1,15 @@
+id: CNH-50-0007
+name: 重庆医科大学附属口腔医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000094
+  status: filed
+  cfdi_company_id: 022DF06FC0A8033317B33E6C341915B7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-022df06fc0a8033317b33e6c341915b7

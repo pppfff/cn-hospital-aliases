@@ -1,0 +1,15 @@
+id: CNH-33-0029
+name: 湖州市第三人民医院
+province: 浙江省
+city: 湖州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000364
+  status: filed
+  cfdi_company_id: 32860B9DC0A80333274AC9BA7AF2B6A2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-32860b9dc0a80333274ac9ba7af2b6a2

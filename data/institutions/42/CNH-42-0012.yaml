@@ -1,0 +1,15 @@
+id: CNH-42-0012
+name: 襄阳市中心医院
+province: 湖北省
+city: 襄阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000070
+  status: filed
+  cfdi_company_id: 7E65EA0BC0A803331AE52D09AF9B63DC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-7e65ea0bc0a803331ae52d09af9b63dc

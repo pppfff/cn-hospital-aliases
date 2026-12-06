@@ -1,0 +1,15 @@
+id: CNH-37-0113
+name: 青岛市黄岛区中医医院
+province: 山东省
+city: 青岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000105
+  status: filed
+  cfdi_company_id: CF6C6ED0C0A8033343E3A9B90D6ECD58
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cf6c6ed0c0a8033343e3a9b90d6ecd58

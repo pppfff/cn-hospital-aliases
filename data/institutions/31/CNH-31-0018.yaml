@@ -1,0 +1,23 @@
+id: CNH-31-0018
+name: 复旦大学附属眼耳鼻喉科医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000197
+  status: filed
+  cfdi_company_id: 3B82DF51C0A80333106DD738C8BD4964
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+english_name: Eye & ENT Hospital of Fudan University
+identifiers:
+  legacy_v04: cnha-cfdi-3b82df51c0a80333106dd738c8bd4964
+aliases:
+- name: Eye & ENT Hospital of Fudan University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://shmc.fudan.edu.cn/eng/2094/list.htm
+    accessed: '2026-09-05'

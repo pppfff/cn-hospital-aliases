@@ -1,0 +1,15 @@
+id: CNH-50-0013
+name: 重庆大学附属三峡医院、重庆三峡中心医院、重庆市三峡肿瘤防治研究所、重庆万州精神卫生中心、重庆大学附属三峡医院互联网医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000338
+  status: filed
+  cfdi_company_id: 42BC05B7C0A8033322BB60E6AECE0E36
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-42bc05b7c0a8033322bb60e6aece0e36

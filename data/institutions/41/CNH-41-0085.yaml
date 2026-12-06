@@ -1,0 +1,15 @@
+id: CNH-41-0085
+name: 新安县人民医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000132
+  status: filed
+  cfdi_company_id: 07DEE524C0A803334B18BA8EB8DA58A4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-07dee524c0a803334b18ba8eb8da58a4

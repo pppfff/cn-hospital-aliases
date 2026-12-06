@@ -1,0 +1,70 @@
+id: CNH-33-0027
+name: 浙江大学医学院附属第一医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000348
+  status: filed
+  cfdi_company_id: B409A9E9C0A803333B97A6234872ADF7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+english_name: The First Affiliated Hospital, Zhejiang University School of Medicine
+identifiers:
+  legacy_v04: cnha-cfdi-b409a9e9c0a803333b97a6234872adf7
+aliases:
+- name: The First Affiliated Hospital, Zhejiang University School of Medicine
+  kind: english
+  grade: A
+  evidence:
+  - url: https://person.zju.edu.cn/en/renhaoli
+    accessed: '2026-09-05'
+  - url: https://mse.zju.edu.cn/enmse/35303/list.htm
+    accessed: '2026-09-05'
+- name: 浙大一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 浙一
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 浙一医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 浙大一院庆春院区
+  kind: campus
+  grade: C
+  campus: 庆春院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述
+- name: 浙大一院之江院区
+  kind: campus
+  grade: C
+  campus: 之江院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述
+- name: 浙大一院总部一期
+  kind: campus
+  grade: C
+  campus: 总部一期（余杭）
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述
+- name: FAHZU
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常见英文缩写

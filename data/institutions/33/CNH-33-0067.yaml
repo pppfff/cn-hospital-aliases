@@ -1,0 +1,15 @@
+id: CNH-33-0067
+name: 宁波市中医院
+province: 浙江省
+city: 宁波市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000033
+  status: filed
+  cfdi_company_id: C0BF9FD0C0A803337A9D07C0DB2636EC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c0bf9fd0c0a803337a9d07c0db2636ec

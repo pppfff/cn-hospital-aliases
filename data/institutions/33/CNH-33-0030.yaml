@@ -1,0 +1,16 @@
+id: CNH-33-0030
+name: 温州医科大学附属眼视光医院
+province: 浙江省
+city: 温州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000406
+  status: filed
+  cfdi_company_id: 0E9EDB94C0A8033322217B6117BAE902
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0e9edb94c0a8033322217b6117bae902
+  ror: https://ror.org/000sxmx78

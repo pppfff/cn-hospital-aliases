@@ -1,0 +1,15 @@
+id: CNH-15-0022
+name: 包头市蒙医中医医院
+province: 内蒙古自治区
+city: 包头市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000229
+  status: filed
+  cfdi_company_id: 3D5B9A98C0A8033318E1F096929759F3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3d5b9a98c0a8033318e1f096929759f3

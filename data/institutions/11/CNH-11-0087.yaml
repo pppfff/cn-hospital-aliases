@@ -1,0 +1,15 @@
+id: CNH-11-0087
+name: 北京市疾病预防控制中心
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000035
+  status: filed
+  cfdi_company_id: C4C79802C0A803330582FFF85C6C3C32
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c4c79802c0a803330582fff85c6c3c32

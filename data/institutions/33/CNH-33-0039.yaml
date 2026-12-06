@@ -1,0 +1,24 @@
+id: CNH-33-0039
+name: 绍兴市人民医院
+province: 浙江省
+city: 绍兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000751
+  status: filed
+  cfdi_company_id: 12AE2E13C0A803333503D61B7562910D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-12ae2e13c0a803333503d61b7562910d
+  ror: https://ror.org/05v58y004
+aliases:
+- name: Shaoxing People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05v58y004
+    accessed: '2026-09-05'
+english_name: Shaoxing People's Hospital

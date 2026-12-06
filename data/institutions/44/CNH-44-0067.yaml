@@ -1,0 +1,15 @@
+id: CNH-44-0067
+name: 中国医学科学院肿瘤医院深圳医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000701
+  status: filed
+  cfdi_company_id: 36D34BDCC0A803334CD58A40F4DD7933
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-36d34bdcc0a803334cd58a40f4dd7933

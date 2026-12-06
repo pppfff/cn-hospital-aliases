@@ -1,0 +1,15 @@
+id: CNH-50-0038
+name: 重庆医科大学附属大学城医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000197
+  status: filed
+  cfdi_company_id: 09936381C0A803333AA291D5848572FE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-09936381c0a803333aa291d5848572fe

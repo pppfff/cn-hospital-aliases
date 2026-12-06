@@ -1,0 +1,28 @@
+id: CNH-37-0037
+name: 山东省第二人民医院（山东省耳鼻喉医院、山东省耳鼻喉研究所）
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000668
+  status: filed
+  cfdi_company_id: 31343EF5C0A8033378EEE0D9C7157D5A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-31343ef5c0a8033378eee0d9c7157d5a
+aliases:
+- name: 山东省耳鼻喉医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'
+- name: 山东省第二人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'

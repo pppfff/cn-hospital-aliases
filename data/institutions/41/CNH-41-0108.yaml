@@ -1,0 +1,15 @@
+id: CNH-41-0108
+name: 洛宁县人民医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000228
+  status: filed
+  cfdi_company_id: 9DC35ACBC0A803334F82C4C415A127E7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9dc35acbc0a803334f82c4c415a127e7

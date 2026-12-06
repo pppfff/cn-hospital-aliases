@@ -1,0 +1,30 @@
+id: CNH-35-0020
+name: 福州大学附属省立医院
+province: 福建省
+city: 福州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000902
+  status: filed
+  cfdi_company_id: 7D960A6CC0A803333C09AC6228E51753
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-7d960a6cc0a803333c09ac6228e51753
+  ror: https://ror.org/045wzwx52
+aliases:
+- name: 福建省立医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.fjsl.com.cn/
+    accessed: '2026-09-05'
+- name: Fujian Provincial Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/045wzwx52
+    accessed: '2026-09-05'
+english_name: Fujian Provincial Hospital

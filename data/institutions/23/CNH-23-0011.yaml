@@ -1,0 +1,28 @@
+id: CNH-23-0011
+name: 佳木斯市结核病医院（佳木斯市肿瘤医院）
+province: 黑龙江省
+city: 佳木斯市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000370
+  status: filed
+  cfdi_company_id: B7D964A6C0A803333DBEF1B5EE3FC2A0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b7d964a6c0a803333dbef1b5ee3fc2a0
+aliases:
+- name: 佳木斯市肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 佳木斯市结核病医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'

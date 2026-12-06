@@ -1,0 +1,15 @@
+id: CNH-32-0108
+name: 建湖县人民医院
+province: 江苏省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000226
+  status: filed
+  cfdi_company_id: DBDAC7E2C0A8033352B464BC8C877030
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dbdac7e2c0a8033352b464bc8c877030

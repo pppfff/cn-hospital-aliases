@@ -1,0 +1,15 @@
+id: CNH-46-0011
+name: 上海交通大学医学院附属瑞金医院海南医院
+province: 海南省
+city: 琼海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000167
+  status: filed
+  cfdi_company_id: CE4A02BCC0A80333682F2C928479D2BC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ce4a02bcc0a80333682f2c928479d2bc

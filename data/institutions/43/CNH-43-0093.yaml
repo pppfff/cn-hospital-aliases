@@ -1,0 +1,15 @@
+id: CNH-43-0093
+name: 临湘市人民医院
+province: 湖南省
+city: 临湘市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000067
+  status: filed
+  cfdi_company_id: D7434D27C0A80333192DFB2546222DCF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d7434d27c0a80333192dfb2546222dcf

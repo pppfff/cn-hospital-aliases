@@ -1,0 +1,15 @@
+id: CNH-45-0018
+name: 桂林市人民医院
+province: 广西壮族自治区
+city: 桂林市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000848
+  status: filed
+  cfdi_company_id: 19722FE3C0A803335C1FE9A5841BCB7A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-19722fe3c0a803335c1fe9a5841bcb7a

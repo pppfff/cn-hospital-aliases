@@ -1,0 +1,34 @@
+id: CNH-37-0079
+name: 淄博市妇幼保健院（淄博市第三人民医院、淄博市妇女儿童医院）
+province: 山东省
+city: 淄博市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000003
+  status: filed
+  cfdi_company_id: 25E37E4FC0A80333285612D4A3129BBB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-25e37e4fc0a80333285612d4a3129bbb
+aliases:
+- name: 淄博市第三人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'
+- name: 淄博市妇女儿童医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'
+- name: 淄博市妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'

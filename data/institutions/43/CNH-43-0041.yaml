@@ -1,0 +1,15 @@
+id: CNH-43-0041
+name: 永州市中心医院
+province: 湖南省
+city: 永州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000935
+  status: filed
+  cfdi_company_id: 067C9145C0A803337FD704ED3C430EF7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-067c9145c0a803337fd704ed3c430ef7

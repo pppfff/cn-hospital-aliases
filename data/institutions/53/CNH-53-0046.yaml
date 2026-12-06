@@ -1,0 +1,15 @@
+id: CNH-53-0046
+name: 蒙自市人民医院
+province: 云南省
+city: 红河哈尼族彝族自治州
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000261
+  status: filed
+  cfdi_company_id: 711E3B3BC0A803336C9780B99CF0E353
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-711e3b3bc0a803336c9780b99cf0e353

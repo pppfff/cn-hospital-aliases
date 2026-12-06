@@ -1,0 +1,15 @@
+id: CNH-21-0042
+name: 葫芦岛市中心医院
+province: 辽宁省
+city: 葫芦岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000184
+  status: filed
+  cfdi_company_id: 2157BA29C0A803336C59E07B67744AA2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-2157ba29c0a803336c59e07b67744aa2

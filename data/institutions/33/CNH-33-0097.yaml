@@ -1,0 +1,28 @@
+id: CNH-33-0097
+name: 象山县第一人民医院医疗健康集团(宁波市第四医院)
+province: 浙江省
+city: 宁波市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000140
+  status: filed
+  cfdi_company_id: C43ED645C0A8033338DA6321FA249E87
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c43ed645c0a8033338da6321fa249e87
+aliases:
+- name: 宁波市第四医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'
+- name: 象山县第一人民医院医疗健康集团
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-31-0038
+name: 上海市奉贤区中心医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000528
+  status: filed
+  cfdi_company_id: 0DF75244C0A803335BC7CA93EAD01FAD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0df75244c0a803335bc7ca93ead01fad

@@ -1,0 +1,15 @@
+id: CNH-14-0012
+name: 山西省中医院
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000404
+  status: filed
+  cfdi_company_id: FB1E3153C0A8033374A80E8290CDC305
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fb1e3153c0a8033374a80e8290cdc305

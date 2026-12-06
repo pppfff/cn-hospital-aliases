@@ -1,0 +1,15 @@
+id: CNH-46-0021
+name: 海南省老年病医院
+province: 海南省
+city: 海口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000182
+  status: filed
+  cfdi_company_id: 5A531356C0A8033360C50690D9933146
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5a531356c0a8033360c50690d9933146

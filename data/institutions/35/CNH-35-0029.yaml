@@ -1,0 +1,28 @@
+id: CNH-35-0029
+name: 厦门市儿童医院（复旦大学附属儿科医院厦门医院）
+province: 福建省
+city: 厦门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000287
+  status: filed
+  cfdi_company_id: E88AE334C0A8033326453EBAE240D355
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e88ae334c0a8033326453ebae240d355
+aliases:
+- name: 复旦大学附属儿科医院厦门医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'
+- name: 厦门市儿童医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'

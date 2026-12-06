@@ -1,0 +1,15 @@
+id: CNH-51-0092
+name: 巴中市中心医院
+province: 四川省
+city: 巴中市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000143
+  status: filed
+  cfdi_company_id: D15D323AC0A8033372CBFA05ECD09E9F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d15d323ac0a8033372cbfa05ecd09e9f

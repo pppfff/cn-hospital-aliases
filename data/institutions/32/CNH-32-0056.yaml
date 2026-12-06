@@ -1,0 +1,15 @@
+id: CNH-32-0056
+name: 南京医科大学第二附属医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000793
+  status: filed
+  cfdi_company_id: 030E3777C0A803332A22E1CF224A4335
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-030e3777c0a803332a22e1cf224a4335

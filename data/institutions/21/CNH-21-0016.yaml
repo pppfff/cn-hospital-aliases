@@ -1,0 +1,36 @@
+id: CNH-21-0016
+name: 大连理工大学附属中心医院（大连市中心医院）
+province: 辽宁省
+city: 大连市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000369
+  status: filed
+  cfdi_company_id: 41BCE0E2C0A8033315F29B2A61CEE434
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-41bce0e2c0a8033315f29b2a61cee434
+  ror: https://ror.org/01n6v0a11
+aliases:
+- name: 大连市中心医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 大连理工大学附属中心医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: Dalian Municipal Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01n6v0a11
+    accessed: '2026-09-05'
+english_name: Dalian Municipal Central Hospital

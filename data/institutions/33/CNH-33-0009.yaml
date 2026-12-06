@@ -1,0 +1,24 @@
+id: CNH-33-0009
+name: 温州医科大学附属第二医院
+province: 浙江省
+city: 温州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000051
+  status: filed
+  cfdi_company_id: 22A5B04AC0A8033307695169CC0AE397
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-22a5b04ac0a8033307695169cc0ae397
+  ror: https://ror.org/0156rhd17
+aliases:
+- name: Second Affiliated Hospital & Yuying Children's Hospital of Wenzhou Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0156rhd17
+    accessed: '2026-09-05'
+english_name: Second Affiliated Hospital & Yuying Children's Hospital of Wenzhou Medical University

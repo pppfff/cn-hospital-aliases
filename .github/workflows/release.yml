@@ -1,0 +1,121 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/institutions/**"
+      - "data/id_ledger.csv"
+      - "data/known_ambiguities.yaml"
+      - "src/**"
+      - "skills/**"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Optional explicit SemVer (e.g. 1.0.0); leave blank to auto-bump patch"
+        required: false
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  release:
+    if: "!startsWith(github.event.head_commit.message, 'chore(release):')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]" build
+
+      - name: Determine release version
+        id: ver
+        run: |
+          python - <<'EOF'
+          import os, re, subprocess
+          from pathlib import Path
+
+          init_file = Path("src/cn_hospital_aliases/__init__.py")
+          text = init_file.read_text(encoding="utf-8")
+          m = re.search(r'__version__\s*=\s*"(\d+\.\d+\.\d+)"', text)
+          if not m:
+              raise SystemExit("Cannot find __version__ in __init__.py")
+          current = m.group(1)
+          explicit = os.environ.get("INPUT_VERSION", "").strip()
+          tags = set(subprocess.check_output(["git", "tag", "--list", "v*"]).decode().splitlines())
+
+          if explicit:
+              target = explicit
+          elif f"v{current}" not in tags:
+              target = current
+          else:
+              major, minor, patch = map(int, current.split("."))
+              target = f"{major}.{minor}.{patch + 1}"
+
+          bumped = target != current
+          if bumped:
+              init_file.write_text(
+                  re.sub(r'__version__\s*=\s*"\d+\.\d+\.\d+"', f'__version__ = "{target}"', text, count=1),
+                  encoding="utf-8",
+              )
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"version={target}\n")
+              fh.write(f"bumped={'true' if bumped else 'false'}\n")
+          print(f"Release version: {target} (bumped={bumped})")
+          EOF
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+
+      - name: Validate and build all release artifacts
+        run: |
+          python tools/validate.py
+          python tools/build.py --version "${{ steps.ver.outputs.version }}" --release-dir dist/release
+          pytest -q
+          python -m build --outdir dist/pypi
+          cp dist/pypi/* dist/release/
+          python tools/package_skill.py --version "${{ steps.ver.outputs.version }}" --out-dir dist/release
+
+      - name: Generate release notes against previous release
+        run: |
+          PREV_TAG=$(git tag --list "v[0-9]*.[0-9]*.[0-9]*" --sort=-v:refname | grep -v "^v0\." | head -n 1 || true)
+          if [ -n "$PREV_TAG" ]; then
+            gh release download "$PREV_TAG" -p "cnh-data-*.json.gz" -O /tmp/prev-data.json.gz || true
+          fi
+          python tools/release_notes.py \
+            --old /tmp/prev-data.json.gz \
+            --new "dist/release/cnh-data-${{ steps.ver.outputs.version }}.json.gz" \
+            --out /tmp/release-notes.md
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit version bump and push tag
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "${{ steps.ver.outputs.bumped }}" = "true" ]; then
+            git add src/cn_hospital_aliases/__init__.py
+            git commit -m "chore(release): v${{ steps.ver.outputs.version }}"
+            git push origin main
+          fi
+          git tag -a "v${{ steps.ver.outputs.version }}" -m "Release v${{ steps.ver.outputs.version }}"
+          git push origin "v${{ steps.ver.outputs.version }}"
+
+      - name: Create GitHub Release
+        run: |
+          gh release create "v${{ steps.ver.outputs.version }}" \
+            --title "v${{ steps.ver.outputs.version }}" \
+            --notes-file /tmp/release-notes.md \
+            dist/release/*
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish to PyPI (Trusted Publishing)
+        if: vars.ENABLE_PYPI_PUBLISH == 'true'
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist/pypi
+          skip-existing: true

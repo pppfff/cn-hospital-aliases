@@ -1,0 +1,28 @@
+id: CNH-51-0051
+name: 眉山市人民医院（眉山市传染病医院）
+province: 四川省
+city: 眉山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000059
+  status: filed
+  cfdi_company_id: CAA78D6AC0A803333C35B92040F93FCC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-caa78d6ac0a803333c35b92040f93fcc
+aliases:
+- name: 眉山市传染病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'
+- name: 眉山市人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'

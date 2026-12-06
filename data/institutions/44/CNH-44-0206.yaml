@@ -1,0 +1,28 @@
+id: CNH-44-0206
+name: 佛山市南海区第四人民医院(佛山市南海区西樵人民医院)
+province: 广东省
+city: 佛山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000129
+  status: filed
+  cfdi_company_id: D0063D0FC0A803331874E34E0B892232
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d0063d0fc0a803331874e34e0b892232
+aliases:
+- name: 佛山市南海区西樵人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'
+- name: 佛山市南海区第四人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-34-0011
+name: 宣城市人民医院
+province: 安徽省
+city: 宣城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000770
+  status: filed
+  cfdi_company_id: F6FEB786C0A8033328592D0462726A4E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f6feb786c0a8033328592d0462726a4e

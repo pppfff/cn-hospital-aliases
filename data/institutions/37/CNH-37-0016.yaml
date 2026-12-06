@@ -1,0 +1,15 @@
+id: CNH-37-0016
+name: 临沂市肿瘤医院
+province: 山东省
+city: 临沂市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000196
+  status: filed
+  cfdi_company_id: 3F3A5A6DC0A8033312CF311C569D99A9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3f3a5a6dc0a8033312cf311c569d99a9

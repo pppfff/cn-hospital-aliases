@@ -1,0 +1,24 @@
+id: CNH-14-0014
+name: 山西省人民医院
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000526
+  status: filed
+  cfdi_company_id: 5A9B087BC0A803337E94E03983195ADC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5a9b087bc0a803337e94e03983195adc
+  ror: https://ror.org/057ckzt47
+aliases:
+- name: Shanxi Provincial People’s Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/057ckzt47
+    accessed: '2026-09-05'
+english_name: Shanxi Provincial People’s Hospital

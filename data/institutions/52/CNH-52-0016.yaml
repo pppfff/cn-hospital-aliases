@@ -1,0 +1,15 @@
+id: CNH-52-0016
+name: 浙江省人民医院毕节医院
+province: 贵州省
+city: 毕节市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000227
+  status: filed
+  cfdi_company_id: 83C58061C0A803335C7F6C1301FECC6F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-83c58061c0a803335c7f6c1301fecc6f

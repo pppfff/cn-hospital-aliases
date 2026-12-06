@@ -1,0 +1,34 @@
+id: CNH-44-0042
+name: 广东省妇幼保健院（广东省妇产医院、广东省儿童医院）
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000281
+  status: filed
+  cfdi_company_id: 1C85B7CCC0A803330AE4DA8CF4AA78F4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1c85b7ccc0a803330ae4da8cf4aa78f4
+aliases:
+- name: 广东省妇产医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'
+- name: 广东省儿童医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'
+- name: 广东省妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'

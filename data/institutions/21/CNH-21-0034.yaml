@@ -1,0 +1,15 @@
+id: CNH-21-0034
+name: 中国人民解放军北部战区空军医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000006
+  status: filed
+  cfdi_company_id: 099DCBB9C0A8033352AB940C92631C20
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-099dcbb9c0a8033352ab940c92631c20

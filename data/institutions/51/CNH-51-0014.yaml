@@ -1,0 +1,30 @@
+id: CNH-51-0014
+name: 四川省妇幼保健院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000278
+  status: filed
+  cfdi_company_id: 7D91501EC0A8033358A9FFAD44D0F532
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-7d91501ec0a8033358a9ffad44d0f532
+  ror: https://ror.org/02taaxx56
+aliases:
+- name: Maternal and Child Health Hospital of Sichuan Province
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02taaxx56
+    accessed: '2026-09-05'
+- name: Sichuan MCH
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02taaxx56
+    accessed: '2026-09-05'
+english_name: Maternal and Child Health Hospital of Sichuan Province

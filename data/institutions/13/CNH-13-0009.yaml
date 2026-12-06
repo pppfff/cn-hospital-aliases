@@ -1,0 +1,28 @@
+id: CNH-13-0009
+name: 邢台医学院第二附属医院（邢台市肿瘤医院）
+province: 河北省
+city: 邢台市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000119
+  status: filed
+  cfdi_company_id: 8780801EC0A8033352893E3B46CD2284
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8780801ec0a8033352893e3b46cd2284
+aliases:
+- name: 邢台市肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'
+- name: 邢台医学院第二附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'

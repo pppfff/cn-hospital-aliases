@@ -1,0 +1,15 @@
+id: CNH-32-0091
+name: 江苏盛泽医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000074
+  status: filed
+  cfdi_company_id: 8A2A265CC0A803337D9D9E3C862A3D53
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8a2a265cc0a803337d9d9e3c862a3d53

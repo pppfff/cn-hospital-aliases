@@ -1,0 +1,15 @@
+id: CNH-63-0006
+name: 青海省心脑血管病专科医院
+province: 青海省
+city: 西宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000150
+  status: filed
+  cfdi_company_id: 8D283495C0A803336EECBBEB8A7256C4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8d283495c0a803336eecbbeb8a7256c4

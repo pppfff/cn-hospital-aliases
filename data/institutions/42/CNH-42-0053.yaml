@@ -1,0 +1,16 @@
+id: CNH-42-0053
+name: 武汉市汉口医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000268
+  status: filed
+  cfdi_company_id: E9BEADDCC0A803334F331EB0128BEBA4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e9beaddcc0a803334f331eb0128beba4
+  ror: https://ror.org/02s7ck732

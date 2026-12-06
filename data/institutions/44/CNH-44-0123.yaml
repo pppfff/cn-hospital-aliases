@@ -1,0 +1,15 @@
+id: CNH-44-0123
+name: 中山陈星海中西医结合医院
+province: 广东省
+city: 中山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000043
+  status: filed
+  cfdi_company_id: 438DB6ECC0A803335EB4BB5750D91949
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-438db6ecc0a803335eb4bb5750d91949

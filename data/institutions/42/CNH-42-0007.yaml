@@ -1,0 +1,15 @@
+id: CNH-42-0007
+name: 武汉市肺科医院（武汉市结核病防治所）
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000077
+  status: filed
+  cfdi_company_id: DC031E4CC0A80333454FCECF2F18A4BA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dc031e4cc0a80333454fcecf2f18a4ba

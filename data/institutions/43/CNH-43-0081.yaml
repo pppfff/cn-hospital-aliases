@@ -1,0 +1,15 @@
+id: CNH-43-0081
+name: 常德市第四人民医院
+province: 湖南省
+city: 常德市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000052
+  status: filed
+  cfdi_company_id: 052330B2C0A803332A21BD2F3ABF8182
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-052330b2c0a803332a21bd2f3abf8182

@@ -1,0 +1,15 @@
+id: CNH-43-0063
+name: 永州市第三人民医院
+province: 湖南省
+city: 永州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000198
+  status: filed
+  cfdi_company_id: 90BCF523C0A8033356C1EF9DBE06740C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-90bcf523c0a8033356c1ef9dbe06740c

@@ -1,0 +1,15 @@
+id: CNH-33-0078
+name: 衢州市中医医院
+province: 浙江省
+city: 衢州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000121
+  status: filed
+  cfdi_company_id: 912B18FCC0A8033353DC809CD7206CC0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-912b18fcc0a8033353dc809cd7206cc0

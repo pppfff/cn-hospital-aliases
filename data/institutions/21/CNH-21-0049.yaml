@@ -1,0 +1,28 @@
+id: CNH-21-0049
+name: 大连市旅顺口区中医医院（大连蛇岛医院）
+province: 辽宁省
+city: 大连市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000107
+  status: filed
+  cfdi_company_id: C4400226C0A803334207B51A10DC7D56
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c4400226c0a803334207b51a10dc7d56
+aliases:
+- name: 大连蛇岛医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'
+- name: 大连市旅顺口区中医医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'

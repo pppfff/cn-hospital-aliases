@@ -1,0 +1,15 @@
+id: CNH-21-0039
+name: 丹东市第一医院
+province: 辽宁省
+city: 丹东市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000105
+  status: filed
+  cfdi_company_id: 28721124C0A80333496670DC8DFB278A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-28721124c0a80333496670dc8dfb278a

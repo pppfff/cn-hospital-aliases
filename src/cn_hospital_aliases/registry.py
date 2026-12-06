@@ -1,115 +1,322 @@
-"""Hospital registry loading and identity resolution."""
+"""In-memory hospital registry and inverted indexes (zero runtime dependencies)."""
 
 from __future__ import annotations
 
-from collections import defaultdict
-from difflib import SequenceMatcher
 import gzip
-from importlib import resources
 import json
+from collections import defaultdict
+from dataclasses import asdict, dataclass
+from importlib import resources
 from pathlib import Path
-from typing import Iterable
+from typing import Any
 
-from .models import Alias, Hospital, MatchResult
-from .normalizer import normalize_name
+from .normalize import normalize, normalize_city, province_code
 
-
-class NotFoundError(LookupError):
-    """Raised when no hospital candidate is found."""
+_GRADE_RANK = {"A": 0, "B": 1, "C": 2}
 
 
-class AmbiguousNameError(LookupError):
-    """Raised when a name resolves to more than one hospital."""
-
-    def __init__(self, query: str, matches: list[MatchResult]):
-        self.query = query
-        self.matches = matches
-        names = ", ".join(match.hospital.canonical_name for match in matches)
-        super().__init__(f"ambiguous hospital name {query!r}: {names}")
-
-
-class HospitalRegistry:
-    """An immutable in-memory index of hospital identities and aliases."""
-
-    def __init__(self, hospitals: Iterable[Hospital]):
-        self.hospitals = tuple(hospitals)
-        if not self.hospitals:
-            raise ValueError("registry must contain at least one hospital")
-
-        hospital_ids: set[str] = set()
-        index: dict[str, list[tuple[Hospital, Alias | None]]] = defaultdict(list)
-        for hospital in self.hospitals:
-            if hospital.hospital_id in hospital_ids:
-                raise ValueError(f"duplicate hospital_id: {hospital.hospital_id}")
-            hospital_ids.add(hospital.hospital_id)
-            index[normalize_name(hospital.canonical_name)].append((hospital, None))
-            for alias in hospital.aliases:
-                index[normalize_name(alias.name)].append((hospital, alias))
-        self._index = dict(index)
-        identifier_index = defaultdict(set)
-        self._by_id = {hospital.hospital_id: hospital for hospital in self.hospitals}
-        for hospital in self.hospitals:
-            identifier_index[("hospital_id", hospital.hospital_id)].add(hospital.hospital_id)
-            for identifier in hospital.identifiers:
-                identifier_index[(identifier["scheme"], identifier["value"])].add(hospital.hospital_id)
-        self._identifier_index = dict(identifier_index)
-
-    def resolve_identifier(self, scheme: str, value: str) -> tuple[Hospital, ...]:
-        """Look up an exact identifier without assuming all schemes are unique."""
-        return tuple(self._by_id[key] for key in sorted(self._identifier_index.get((scheme, value), ())))
+@dataclass(frozen=True, slots=True)
+class Evidence:
+    url: str
+    accessed: str
+    note: str = ""
 
     @classmethod
-    def load_default(cls) -> "HospitalRegistry":
-        """Use official filing identities and approved aliases by default."""
-        return cls.load_official()
-
-    @classmethod
-    def load_official(cls) -> "HospitalRegistry":
-        data_file = resources.files("cn_hospital_aliases.data").joinpath("official_site_aliases.jsonl.gz")
-        with data_file.open("rb") as binary_handle:
-            with gzip.open(binary_handle, "rt", encoding="utf-8") as handle:
-                return cls(_read_jsonl(handle))
-
-    @classmethod
-    def load_seed(cls) -> "HospitalRegistry":
-        """Load the original six-hospital examples, not the production registry."""
-        data_file = resources.files("cn_hospital_aliases.data").joinpath(
-            "hospitals.jsonl"
+    def from_dict(cls, data: dict[str, Any]) -> Evidence:
+        return cls(
+            url=data["url"],
+            accessed=data["accessed"],
+            note=data.get("note", ""),
         )
-        with data_file.open("r", encoding="utf-8") as handle:
-            return cls(_read_jsonl(handle))
+
+
+@dataclass(frozen=True, slots=True)
+class Filing:
+    type: str
+    number: str
+    status: str
+    cfdi_company_id: str
+    first_seen: str
+    last_seen: str
+    source_url: str = ""
 
     @classmethod
-    def load_trial_sites(cls) -> "HospitalRegistry":
-        """Load the generated ClinicalTrials.gov hospital-candidate snapshot."""
-
-        data_file = resources.files("cn_hospital_aliases.data").joinpath(
-            "clinical_trial_hospitals.jsonl.gz"
+    def from_dict(cls, data: dict[str, Any]) -> Filing:
+        return cls(
+            type=data["type"],
+            number=data["number"],
+            status=data["status"],
+            cfdi_company_id=data["cfdi_company_id"],
+            first_seen=data["first_seen"],
+            last_seen=data["last_seen"],
+            source_url=data.get("source_url", ""),
         )
-        with data_file.open("rb") as binary_handle:
-            with gzip.open(binary_handle, "rt", encoding="utf-8") as handle:
-                return cls(_read_jsonl(handle))
+
+
+@dataclass(frozen=True, slots=True)
+class Alias:
+    name: str
+    kind: str
+    grade: str
+    campus: str | None = None
+    valid_from: str | None = None
+    valid_to: str | None = None
+    evidence: tuple[Evidence, ...] = ()
+    reviewed_by: str | None = None
+    reviewed_at: str | None = None
+    note: str | None = None
 
     @classmethod
-    def load_master(cls) -> "HospitalRegistry":
-        """Load evidence-linked CFDI/ROR identities and unresolved trial groups."""
-        data_file = resources.files("cn_hospital_aliases.data").joinpath("hospital_master.jsonl.gz")
-        with data_file.open("rb") as binary_handle:
-            with gzip.open(binary_handle, "rt", encoding="utf-8") as handle:
-                return cls(_read_jsonl(handle))
+    def from_dict(cls, data: dict[str, Any]) -> Alias:
+        return cls(
+            name=data["name"],
+            kind=data["kind"],
+            grade=data["grade"],
+            campus=data.get("campus"),
+            valid_from=data.get("valid_from"),
+            valid_to=data.get("valid_to"),
+            evidence=tuple(Evidence.from_dict(e) for e in data.get("evidence", [])),
+            reviewed_by=data.get("reviewed_by"),
+            reviewed_at=data.get("reviewed_at"),
+            note=data.get("note"),
+        )
+
+
+@dataclass(frozen=True, slots=True)
+class RelatedInstitution:
+    id: str
+    relation: str
+    note: str = ""
 
     @classmethod
-    def load_all(cls) -> "HospitalRegistry":
-        """Load verified records plus registry-reported trial-site candidates."""
+    def from_dict(cls, data: dict[str, Any]) -> RelatedInstitution:
+        return cls(
+            id=data["id"],
+            relation=data["relation"],
+            note=data.get("note", ""),
+        )
 
-        verified = cls.load_seed()
-        trial_sites = cls.load_trial_sites()
-        return cls((*verified.hospitals, *trial_sites.hospitals))
+
+@dataclass(frozen=True, slots=True)
+class Institution:
+    id: str
+    name: str
+    province: str
+    city: str
+    status: str
+    filing_number: str
+    filing_status: str
+    english_name: str = ""
+    filings: tuple[Filing, ...] = ()
+    identifiers: dict[str, str] | None = None
+    aliases: tuple[Alias, ...] = ()
+    related: tuple[RelatedInstitution, ...] = ()
+
+    @property
+    def province_code(self) -> str:
+        return province_code(self.province)
+
+    @property
+    def normalized_city(self) -> str:
+        return normalize_city(self.city)
+
+    def summary_dict(self) -> dict[str, Any]:
+        return {
+            "id": self.id,
+            "name": self.name,
+            "province": self.province,
+            "city": self.city,
+            "status": self.status,
+            "filing_number": self.filing_number,
+            "filing_status": self.filing_status,
+            "english_name": self.english_name,
+        }
+
+    def detail_dict(self) -> dict[str, Any]:
+        return {
+            "id": self.id,
+            "name": self.name,
+            "province": self.province,
+            "city": self.city,
+            "status": self.status,
+            "filing_number": self.filing_number,
+            "filing_status": self.filing_status,
+            "english_name": self.english_name,
+            "filings": [asdict(f) for f in self.filings],
+            "identifiers": dict(self.identifiers or {}),
+            "aliases": [asdict(a) for a in self.aliases],
+            "related": [asdict(r) for r in self.related],
+        }
 
     @classmethod
-    def from_jsonl(cls, path: str | Path) -> "HospitalRegistry":
-        with Path(path).open("r", encoding="utf-8") as handle:
-            return cls(_read_jsonl(handle))
+    def from_dict(cls, data: dict[str, Any]) -> Institution:
+        filings = tuple(Filing.from_dict(f) for f in data.get("filings", []))
+        filing_number = data.get("filing_number") or (filings[0].number if filings else "")
+        filing_status = data.get("filing_status") or (filings[0].status if filings else "")
+        aliases = tuple(
+            Alias.from_dict(a)
+            for a in data.get("aliases", [])
+            if a.get("status", "approved") == "approved"
+        )
+        related = tuple(RelatedInstitution.from_dict(r) for r in data.get("related", []))
+        return cls(
+            id=data["id"],
+            name=data["name"],
+            province=data["province"],
+            city=data.get("city", ""),
+            status=data.get("status", "active"),
+            filing_number=filing_number,
+            filing_status=filing_status,
+            english_name=data.get("english_name", ""),
+            filings=filings,
+            identifiers=dict(data.get("identifiers", {})),
+            aliases=aliases,
+            related=related,
+        )
+
+
+@dataclass(frozen=True, slots=True)
+class _IndexEntry:
+    norm_name: str
+    display_name: str
+    institution: Institution
+    alias: Alias | None  # None means canonical name
+
+
+def _bigrams(text: str) -> set[str]:
+    if len(text) < 2:
+        return {text} if text else set()
+    return {text[i : i + 2] for i in range(len(text) - 1)}
+
+
+class Registry:
+    """In-memory registry for exact resolution, fuzzy suggestion, and autocomplete."""
+
+    def __init__(
+        self,
+        institutions: list[Institution],
+        *,
+        version: str = "1.0.0",
+        built_at: str = "",
+        cfdi_snapshot_date: str = "",
+        stats: dict[str, Any] | None = None,
+    ) -> None:
+        self.institutions: tuple[Institution, ...] = tuple(institutions)
+        self.version = version
+        self.built_at = built_at
+        self.cfdi_snapshot_date = cfdi_snapshot_date
+        self.by_id: dict[str, Institution] = {}
+        self.by_identifier: dict[tuple[str, str], list[Institution]] = defaultdict(list)
+        self._exact_index: dict[str, list[_IndexEntry]] = defaultdict(list)
+        self._entries: list[_IndexEntry] = []
+        self._bigram_index: dict[str, list[int]] = defaultdict(list)
+
+        grade_counts = {"A": 0, "B": 0, "C": 0}
+        kind_counts: dict[str, int] = defaultdict(int)
+        alias_total = 0
+
+        for inst in self.institutions:
+            self.by_id[inst.id] = inst
+            if inst.filing_number:
+                self.by_identifier[("filing_number", inst.filing_number)].append(inst)
+            for f in inst.filings:
+                self.by_identifier[("cfdi_company_id", f.cfdi_company_id)].append(inst)
+                if f.number != inst.filing_number:
+                    self.by_identifier[("filing_number", f.number)].append(inst)
+            for scheme, val in (inst.identifiers or {}).items():
+                if val:
+                    self.by_identifier[(scheme, val)].append(inst)
+
+            # Index canonical name
+            self._add_entry(normalize(inst.name), inst.name, inst, None)
+
+            # Index approved aliases
+            for al in inst.aliases:
+                alias_total += 1
+                if al.grade in grade_counts:
+                    grade_counts[al.grade] += 1
+                kind_counts[al.kind] += 1
+                self._add_entry(normalize(al.name), al.name, inst, al)
+
+        self.stats = stats or {
+            "institutions": len(self.institutions),
+            "approved_aliases": alias_total,
+            "grades": grade_counts,
+            "kinds": dict(sorted(kind_counts.items())),
+        }
+
+    def _add_entry(
+        self,
+        norm_name: str,
+        display_name: str,
+        inst: Institution,
+        alias: Alias | None,
+    ) -> None:
+        if not norm_name:
+            return
+        entry = _IndexEntry(norm_name, display_name, inst, alias)
+        idx = len(self._entries)
+        self._entries.append(entry)
+        self._exact_index[norm_name].append(entry)
+        for bg in _bigrams(norm_name):
+            self._bigram_index[bg].append(idx)
+
+    @classmethod
+    def from_dict(cls, bundle: dict[str, Any]) -> Registry:
+        institutions = [Institution.from_dict(item) for item in bundle.get("institutions", [])]
+        return cls(
+            institutions,
+            version=bundle.get("version", "1.0.0"),
+            built_at=bundle.get("built_at", ""),
+            cfdi_snapshot_date=bundle.get("cfdi_snapshot_date", ""),
+            stats=bundle.get("stats"),
+        )
+
+    @classmethod
+    def from_file(cls, path: str | Path) -> Registry:
+        file_path = Path(path)
+        if file_path.suffix == ".gz":
+            with gzip.open(file_path, "rt", encoding="utf-8") as fh:
+                bundle = json.load(fh)
+        else:
+            bundle = json.loads(file_path.read_text(encoding="utf-8"))
+        return cls.from_dict(bundle)
+
+    @classmethod
+    def load_default(cls) -> Registry:
+        data_file = resources.files("cn_hospital_aliases.data").joinpath("cnh-data.json.gz")
+        with data_file.open("rb") as raw:
+            with gzip.open(raw, "rt", encoding="utf-8") as fh:
+                bundle = json.load(fh)
+        return cls.from_dict(bundle)
+
+    def get(self, institution_id: str) -> Institution | None:
+        return self.by_id.get(institution_id)
+
+    def lookup_identifier(self, scheme: str, value: str) -> tuple[Institution, ...]:
+        return tuple(self.by_identifier.get((scheme, value), ()))
+
+    def list_institutions(
+        self,
+        *,
+        province: str | None = None,
+        city: str | None = None,
+        status: str | None = None,
+        offset: int = 0,
+        limit: int = 50,
+    ) -> tuple[list[Institution], int]:
+        pcode = province_code(province) if province else ""
+        ncity = normalize_city(city) if city else ""
+        filtered: list[Institution] = []
+        for inst in self.institutions:
+            if province and (not pcode or inst.province_code != pcode):
+                continue
+            if city and (not ncity or inst.normalized_city != ncity):
+                continue
+            if status and inst.status != status:
+                continue
+            filtered.append(inst)
+        return filtered[offset : offset + limit], len(filtered)
 
     def resolve(
         self,
@@ -117,114 +324,35 @@ class HospitalRegistry:
         *,
         province: str | None = None,
         city: str | None = None,
-        fuzzy: bool = False,
-        min_score: float = 0.78,
         limit: int = 5,
-    ) -> list[MatchResult]:
-        """Resolve a name, returning all exact matches or ranked fuzzy candidates."""
+        min_score: float = 0.50,
+    ) -> Any:
+        from .resolve import resolve_name
 
-        if not 0.0 <= min_score <= 1.0:
-            raise ValueError("min_score must be between 0 and 1")
-        if limit < 1:
-            raise ValueError("limit must be at least 1")
-        query_key = normalize_name(query)
-        if not query_key:
-            return []
-
-        exact = self._exact_matches(query_key, province=province, city=city)
-        if exact or not fuzzy:
-            # Truncating exact matches can turn an ambiguous name into a false
-            # unique match in get_one() or batch resolution.
-            return exact
-
-        best_by_hospital: dict[str, MatchResult] = {}
-        for candidate_key, entries in self._index.items():
-            score = SequenceMatcher(None, query_key, candidate_key).ratio()
-            if score < min_score:
-                continue
-            for hospital, alias in entries:
-                if not _location_matches(hospital, province=province, city=city):
-                    continue
-                result = MatchResult(
-                    hospital=hospital,
-                    matched_name=alias.name if alias else hospital.canonical_name,
-                    match_type="fuzzy",
-                    alias_kind=alias.kind if alias else "canonical",
-                    score=score,
-                )
-                current = best_by_hospital.get(hospital.hospital_id)
-                if current is None or result.score > current.score:
-                    best_by_hospital[hospital.hospital_id] = result
-
-        ranked = sorted(
-            best_by_hospital.values(),
-            key=lambda item: (-item.score, item.hospital.canonical_name),
-        )
-        return ranked[:limit]
-
-    def get_one(self, query: str, **kwargs: object) -> MatchResult:
-        """Return exactly one result or raise a typed lookup error."""
-
-        if kwargs.get("fuzzy"):
-            kwargs["limit"] = max(2, int(kwargs.get("limit", 5)))
-        matches = self.resolve(query, **kwargs)
-        if not matches:
-            raise NotFoundError(f"hospital name not found: {query!r}")
-        if len(matches) > 1:
-            raise AmbiguousNameError(query, matches)
-        return matches[0]
-
-    def alias_collisions(self) -> dict[str, tuple[str, ...]]:
-        """Return normalized names that point to multiple hospital identities."""
-
-        collisions: dict[str, tuple[str, ...]] = {}
-        for key, entries in self._index.items():
-            hospital_ids = tuple(sorted({entry[0].hospital_id for entry in entries}))
-            if len(hospital_ids) > 1:
-                collisions[key] = hospital_ids
-        return collisions
-
-    def _exact_matches(
-        self, query_key: str, *, province: str | None, city: str | None
-    ) -> list[MatchResult]:
-        best_by_hospital: dict[str, MatchResult] = {}
-        for hospital, alias in self._index.get(query_key, []):
-            if not _location_matches(hospital, province=province, city=city):
-                continue
-            result = MatchResult(
-                hospital=hospital,
-                matched_name=alias.name if alias else hospital.canonical_name,
-                match_type="canonical" if alias is None else "alias",
-                alias_kind="canonical" if alias is None else alias.kind,
-                score=1.0,
-            )
-            current = best_by_hospital.get(hospital.hospital_id)
-            if current is None or result.match_type == "canonical":
-                best_by_hospital[hospital.hospital_id] = result
-        return sorted(
-            best_by_hospital.values(), key=lambda item: item.hospital.canonical_name
+        return resolve_name(
+            self,
+            query,
+            province=province,
+            city=city,
+            limit=limit,
+            min_score=min_score,
         )
 
+    def suggest(
+        self,
+        query: str,
+        *,
+        province: str | None = None,
+        limit: int = 8,
+    ) -> list[dict[str, Any]]:
+        from .resolve import suggest_names
 
-def _read_jsonl(handle: Iterable[str]) -> list[Hospital]:
-    hospitals: list[Hospital] = []
-    for line_number, line in enumerate(handle, start=1):
-        stripped = line.strip()
-        if not stripped or stripped.startswith("#"):
-            continue
-        try:
-            value = json.loads(stripped)
-            hospitals.append(Hospital.from_dict(value))
-        except (KeyError, TypeError, json.JSONDecodeError) as exc:
-            raise ValueError(f"invalid hospital JSONL at line {line_number}: {exc}") from exc
-    return hospitals
+        return suggest_names(self, query, province=province, limit=limit)
 
-
-def _location_matches(
-    hospital: Hospital, *, province: str | None, city: str | None
-) -> bool:
-    if province and normalize_name(province) not in {normalize_name(value) for value in (hospital.province, *hospital.province_aliases)}:
-        return False
-    if city and normalize_name(city) not in {normalize_name(value) for value in (hospital.city, *hospital.city_aliases)}:
-        return False
-    return True
+    def info(self) -> dict[str, Any]:
+        return {
+            "version": self.version,
+            "built_at": self.built_at,
+            "cfdi_snapshot_date": self.cfdi_snapshot_date,
+            "stats": self.stats,
+        }

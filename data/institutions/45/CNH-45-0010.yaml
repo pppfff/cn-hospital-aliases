@@ -1,0 +1,15 @@
+id: CNH-45-0010
+name: 玉林市第一人民医院
+province: 广西壮族自治区
+city: 玉林市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000606
+  status: filed
+  cfdi_company_id: D35127E7C0A803337F0E333096A038FD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d35127e7c0a803337f0e333096a038fd

@@ -1,0 +1,15 @@
+id: CNH-64-0004
+name: 宁夏回族自治区第五人民医院
+province: 宁夏回族自治区
+city: 石嘴山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000001
+  status: filed
+  cfdi_company_id: 282CBBD4C0A8033327D5956D0F8E5A4E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-282cbbd4c0a8033327d5956d0f8e5a4e

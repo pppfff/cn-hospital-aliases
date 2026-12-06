@@ -1,0 +1,15 @@
+id: CNH-31-0056
+name: 上海市第四人民医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000845
+  status: filed
+  cfdi_company_id: 1CB05DE4C0A803331F57DDA558813370
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1cb05de4c0a803331f57dda558813370

@@ -1,0 +1,15 @@
+id: CNH-65-0026
+name: 巴音郭楞蒙古自治州人民医院
+province: 新疆维吾尔自治区
+city: 库尔勒市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000165
+  status: filed
+  cfdi_company_id: AD22A7E5C0A8033328D575BBE8DC55F3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ad22a7e5c0a8033328d575bbe8dc55f3

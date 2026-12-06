@@ -1,0 +1,15 @@
+id: CNH-34-0041
+name: 安庆一一六医院
+province: 安徽省
+city: 安庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000158
+  status: filed
+  cfdi_company_id: 61D23372C0A8033302C107D5D789C2C5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-61d23372c0a8033302c107d5d789c2c5

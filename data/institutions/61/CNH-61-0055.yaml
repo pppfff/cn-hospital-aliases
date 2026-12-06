@@ -1,0 +1,15 @@
+id: CNH-61-0055
+name: 商洛市中心医院
+province: 陕西省
+city: 商洛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000119
+  status: filed
+  cfdi_company_id: D489F971C0A8033378D3244B216AA85E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d489f971c0a8033378d3244b216aa85e

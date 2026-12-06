@@ -1,0 +1,15 @@
+id: CNH-34-0033
+name: 安徽省宿州市立医院
+province: 安徽省
+city: 宿州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000064
+  status: filed
+  cfdi_company_id: B1465049C0A803333BC1A92C34B9F82B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b1465049c0a803333bc1a92c34b9f82b

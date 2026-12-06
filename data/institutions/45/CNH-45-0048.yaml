@@ -1,0 +1,15 @@
+id: CNH-45-0048
+name: 玉林市妇幼保健院
+province: 广西壮族自治区
+city: 玉林市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000131
+  status: filed
+  cfdi_company_id: F7EA5C59C0A8033343CF7178820373E9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f7ea5c59c0a8033343cf7178820373e9

@@ -1,0 +1,24 @@
+id: CNH-41-0017
+name: 河南省胸科医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000223
+  status: filed
+  cfdi_company_id: 0DB8A76BC0A8033343B0ED0176DF3D0F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0db8a76bc0a8033343b0ed0176df3d0f
+  ror: https://ror.org/04d3sf574
+aliases:
+- name: Henan Provincial Chest Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04d3sf574
+    accessed: '2026-09-05'
+english_name: Henan Provincial Chest Hospital

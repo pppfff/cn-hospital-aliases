@@ -1,0 +1,15 @@
+id: CNH-37-0111
+name: 滨州市中医医院
+province: 山东省
+city: 滨州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000051
+  status: filed
+  cfdi_company_id: 96F38DC7C0A803334E96193736FABAC7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-96f38dc7c0a803334e96193736fabac7

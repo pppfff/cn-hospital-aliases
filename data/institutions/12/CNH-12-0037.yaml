@@ -1,0 +1,16 @@
+id: CNH-12-0037
+name: 天津市口腔医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000134
+  status: filed
+  cfdi_company_id: BFA4823DC0A80333039F7CB1AE92FFDD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bfa4823dc0a80333039f7cb1ae92ffdd
+  ror: https://ror.org/047rxfg53

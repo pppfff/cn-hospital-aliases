@@ -1,0 +1,15 @@
+id: CNH-23-0027
+name: 黑龙江省传染病防治院（黑龙江省第四医院、黑龙江省结核病防治院）
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000241
+  status: filed
+  cfdi_company_id: B8EA5571C0A80333422DA2B142ABBAAA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b8ea5571c0a80333422da2b142abbaaa

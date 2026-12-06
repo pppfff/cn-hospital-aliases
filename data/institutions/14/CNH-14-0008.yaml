@@ -1,0 +1,28 @@
+id: CNH-14-0008
+name: 太原市第四人民医院（太原市结核病医院）
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000071
+  status: filed
+  cfdi_company_id: 02431FBEC0A8033378D62A922815684B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-02431fbec0a8033378d62a922815684b
+aliases:
+- name: 太原市结核病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'
+- name: 太原市第四人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-22-0004
+name: 长春肿瘤医院
+province: 吉林省
+city: 长春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000064
+  status: filed
+  cfdi_company_id: 02025899C0A8033333FD920D992C9CD2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-02025899c0a8033333fd920d992c9cd2

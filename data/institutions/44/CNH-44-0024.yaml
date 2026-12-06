@@ -1,0 +1,15 @@
+id: CNH-44-0024
+name: 东莞康华医院
+province: 广东省
+city: 东莞市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000136
+  status: filed
+  cfdi_company_id: 13B68B1AC0A80333016029ACA62197F8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-13b68b1ac0a80333016029aca62197f8

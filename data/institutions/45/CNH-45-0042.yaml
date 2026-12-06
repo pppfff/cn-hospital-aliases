@@ -1,0 +1,15 @@
+id: CNH-45-0042
+name: 崇左市人民医院
+province: 广西壮族自治区
+city: 崇左市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000214
+  status: filed
+  cfdi_company_id: 15FC9E59C0A80333210D54086F49C889
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-15fc9e59c0a80333210d54086f49c889

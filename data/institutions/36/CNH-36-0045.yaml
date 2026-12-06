@@ -1,0 +1,15 @@
+id: CNH-36-0045
+name: 景德镇市第三人民医院
+province: 江西省
+city: 景德镇市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000029
+  status: filed
+  cfdi_company_id: EE550787C0A803334D1BCB07FEAF15C6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ee550787c0a803334d1bcb07feaf15c6

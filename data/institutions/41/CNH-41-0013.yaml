@@ -1,0 +1,15 @@
+id: CNH-41-0013
+name: 新郑华信民生医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000166
+  status: filed
+  cfdi_company_id: 99020697C0A80333304D0CE80C688CFA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-99020697c0a80333304d0ce80c688cfa

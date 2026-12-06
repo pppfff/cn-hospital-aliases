@@ -1,0 +1,15 @@
+id: CNH-53-0002
+name: 云南省疾病预防控制中心（云南省预防医学科学院）
+province: 云南省
+city: 昆明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000132
+  status: filed
+  cfdi_company_id: 3F736EF9C0A8033333F3E7673A11486A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3f736ef9c0a8033333f3e7673a11486a

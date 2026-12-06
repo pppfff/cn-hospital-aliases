@@ -1,0 +1,15 @@
+id: CNH-44-0104
+name: 中山市小榄人民医院
+province: 广东省
+city: 中山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000076
+  status: filed
+  cfdi_company_id: B583A928C0A803331844FB07940CD48E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b583a928c0a803331844fb07940cd48e

@@ -1,0 +1,29 @@
+id: CNH-81-0001
+name: 香港养和医院有限公司
+province: 中国香港
+city: 香港
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000016
+  status: filed
+  cfdi_company_id: A0DCECC1C0A80333580BD76CAE9225B2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a0dcecc1c0a80333580bd76cae9225b2
+aliases:
+- name: 养和医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 香港常用简称
+- name: Hong Kong Sanatorium & Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Hong Kong Sanatorium & Hospital

@@ -1,0 +1,15 @@
+id: CNH-43-0073
+name: 长沙华程康复医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000183
+  status: filed
+  cfdi_company_id: C1C1E923C0A803330F894CCF860791F7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c1c1e923c0a803330f894ccf860791f7

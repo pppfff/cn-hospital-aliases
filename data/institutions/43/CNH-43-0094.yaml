@@ -1,0 +1,15 @@
+id: CNH-43-0094
+name: 溆浦县人民医院
+province: 湖南省
+city: 怀化市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000074
+  status: filed
+  cfdi_company_id: BF9993B5C0A803334F50F8E4DE518B95
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bf9993b5c0a803334f50f8e4de518b95

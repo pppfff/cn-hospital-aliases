@@ -1,0 +1,24 @@
+id: CNH-12-0006
+name: 泰达国际心血管病医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000081
+  status: filed
+  cfdi_company_id: 56AEFBECC0A8033339B855884E059FAC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-56aefbecc0a8033339b855884e059fac
+  ror: https://ror.org/0247xav12
+aliases:
+- name: TEDA International Cardiovascular Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0247xav12
+    accessed: '2026-09-05'
+english_name: TEDA International Cardiovascular Hospital

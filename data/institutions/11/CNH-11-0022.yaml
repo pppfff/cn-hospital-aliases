@@ -1,0 +1,15 @@
+id: CNH-11-0022
+name: 北京市平谷区医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000242
+  status: filed
+  cfdi_company_id: 16527B40C0A8033363FE063FE8545713
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-16527b40c0a8033363fe063fe8545713

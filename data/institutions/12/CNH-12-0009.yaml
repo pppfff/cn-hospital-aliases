@@ -1,0 +1,23 @@
+id: CNH-12-0009
+name: 天津医科大学第二医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000186
+  status: filed
+  cfdi_company_id: 01B102BEC0A803331EA32189F63EF53A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+english_name: The Second Hospital of Tianjin Medical University
+identifiers:
+  legacy_v04: cnha-cfdi-01b102bec0a803331ea32189f63ef53a
+aliases:
+- name: The Second Hospital of Tianjin Medical University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://gs.tmu.edu.cn/_upload/article/files/25/92/b1ddeac8440d816796748f7f9544/6b270462-3758-4b0a-85f4-f306c880f31e.pdf
+    accessed: '2026-09-05'

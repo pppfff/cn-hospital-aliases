@@ -1,0 +1,15 @@
+id: CNH-11-0074
+name: 北京高博医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000160
+  status: filed
+  cfdi_company_id: CA2A66B6C0A803335BB315370C991D1F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ca2a66b6c0a803335bb315370c991d1f

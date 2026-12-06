@@ -1,0 +1,15 @@
+id: CNH-31-0072
+name: 上海市普陀区人民医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000131
+  status: filed
+  cfdi_company_id: FE972262C0A803335832F10E20A55D04
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fe972262c0a803335832f10e20a55d04

@@ -1,0 +1,16 @@
+id: CNH-45-0038
+name: 广西壮族自治区脑科医院
+province: 广西壮族自治区
+city: 柳州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000102
+  status: filed
+  cfdi_company_id: 37DB2829C0A80333029503D06EA961A0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-37db2829c0a80333029503d06ea961a0
+  ror: https://ror.org/02cgt3c05

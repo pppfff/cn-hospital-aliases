@@ -1,0 +1,15 @@
+id: CNH-51-0044
+name: 成都市第六人民医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000783
+  status: filed
+  cfdi_company_id: C8B3CFADC0A803330855F909E1B42602
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c8b3cfadc0a803330855f909e1b42602

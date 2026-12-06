@@ -1,0 +1,24 @@
+id: CNH-11-0003
+name: 北京清华长庚医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000059
+  status: filed
+  cfdi_company_id: EADC8D77C0A8033363CBC4F3F4DCC4C9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-eadc8d77c0a8033363cbc4f3f4dcc4c9
+  ror: https://ror.org/050nfgr37
+aliases:
+- name: Beijing Tsinghua Chang Gung Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/050nfgr37
+    accessed: '2026-09-05'
+english_name: Beijing Tsinghua Chang Gung Hospital

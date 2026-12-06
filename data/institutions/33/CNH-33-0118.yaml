@@ -1,0 +1,28 @@
+id: CNH-33-0118
+name: 海宁市第四人民医院（嘉兴市安定医院）
+province: 浙江省
+city: 海宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000127
+  status: filed
+  cfdi_company_id: 1E2A48FAC0A80333576CCBEDF601B436
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1e2a48fac0a80333576ccbedf601b436
+aliases:
+- name: 嘉兴市安定医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'
+- name: 海宁市第四人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+    accessed: '2026-09-05'

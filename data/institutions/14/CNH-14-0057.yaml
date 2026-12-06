@@ -1,0 +1,28 @@
+id: CNH-14-0057
+name: 太原市第三人民医院(太原市传染病医院、太原市肝病研究所)
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000157
+  status: filed
+  cfdi_company_id: 365A4244C0A803332A4F8494616895EA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-365a4244c0a803332a4f8494616895ea
+aliases:
+- name: 太原市传染病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'
+- name: 太原市第三人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'

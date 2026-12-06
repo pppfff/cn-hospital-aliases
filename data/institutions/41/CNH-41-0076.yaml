@@ -1,0 +1,15 @@
+id: CNH-41-0076
+name: 濮阳市安阳地区医院
+province: 河南省
+city: 安阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000083
+  status: filed
+  cfdi_company_id: BAC1AF00C0A803334310687616D4AD02
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bac1af00c0a803334310687616d4ad02

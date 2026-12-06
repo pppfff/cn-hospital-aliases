@@ -1,0 +1,15 @@
+id: CNH-44-0082
+name: 茂名市人民医院
+province: 广东省
+city: 茂名市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000956
+  status: filed
+  cfdi_company_id: A14DD4FBC0A8033348A4CFB767937386
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a14dd4fbc0a8033348a4cfb767937386

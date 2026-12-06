@@ -1,0 +1,15 @@
+id: CNH-44-0147
+name: 云浮市人民医院
+province: 广东省
+city: 云浮市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000038
+  status: filed
+  cfdi_company_id: 0167B160C0A8033327F5D32A5F94E8BB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0167b160c0a8033327f5d32a5f94e8bb

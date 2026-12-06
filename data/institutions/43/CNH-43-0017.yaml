@@ -1,0 +1,41 @@
+id: CNH-43-0017
+name: 中南大学湘雅二医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000438
+  status: filed
+  cfdi_company_id: 19D376DCC0A803332EF941E3D98754C0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+english_name: The Second Xiangya Hospital of Central South University
+identifiers:
+  legacy_v04: cnha-cfdi-19d376dcc0a803332ef941e3d98754c0
+aliases:
+- name: The Second Xiangya Hospital of Central South University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://xysm.csu.edu.cn/EN/Hospitals.htm
+    accessed: '2026-09-05'
+- name: 湘雅二院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 湘雅二医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 湖南医科大学附属第二医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2000年并入中南大学前曾用名，建议核对院史升A级

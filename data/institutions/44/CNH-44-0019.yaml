@@ -1,0 +1,24 @@
+id: CNH-44-0019
+name: 广州医科大学附属第二医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000088
+  status: filed
+  cfdi_company_id: 3D0B67A2C0A8033370B2E48F7B5C9870
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3d0b67a2c0a8033370b2e48f7b5c9870
+  ror: https://ror.org/00a98yf63
+aliases:
+- name: Second Affiliated Hospital of Guangzhou Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00a98yf63
+    accessed: '2026-09-05'
+english_name: Second Affiliated Hospital of Guangzhou Medical University

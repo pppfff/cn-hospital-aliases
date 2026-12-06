@@ -1,0 +1,15 @@
+id: CNH-44-0108
+name: 惠州市第一人民医院
+province: 广东省
+city: 惠州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000096
+  status: filed
+  cfdi_company_id: DD2E8749C0A8033300B9F3D63A5AC1E4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dd2e8749c0a8033300b9f3d63a5ac1e4

@@ -1,0 +1,24 @@
+id: CNH-37-0040
+name: 枣庄市立医院
+province: 山东省
+city: 枣庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000686
+  status: filed
+  cfdi_company_id: 0CF24949C0A803332821ABBD34763079
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0cf24949c0a803332821abbd34763079
+  ror: https://ror.org/01nvdh647
+aliases:
+- name: Zaozhuang Municipal Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01nvdh647
+    accessed: '2026-09-05'
+english_name: Zaozhuang Municipal Hospital

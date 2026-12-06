@@ -1,0 +1,28 @@
+id: CNH-33-0053
+name: 台州市中心医院（台州学院附属医院）
+province: 浙江省
+city: 台州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000941
+  status: filed
+  cfdi_company_id: 0E4CB3EAC0A8033374F36D00B996383B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0e4cb3eac0a8033374f36d00b996383b
+aliases:
+- name: 台州学院附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+    accessed: '2026-09-05'
+- name: 台州市中心医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+    accessed: '2026-09-05'

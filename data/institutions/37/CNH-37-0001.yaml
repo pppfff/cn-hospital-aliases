@@ -1,0 +1,28 @@
+id: CNH-37-0001
+name: 山东第一医科大学附属眼科医院（山东省眼科医院）
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000003
+  status: filed
+  cfdi_company_id: B67AE900C0A803330797F3829ADA2225
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b67ae900c0a803330797f3829ada2225
+aliases:
+- name: 山东省眼科医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'
+- name: 山东第一医科大学附属眼科医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'

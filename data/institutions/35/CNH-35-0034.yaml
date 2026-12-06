@@ -1,0 +1,15 @@
+id: CNH-35-0034
+name: 厦门市海沧医院
+province: 福建省
+city: 厦门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000006
+  status: filed
+  cfdi_company_id: 388C9A55C0A803332C1514F699FC4F41
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-388c9a55c0a803332c1514f699fc4f41

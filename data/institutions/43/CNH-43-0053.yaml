@@ -1,0 +1,15 @@
+id: CNH-43-0053
+name: 长沙南雅医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000134
+  status: filed
+  cfdi_company_id: 1D7EB5A0C0A803331B6BC2901967F95F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1d7eb5a0c0a803331b6bc2901967f95f

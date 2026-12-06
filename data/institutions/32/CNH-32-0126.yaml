@@ -1,0 +1,15 @@
+id: CNH-32-0126
+name: 宜兴市中医医院
+province: 江苏省
+city: 无锡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000216
+  status: filed
+  cfdi_company_id: F8E4A741C0A803334B2323CE172CA1D6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f8e4a741c0a803334b2323ce172ca1d6

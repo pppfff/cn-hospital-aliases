@@ -1,0 +1,15 @@
+id: CNH-35-0022
+name: 厦门弘爱医院
+province: 福建省
+city: 厦门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000034
+  status: filed
+  cfdi_company_id: 1392FC52C0A803334AFA253FA58CEF7F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1392fc52c0a803334afa253fa58cef7f

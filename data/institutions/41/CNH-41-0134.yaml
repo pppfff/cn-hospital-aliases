@@ -1,0 +1,15 @@
+id: CNH-41-0134
+name: 林州市人民医院
+province: 河南省
+city: 林州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000251
+  status: filed
+  cfdi_company_id: 26D5F0A8C0A803335DB7346820F99EA2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-26d5f0a8c0a803335db7346820f99ea2

@@ -1,0 +1,22 @@
+id: CNH-23-0035
+name: 宾县人民医院  (宾县医共体总医院）
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000191
+  status: filed
+  cfdi_company_id: 0368C31EC0A803332E3A00811FAED34D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0368c31ec0a803332e3a00811faed34d
+aliases:
+- name: 宾县人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'

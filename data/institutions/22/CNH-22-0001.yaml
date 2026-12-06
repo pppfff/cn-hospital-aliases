@@ -1,0 +1,15 @@
+id: CNH-22-0001
+name: 长春中医药大学附属医院
+province: 吉林省
+city: 长春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000086
+  status: filed
+  cfdi_company_id: EE684B43C0A803332B75D1D49F1E0F0A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ee684b43c0a803332b75d1d49f1e0f0a

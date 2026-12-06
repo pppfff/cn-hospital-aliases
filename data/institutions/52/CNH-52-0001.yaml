@@ -1,0 +1,15 @@
+id: CNH-52-0001
+name: 遵义市第一人民医院
+province: 贵州省
+city: 遵义市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000049
+  status: filed
+  cfdi_company_id: E8CCDEDAC0A80333081C810FF9E6A0A7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e8ccdedac0a80333081c810ff9e6a0a7

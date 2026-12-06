@@ -1,0 +1,15 @@
+id: CNH-32-0136
+name: 常州市妇幼保健院
+province: 江苏省
+city: 常州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000156
+  status: filed
+  cfdi_company_id: CC3AFFE0C0A8033309903F3601787177
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cc3affe0c0a8033309903f3601787177

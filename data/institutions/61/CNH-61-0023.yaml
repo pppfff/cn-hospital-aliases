@@ -1,0 +1,28 @@
+id: CNH-61-0023
+name: 空军军医大学第三附属医院（第四军医大学口腔医院）
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000677
+  status: filed
+  cfdi_company_id: DE9FA41FC0A8033364C673380F8ECCA0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-de9fa41fc0a8033364c673380f8ecca0
+aliases:
+- name: 第四军医大学口腔医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'
+- name: 空军军医大学第三附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'

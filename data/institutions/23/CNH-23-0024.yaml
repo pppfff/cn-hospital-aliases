@@ -1,0 +1,15 @@
+id: CNH-23-0024
+name: 齐齐哈尔医学院附属第一医院
+province: 黑龙江省
+city: 齐齐哈尔市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000006
+  status: filed
+  cfdi_company_id: 7D0B15C5C0A8033334DCAE1229E824D8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-7d0b15c5c0a8033334dcae1229e824d8

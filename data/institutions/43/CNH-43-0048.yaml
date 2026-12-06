@@ -1,0 +1,15 @@
+id: CNH-43-0048
+name: 爱尔眼科医院集团股份有限公司长沙爱尔眼科医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000009
+  status: filed
+  cfdi_company_id: E88A7907C0A80333156ED9D27E725FD6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e88a7907c0a80333156ed9d27e725fd6

@@ -1,0 +1,15 @@
+id: CNH-41-0008
+name: 南阳市第二人民医院
+province: 河南省
+city: 南阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000079
+  status: filed
+  cfdi_company_id: 39FAEEF5C0A803333E5DF16B1472BEBB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-39faeef5c0a803333e5df16b1472bebb

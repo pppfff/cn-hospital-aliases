@@ -1,0 +1,37 @@
+id: CNH-61-0005
+name: 西安交通大学第一附属医院
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000167
+  status: filed
+  cfdi_company_id: F4F98652C0A803335F197E2DF8EC0B2E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+english_name: The First Affiliated Hospital of Xi'an Jiaotong University
+identifiers:
+  legacy_v04: cnha-cfdi-f4f98652c0a803335f197e2df8ec0b2e
+aliases:
+- name: The First Affiliated Hospital of Xi'an Jiaotong University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.med.xjtu.edu.cn/info/1188/9311.htm
+    accessed: '2026-09-05'
+  - url: https://en.xjtu.edu.cn/affiliateunits.html
+    accessed: '2026-09-05'
+- name: 西交一附院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 交大一附院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 陕西地区常用简称

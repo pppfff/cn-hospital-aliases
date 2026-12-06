@@ -1,0 +1,15 @@
+id: CNH-14-0004
+name: 山西省儿童医院山西省妇幼保健院
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000054
+  status: filed
+  cfdi_company_id: D10B0551C0A803333F5070DFB81B8145
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d10b0551c0a803333f5070dfb81b8145

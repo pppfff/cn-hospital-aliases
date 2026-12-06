@@ -1,0 +1,16 @@
+id: CNH-42-0033
+name: 襄阳市第一人民医院
+province: 湖北省
+city: 襄阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000644
+  status: filed
+  cfdi_company_id: D5C307D8C0A803337A16265BE20F745B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d5c307d8c0a803337a16265be20f745b
+  ror: https://ror.org/05q9ymz20

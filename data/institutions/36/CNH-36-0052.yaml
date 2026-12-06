@@ -1,0 +1,15 @@
+id: CNH-36-0052
+name: 新余钢铁集团有限公司中心医院
+province: 江西省
+city: 新余市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000223
+  status: filed
+  cfdi_company_id: EE660D2FC0A803334804716BA46C7D5F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ee660d2fc0a803334804716ba46c7d5f

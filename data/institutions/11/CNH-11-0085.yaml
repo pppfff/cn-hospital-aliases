@@ -1,0 +1,15 @@
+id: CNH-11-0085
+name: 北京京城皮肤医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000257
+  status: filed
+  cfdi_company_id: 887B0E77C0A803337551EB95DB09A2C1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-887b0e77c0a803337551eb95db09a2c1

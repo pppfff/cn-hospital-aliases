@@ -1,0 +1,15 @@
+id: CNH-31-0036
+name: 上海市同仁医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000466
+  status: filed
+  cfdi_company_id: 1828EB4DC0A8033301B85249F960D1C9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1828eb4dc0a8033301b85249f960d1c9

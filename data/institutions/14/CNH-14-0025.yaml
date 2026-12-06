@@ -1,0 +1,28 @@
+id: CNH-14-0025
+name: 山西中医药大学附属医院（中国中医科学院西苑医院山西医院）
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000062
+  status: filed
+  cfdi_company_id: F9DC7ED1C0A80333676824AEA3841840
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f9dc7ed1c0a80333676824aea3841840
+aliases:
+- name: 中国中医科学院西苑医院山西医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: 山西中医药大学附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'

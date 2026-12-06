@@ -1,0 +1,15 @@
+id: CNH-62-0014
+name: 甘肃爱尔眼视光医院
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000032
+  status: filed
+  cfdi_company_id: 1BB3C484C0A803334053D04D7F37B31C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1bb3c484c0a803334053d04d7f37b31c

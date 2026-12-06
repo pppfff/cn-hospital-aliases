@@ -1,0 +1,15 @@
+id: CNH-53-0047
+name: 昭通市第一人民医院
+province: 云南省
+city: 昭通市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000265
+  status: filed
+  cfdi_company_id: EAC366D9C0A8033353E2F074663BE22C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-eac366d9c0a8033353e2f074663be22c

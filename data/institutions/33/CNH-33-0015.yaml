@@ -1,0 +1,57 @@
+id: CNH-33-0015
+name: 浙江大学医学院附属邵逸夫医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000131
+  status: filed
+  cfdi_company_id: F8B6F2B9C0A8033316CD39EEAD68296B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f8b6f2b9c0a8033316cd39eead68296b
+  ror: https://ror.org/00ka6rp58
+aliases:
+- name: 邵逸夫医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 浙大邵逸夫医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Sir Run Run Shaw Hospital, Zhejiang University School of Medicine
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: SRRSH
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常见英文缩写
+- name: Shao Yifu Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00ka6rp58
+    accessed: '2026-09-05'
+- name: Shào Yìfū Yīyuàn
+  status: rejected
+  reason: 拼音转写（ROR罗马化产物）
+- name: Sir Run Run Shaw Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00ka6rp58
+    accessed: '2026-09-05'
+english_name: Sir Run Run Shaw Hospital, Zhejiang University School of Medicine

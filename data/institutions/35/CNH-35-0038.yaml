@@ -1,0 +1,15 @@
+id: CNH-35-0038
+name: 福州市第二总医院
+province: 福建省
+city: 福州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000099
+  status: filed
+  cfdi_company_id: 0DCA8C2FC0A803334E61B89D75B7706C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0dca8c2fc0a803334e61b89d75b7706c

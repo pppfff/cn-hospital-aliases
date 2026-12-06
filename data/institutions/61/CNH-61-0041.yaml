@@ -1,0 +1,16 @@
+id: CNH-61-0041
+name: 安康市中心医院
+province: 陕西省
+city: 安康市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000084
+  status: filed
+  cfdi_company_id: F98452E6C0A803333A5E33E6D5B095C2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f98452e6c0a803333a5e33e6d5b095c2
+  ror: https://ror.org/02fstqr33

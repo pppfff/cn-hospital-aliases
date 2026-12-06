@@ -1,0 +1,15 @@
+id: CNH-43-0059
+name: 湖南妇女儿童医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000110
+  status: filed
+  cfdi_company_id: C4F4A4BAC0A8033334ED01A42CAD4101
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c4f4a4bac0a8033334ed01a42cad4101

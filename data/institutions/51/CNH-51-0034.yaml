@@ -1,0 +1,15 @@
+id: CNH-51-0034
+name: 宜宾市第二人民医院
+province: 四川省
+city: 宜宾市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000643
+  status: filed
+  cfdi_company_id: C66A7DFCC0A803333BAEF64BAC0327B7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c66a7dfcc0a803333baef64bac0327b7

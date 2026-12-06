@@ -1,0 +1,22 @@
+id: CNH-33-0077
+name: 玉环市人民医院（玉环市人民医院健共体集团）
+province: 浙江省
+city: 玉环市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000106
+  status: filed
+  cfdi_company_id: E9823DB2C0A803332C7B4C99237FC869
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e9823db2c0a803332c7b4c99237fc869
+aliases:
+- name: 玉环市人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'

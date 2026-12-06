@@ -1,0 +1,48 @@
+id: CNH-36-0019
+name: 江西省肿瘤医院（江西省第二人民医院）
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000594
+  status: filed
+  cfdi_company_id: 3BDBEEAEC0A803336BB4FC0B126BDD8E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3bdbeeaec0a803336bb4fc0b126bdd8e
+  ror: https://ror.org/00v8g0168
+aliases:
+- name: 江西省第二人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'
+- name: 江西省肿瘤医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+    accessed: '2026-09-05'
+- name: Jiangxi Cancer Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00v8g0168
+    accessed: '2026-09-05'
+- name: Jiangxi Provincial Cancer Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00v8g0168
+    accessed: '2026-09-05'
+- name: Second People's Hospital of Jiangxi Province
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00v8g0168
+    accessed: '2026-09-05'
+english_name: Jiangxi Cancer Hospital

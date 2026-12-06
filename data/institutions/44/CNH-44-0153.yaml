@@ -1,0 +1,15 @@
+id: CNH-44-0153
+name: 深圳市坪山区人民医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000130
+  status: filed
+  cfdi_company_id: 329152FDC0A80333739A4563C8D0A3E8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-329152fdc0a80333739a4563c8d0a3e8

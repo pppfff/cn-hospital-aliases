@@ -1,0 +1,35 @@
+id: CNH-31-0007
+name: 上海市东方医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000063
+  status: filed
+  cfdi_company_id: 558763F9C0A8033340DF8AC59CEC488C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-558763f9c0a8033340df8ac59cec488c
+aliases:
+- name: 同济大学附属东方医院
+  kind: parallel_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: 上海东方医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Shanghai East Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Shanghai East Hospital

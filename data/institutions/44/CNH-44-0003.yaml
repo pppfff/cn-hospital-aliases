@@ -1,0 +1,30 @@
+id: CNH-44-0003
+name: 香港大学深圳医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000015
+  status: filed
+  cfdi_company_id: 8F069E4DC0A8033311493FEDC11CA1B2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8f069e4dc0a8033311493fedc11ca1b2
+  ror: https://ror.org/047w7d678
+aliases:
+- name: HKU-SZ
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/047w7d678
+    accessed: '2026-09-05'
+- name: University of Hong Kong - Shenzhen Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/047w7d678
+    accessed: '2026-09-05'
+english_name: University of Hong Kong - Shenzhen Hospital

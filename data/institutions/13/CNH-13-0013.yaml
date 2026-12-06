@@ -1,0 +1,15 @@
+id: CNH-13-0013
+name: 石家庄市人民医院
+province: 河北省
+city: 石家庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000165
+  status: filed
+  cfdi_company_id: B62488D3C0A80333490F20E1DD3738C9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b62488d3c0a80333490f20e1dd3738c9

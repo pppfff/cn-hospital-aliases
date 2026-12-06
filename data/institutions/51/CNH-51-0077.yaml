@@ -1,0 +1,15 @@
+id: CNH-51-0077
+name: 金堂县第一人民医院
+province: 四川省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000154
+  status: filed
+  cfdi_company_id: A6264D43C0A80333592860FB5145E9DD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a6264d43c0a80333592860fb5145e9dd

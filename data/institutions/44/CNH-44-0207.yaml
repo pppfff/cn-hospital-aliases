@@ -1,0 +1,15 @@
+id: CNH-44-0207
+name: 英德市人民医院
+province: 广东省
+city: 英德市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000131
+  status: filed
+  cfdi_company_id: 5A6DF46EC0A80333554C7356654ACE2F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5a6df46ec0a80333554c7356654ace2f

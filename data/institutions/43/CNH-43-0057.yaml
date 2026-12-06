@@ -1,0 +1,15 @@
+id: CNH-43-0057
+name: 湖南省血吸虫病防治所（湖南省第三人民医院）
+province: 湖南省
+city: 岳阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000064
+  status: filed
+  cfdi_company_id: 4ADB1DEBC0A80333330E081DBB64BA2E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4adb1debc0a80333330e081dbb64ba2e

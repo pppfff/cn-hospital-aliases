@@ -1,0 +1,30 @@
+id: CNH-42-0022
+name: 湖北省肿瘤医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000334
+  status: filed
+  cfdi_company_id: 5BC5271CC0A80333216D3EB98F39844F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+english_name: Hubei Cancer Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-5bc5271cc0a80333216d3eb98f39844f
+  ror: https://ror.org/05p38yh32
+aliases:
+- name: Hubei Cancer Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.hbch.com.cn/english.html
+    accessed: '2026-09-05'
+- name: HBCH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/05p38yh32
+    accessed: '2026-09-05'

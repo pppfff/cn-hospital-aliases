@@ -1,0 +1,15 @@
+id: CNH-36-0039
+name: 萍乡矿业集团有限责任公司总医院
+province: 江西省
+city: 萍乡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000133
+  status: filed
+  cfdi_company_id: 21E89D0FC0A803330D630803D04B4B54
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-21e89d0fc0a803330d630803d04b4b54

@@ -1,0 +1,15 @@
+id: CNH-52-0011
+name: 贵航贵阳医院
+province: 贵州省
+city: 贵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000050
+  status: filed
+  cfdi_company_id: 0D0DDAE8C0A8033320CDFBC7438E80D1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0d0ddae8c0a8033320cdfbc7438e80d1

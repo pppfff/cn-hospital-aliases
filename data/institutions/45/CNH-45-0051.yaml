@@ -1,0 +1,15 @@
+id: CNH-45-0051
+name: 北海市第二人民医院
+province: 广西壮族自治区
+city: 北海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000193
+  status: filed
+  cfdi_company_id: A55085B2C0A803334A71CB8859C8A3F0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a55085b2c0a803334a71cb8859c8a3f0

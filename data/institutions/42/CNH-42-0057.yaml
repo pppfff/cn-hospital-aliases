@@ -1,0 +1,16 @@
+id: CNH-42-0057
+name: 湖北民族大学附属民大医院
+province: 湖北省
+city: 恩施市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000113
+  status: filed
+  cfdi_company_id: EB3DBAEFC0A80333424E13A0D9E18AA7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-eb3dbaefc0a80333424e13a0d9e18aa7
+  ror: https://ror.org/02gqm1y63

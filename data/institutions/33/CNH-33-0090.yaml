@@ -1,0 +1,15 @@
+id: CNH-33-0090
+name: 宁波市北仑区人民医院
+province: 浙江省
+city: 宁波市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000029
+  status: filed
+  cfdi_company_id: 5DA8B938C0A803335151A7FA8ADEC2CD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5da8b938c0a803335151a7fa8adec2cd

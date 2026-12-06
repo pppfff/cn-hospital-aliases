@@ -1,0 +1,15 @@
+id: CNH-31-0043
+name: 中国福利会国际和平妇幼保健院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000618
+  status: filed
+  cfdi_company_id: FE52B69CC0A803337F6DBA00EC8972E8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fe52b69cc0a803337f6dba00ec8972e8

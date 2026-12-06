@@ -1,0 +1,16 @@
+id: CNH-33-0025
+name: 浙江省台州医院
+province: 浙江省
+city: 台州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000306
+  status: filed
+  cfdi_company_id: 8797DB49C0A8033306C27968CC3990D6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8797db49c0a8033306c27968cc3990d6
+  ror: https://ror.org/05m0wv206

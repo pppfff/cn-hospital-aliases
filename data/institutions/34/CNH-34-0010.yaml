@@ -1,0 +1,15 @@
+id: CNH-34-0010
+name: 阜阳市人民医院
+province: 安徽省
+city: 阜阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000646
+  status: filed
+  cfdi_company_id: 02E7231EC0A80333522BB946BF7FC385
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-02e7231ec0a80333522bb946bf7fc385

@@ -1,0 +1,15 @@
+id: CNH-41-0128
+name: 宝丰县人民医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000149
+  status: filed
+  cfdi_company_id: 1F1D0487C0A803334FE6840583B5375D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1f1d0487c0a803334fe6840583b5375d

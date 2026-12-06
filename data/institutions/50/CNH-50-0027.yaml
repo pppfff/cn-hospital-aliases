@@ -1,0 +1,41 @@
+id: CNH-50-0027
+name: 中国人民解放军陆军军医大学第一附属医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000733
+  status: filed
+  cfdi_company_id: A626D269C0A8033362210853C9CF33D2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a626d269c0a8033362210853c9cf33d2
+aliases:
+- name: 西南医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 陆军军医大学西南医院
+  kind: official_variant
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: 第三军医大学西南医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2017年前曾用名
+- name: Southwest Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: CTG 常见英文名
+english_name: Southwest Hospital

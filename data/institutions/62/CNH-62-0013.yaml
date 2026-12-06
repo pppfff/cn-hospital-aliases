@@ -1,0 +1,28 @@
+id: CNH-62-0013
+name: 兰州石化总医院(甘肃中医药大学第四附属医院）
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000261
+  status: filed
+  cfdi_company_id: BA78AD95C0A8033328BFD20AC64B5924
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ba78ad95c0a8033328bfd20ac64b5924
+aliases:
+- name: 甘肃中医药大学第四附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'
+- name: 兰州石化总医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'

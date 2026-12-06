@@ -1,0 +1,16 @@
+id: CNH-44-0145
+name: 广州开发区医院
+province: 广东省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000019
+  status: filed
+  cfdi_company_id: D5145855C0A8033370794D513CD3BA26
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d5145855c0a8033370794d513cd3ba26
+  ror: https://ror.org/02bpgfv91

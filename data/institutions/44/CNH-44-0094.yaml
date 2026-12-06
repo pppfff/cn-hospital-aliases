@@ -1,0 +1,16 @@
+id: CNH-44-0094
+name: 佛山市妇幼保健院
+province: 广东省
+city: 佛山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000092
+  status: filed
+  cfdi_company_id: 5F7FB650C0A803337CDCA078FFBAE3A2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5f7fb650c0a803337cdca078ffbae3a2
+  ror: https://ror.org/00rg8e315

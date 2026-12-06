@@ -1,0 +1,28 @@
+id: CNH-44-0079
+name: 广州医科大学附属清远医院（清远市人民医院）
+province: 广东省
+city: 清远市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000917
+  status: filed
+  cfdi_company_id: 56A79B8FC0A803331E2D5797AA7BBA88
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-56a79b8fc0a803331e2d5797aa7bba88
+aliases:
+- name: 清远市人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+    accessed: '2026-09-05'
+- name: 广州医科大学附属清远医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+    accessed: '2026-09-05'

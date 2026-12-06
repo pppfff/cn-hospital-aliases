@@ -1,0 +1,15 @@
+id: CNH-44-0074
+name: 东莞市松山湖中心医院
+province: 广东省
+city: 东莞市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000815
+  status: filed
+  cfdi_company_id: 2AEF45AAC0A803336840D5F4D6DE8922
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-2aef45aac0a803336840d5f4d6de8922

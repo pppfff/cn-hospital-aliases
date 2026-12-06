@@ -1,0 +1,15 @@
+id: CNH-53-0050
+name: 宣威云峰医院
+province: 云南省
+city: 宣威市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000159
+  status: filed
+  cfdi_company_id: 9B70B284C0A80333620088AC3F0484E8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9b70b284c0a80333620088ac3f0484e8

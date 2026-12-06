@@ -1,0 +1,15 @@
+id: CNH-23-0002
+name: 黑龙江中医药大学附属第二医院
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000005
+  status: filed
+  cfdi_company_id: BA77DF76C0A803333D800242E116D72C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ba77df76c0a803333d800242e116d72c

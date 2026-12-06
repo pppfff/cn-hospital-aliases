@@ -1,0 +1,15 @@
+id: CNH-15-0017
+name: 内蒙古科技大学包头医学院第二附属医院
+province: 内蒙古自治区
+city: 包头市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000056
+  status: filed
+  cfdi_company_id: 91F83DB0C0A803332C53392B7D0091AA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-91f83db0c0a803332c53392b7d0091aa

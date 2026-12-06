@@ -1,0 +1,15 @@
+id: CNH-64-0003
+name: 银川市第一人民医院
+province: 宁夏回族自治区
+city: 银川市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000510
+  status: filed
+  cfdi_company_id: C0F8A758C0A803335C80305933C47F4D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c0f8a758c0a803335c80305933c47f4d

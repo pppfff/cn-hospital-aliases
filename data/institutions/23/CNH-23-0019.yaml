@@ -1,0 +1,42 @@
+id: CNH-23-0019
+name: 黑龙江省医院(黑龙江省中日友谊医院、黑龙江省医院互联网医院）
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000115
+  status: filed
+  cfdi_company_id: B642D952C0A803334AA6B910471C02C8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b642d952c0a803334aa6b910471c02c8
+  ror: https://ror.org/03qrkhd32
+aliases:
+- name: 黑龙江省中日友谊医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'
+- name: 黑龙江省医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'
+- name: 黑龙江省医院互联网医院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'
+- name: Heilongjiang Provincial Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03qrkhd32
+    accessed: '2026-09-05'
+english_name: Heilongjiang Provincial Hospital

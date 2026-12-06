@@ -1,0 +1,15 @@
+id: CNH-32-0085
+name: 太仓市第一人民医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000142
+  status: filed
+  cfdi_company_id: 4466B767C0A80333139D3C7F996F42FE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4466b767c0a80333139d3c7f996f42fe

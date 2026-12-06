@@ -1,0 +1,15 @@
+id: CNH-41-0103
+name: 禹州市人民医院
+province: 河南省
+city: 禹州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000158
+  status: filed
+  cfdi_company_id: E33A217EC0A803336FD18726E3CDF63F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e33a217ec0a803336fd18726e3cdf63f

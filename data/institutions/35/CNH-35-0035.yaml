@@ -1,0 +1,15 @@
+id: CNH-35-0035
+name: 三明市中西医结合医院
+province: 福建省
+city: 三明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000050
+  status: filed
+  cfdi_company_id: C5EF0CD9C0A803331822DEC7CA4A67C0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c5ef0cd9c0a803331822dec7ca4a67c0

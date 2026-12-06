@@ -1,0 +1,74 @@
+id: CNH-44-0035
+name: 中山大学肿瘤防治中心、中山大学附属肿瘤医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000213
+  status: filed
+  cfdi_company_id: 5AADE771C0A803334595B5C3428D53C9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+english_name: Sun Yat-sen University Cancer Center
+identifiers:
+  legacy_v04: cnha-cfdi-5aade771c0a803334595b5c3428d53c9
+  ror: https://ror.org/0400g8r85
+aliases:
+- name: 中山大学肿瘤防治中心
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://sysucc.org.cn/zxjj
+    accessed: '2026-09-05'
+- name: 中山大学附属肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://sysucc.org.cn/zxjj
+    accessed: '2026-09-05'
+- name: SYSUCC
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://english.sysucc.org.cn/index.aspx
+    accessed: '2026-09-05'
+- name: Sun Yat-sen University Cancer Center
+  kind: english
+  grade: A
+  evidence:
+  - url: https://english.sysucc.org.cn/index.aspx
+    accessed: '2026-09-05'
+- name: 中肿
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 肿瘤临床试验同行高频简称
+- name: 中山肿瘤
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 中山大学肿瘤医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 中山大学肿瘤防治中心越秀院区
+  kind: campus
+  grade: C
+  campus: 越秀院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述
+- name: 中山大学肿瘤防治中心黄埔院区
+  kind: campus
+  grade: C
+  campus: 黄埔院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 院区表述

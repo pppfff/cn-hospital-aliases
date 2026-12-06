@@ -1,0 +1,15 @@
+id: CNH-41-0018
+name: 郑州市中心医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000231
+  status: filed
+  cfdi_company_id: 40F1171AC0A803336B08615E2357224B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-40f1171ac0a803336b08615e2357224b

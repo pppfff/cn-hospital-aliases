@@ -1,0 +1,35 @@
+id: CNH-31-0009
+name: 上海市胸科医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000080
+  status: filed
+  cfdi_company_id: 91280931C0A803334E27D70392030C01
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+english_name: Shanghai Chest Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-91280931c0a803334e27d70392030c01
+aliases:
+- name: Shanghai Chest Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.shsmu.edu.cn/english/info/1085/1225.htm
+    accessed: '2026-09-05'
+- name: 上海胸科医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 胸部肿瘤/心血管高频简称
+- name: 上海交通大学医学院附属胸科医院
+  kind: parallel_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级

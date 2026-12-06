@@ -1,0 +1,15 @@
+id: CNH-37-0102
+name: 平度市人民医院
+province: 山东省
+city: 平度市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000193
+  status: filed
+  cfdi_company_id: 0DEC0299C0A803333C9B3C629C4CF6FB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0dec0299c0a803333c9b3c629c4cf6fb

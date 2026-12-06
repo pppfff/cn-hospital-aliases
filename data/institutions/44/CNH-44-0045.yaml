@@ -1,0 +1,15 @@
+id: CNH-44-0045
+name: 深圳市南山区人民医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000336
+  status: filed
+  cfdi_company_id: 18193AA6C0A803330225F0E974D6AD3F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-18193aa6c0a803330225f0e974d6ad3f

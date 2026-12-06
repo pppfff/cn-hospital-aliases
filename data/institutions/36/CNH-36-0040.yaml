@@ -1,0 +1,15 @@
+id: CNH-36-0040
+name: 新余市人民医院
+province: 江西省
+city: 新余市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000148
+  status: filed
+  cfdi_company_id: D5CB4DEFC0A803333FECDA258E2D6BE0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d5cb4defc0a803333fecda258e2d6be0

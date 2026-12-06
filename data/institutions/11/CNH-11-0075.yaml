@@ -1,0 +1,15 @@
+id: CNH-11-0075
+name: 北京市第六医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000161
+  status: filed
+  cfdi_company_id: 357507A1C0A803336D55C0167F6DBC43
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-357507a1c0a803336d55c0167f6dbc43

@@ -1,0 +1,15 @@
+id: CNH-35-0042
+name: 福鼎市医院
+province: 福建省
+city: 福鼎市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000073
+  status: filed
+  cfdi_company_id: 12FC792EC0A8033302754324AB135F1B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-12fc792ec0a8033302754324ab135f1b

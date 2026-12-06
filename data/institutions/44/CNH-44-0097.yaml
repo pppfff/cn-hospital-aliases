@@ -1,0 +1,28 @@
+id: CNH-44-0097
+name: 广东医科大学顺德妇女儿童医院（佛山市顺德区妇幼保健院）
+province: 广东省
+city: 佛山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000127
+  status: filed
+  cfdi_company_id: D9E4A5F9C0A803333E970674AD91A524
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d9e4a5f9c0a803333e970674ad91a524
+aliases:
+- name: 佛山市顺德区妇幼保健院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'
+- name: 广东医科大学顺德妇女儿童医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'

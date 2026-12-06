@@ -1,0 +1,15 @@
+id: CNH-41-0111
+name: 郑州市大肠肛门病医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000241
+  status: filed
+  cfdi_company_id: E976616EC0A80333095CB0B29CE50889
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e976616ec0a80333095cb0b29ce50889

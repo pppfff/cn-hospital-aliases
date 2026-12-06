@@ -1,0 +1,15 @@
+id: CNH-42-0025
+name: 武汉市精神卫生中心
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000399
+  status: filed
+  cfdi_company_id: 4107A32CC0A8033352324AA9C49DDD69
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4107a32cc0a8033352324aa9c49ddd69

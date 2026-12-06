@@ -1,0 +1,15 @@
+id: CNH-41-0078
+name: 开封市人民医院
+province: 河南省
+city: 开封市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000195
+  status: filed
+  cfdi_company_id: B3043886C0A803330B7E8BF45B7D097E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b3043886c0a803330b7e8bf45b7d097e

@@ -1,0 +1,15 @@
+id: CNH-41-0100
+name: 郑州市骨科医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000133
+  status: filed
+  cfdi_company_id: 1F17717DC0A803330FE17962B46BD44D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1f17717dc0a803330fe17962b46bd44d

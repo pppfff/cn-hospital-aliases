@@ -1,0 +1,15 @@
+id: CNH-51-0023
+name: 岳池县人民医院
+province: 四川省
+city: 广安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000431
+  status: filed
+  cfdi_company_id: 7B852E13C0A802333A7931F39C8A44DB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-7b852e13c0a802333a7931f39c8a44db

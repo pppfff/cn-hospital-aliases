@@ -1,0 +1,16 @@
+id: CNH-62-0011
+name: 兰州市第二人民医院
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000130
+  status: filed
+  cfdi_company_id: 0DB8C151C0A803333837D21B7FDCE2C4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0db8c151c0a803333837d21b7fdce2c4
+  ror: https://ror.org/01fxcka27

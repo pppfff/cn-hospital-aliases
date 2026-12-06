@@ -1,0 +1,15 @@
+id: CNH-63-0007
+name: 西宁市第一人民医院
+province: 青海省
+city: 西宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000202
+  status: filed
+  cfdi_company_id: 3F316C50C0A803331D4EDB0CC533F857
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3f316c50c0a803331d4edb0cc533f857

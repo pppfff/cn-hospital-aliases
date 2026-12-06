@@ -1,0 +1,36 @@
+id: CNH-37-0020
+name: 山东第一医科大学第一附属医院（山东省千佛山医院）
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000344
+  status: filed
+  cfdi_company_id: 4AF055FBC0A8033321F03A33EB4D0FC2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4af055fbc0a8033321f03a33eb4d0fc2
+  ror: https://ror.org/03wnrsb51
+aliases:
+- name: 山东省千佛山医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 山东第一医科大学第一附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: Shandong Provincial QianFoShan Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03wnrsb51
+    accessed: '2026-09-05'
+english_name: Shandong Provincial QianFoShan Hospital

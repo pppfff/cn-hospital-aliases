@@ -1,0 +1,47 @@
+id: CNH-11-0031
+name: 中国人民解放军总医院第一医学中心
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000295
+  status: filed
+  cfdi_company_id: 56C868DCC0A8033354077214018CE652
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-56c868dcc0a8033354077214018ce652
+aliases:
+- name: 301医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称（解放军总医院主院区/第一医学中心）
+- name: 北京301医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 解放军总医院第一医学中心
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 中国人民解放军总医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 重组分医学中心前总称，需注意与第五/七/八医学中心区分
+- name: Chinese PLA General Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: CTG 常见英文名，建议核对官网
+english_name: Chinese PLA General Hospital

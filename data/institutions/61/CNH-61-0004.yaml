@@ -1,0 +1,27 @@
+id: CNH-61-0004
+name: 陕西省人民医院
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000158
+  status: filed
+  cfdi_company_id: 637B975DC0A803333264020224C4F75D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-637b975dc0a803333264020224c4f75d
+  ror: https://ror.org/009czp143
+aliases:
+- name: Shaanxi Provincial People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/009czp143
+    accessed: '2026-09-05'
+- name: Third Affiliated Hospital of Xi'an Jiaotong University
+  status: rejected
+  reason: 以他校附属序号作别名，易与西交大附属医院混淆
+english_name: Shaanxi Provincial People's Hospital

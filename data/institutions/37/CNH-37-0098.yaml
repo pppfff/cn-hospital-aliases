@@ -1,0 +1,15 @@
+id: CNH-37-0098
+name: 北京大学人民医院青岛医院
+province: 山东省
+city: 青岛市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000126
+  status: filed
+  cfdi_company_id: 232D22BCC0A8033358F76B23184481BE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-232d22bcc0a8033358f76b23184481be

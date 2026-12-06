@@ -1,0 +1,15 @@
+id: CNH-41-0145
+name: 商丘市第三人民医院
+province: 河南省
+city: 商丘市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000142
+  status: filed
+  cfdi_company_id: EFC37024C0A8033331A27DE7AF478AAC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-efc37024c0a8033331a27de7af478aac

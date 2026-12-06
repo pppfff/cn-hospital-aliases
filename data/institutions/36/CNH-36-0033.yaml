@@ -1,0 +1,15 @@
+id: CNH-36-0033
+name: 宜春市中医院
+province: 江西省
+city: 宜春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000091
+  status: filed
+  cfdi_company_id: BB1409BDC0A803335A3CBFE9EAC80CF1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bb1409bdc0a803335a3cbfe9eac80cf1

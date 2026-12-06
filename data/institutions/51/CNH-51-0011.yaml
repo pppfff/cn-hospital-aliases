@@ -1,0 +1,120 @@
+id: CNH-51-0011
+name: 四川大学华西医院（四川省国际医院）
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000142
+  status: filed
+  cfdi_company_id: 1EE7CBACC0A803333781C82AE9B72A5D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+english_name: West China Hospital of Sichuan University
+identifiers:
+  legacy_v04: cnha-cfdi-1ee7cbacc0a803333781c82ae9b72a5d
+  uscc: 12510000450756139Y
+  legacy_project_id: cnha-510107-west-china
+  ror: https://ror.org/007mrxy13
+aliases:
+- name: 四川省国际医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+- name: 四川大学华西医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://www.wchscu.cn/public/notice/noticeer/90516.html
+    accessed: '2026-09-05'
+- name: 华西医科大学附属第一医院
+  kind: historical
+  grade: A
+  valid_from: '1985'
+  valid_to: '2001'
+  evidence:
+  - url: https://www.wchscu.cn/bnhx.html
+    accessed: '2026-09-05'
+- name: 四川医学院附属医院
+  kind: historical
+  grade: A
+  valid_from: '1953'
+  valid_to: '1985'
+  evidence:
+  - url: https://www.wchscu.cn/bnhx.html
+    accessed: '2026-09-05'
+- name: 华西医院
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://www.wchscu.cn/department_xbzlk/dynamic.html
+    accessed: '2026-09-05'
+- name: West China Hospital of Sichuan University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.wchscu.cn/scientific/entrance.html
+    accessed: '2026-09-05'
+- name: West China Hospital, Sichuan University
+  kind: english_variant
+  grade: A
+  evidence:
+  - url: https://ent.wchscu.cn/
+    accessed: '2026-09-05'
+- name: 四川大学华西临床医学院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://www.wchscu.cn/public/about/281.html
+    accessed: '2026-09-04'
+  valid_from: '2001'
+- name: 华西协合大学医院
+  kind: historical
+  grade: A
+  evidence:
+  - url: https://www.wchscu.cn/bnhx.html
+    accessed: '2026-09-04'
+  valid_to: '1953'
+- name: 川大华西医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 临床试验同行常用简称
+- name: 华西医院温江院区
+  kind: campus
+  grade: C
+  campus: 温江院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常用院区表述，建议核对官网升级A级
+- name: 四川大学华西医院温江院区
+  kind: campus
+  grade: C
+  campus: 温江院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常用院区表述
+- name: 四川大学华西医院锦江院区
+  kind: campus
+  grade: C
+  campus: 锦江院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常用院区表述
+- name: WCHSCU
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://www.wchscu.cn/
+    accessed: '2026-12-06'
+  note: 官网域名缩写
+- name: WCH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/007mrxy13
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-43-0084
+name: 汉寿县人民医院
+province: 湖南省
+city: 常德市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000101
+  status: filed
+  cfdi_company_id: FD89B4E5C0A8033307D659AEFB37E4BA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fd89b4e5c0a8033307d659aefb37e4ba

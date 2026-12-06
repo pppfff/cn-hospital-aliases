@@ -1,0 +1,15 @@
+id: CNH-33-0095
+name: 树兰（衢州）医院
+province: 浙江省
+city: 衢州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000101
+  status: filed
+  cfdi_company_id: 0EE52CAEC0A803330B398091B148A866
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0ee52caec0a803330b398091b148a866

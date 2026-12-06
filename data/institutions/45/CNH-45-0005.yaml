@@ -1,0 +1,24 @@
+id: CNH-45-0005
+name: 广西中医药大学第一附属医院
+province: 广西壮族自治区
+city: 南宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000235
+  status: filed
+  cfdi_company_id: 81F985E5C0A803337F61A0D25FEBB6A6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-81f985e5c0a803337f61a0d25febb6a6
+  ror: https://ror.org/01qh7se39
+aliases:
+- name: The First Affiliated Hospital of Guangxi University of Traditional Chinese Medicine
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01qh7se39
+    accessed: '2026-09-05'
+english_name: The First Affiliated Hospital of Guangxi University of Traditional Chinese Medicine

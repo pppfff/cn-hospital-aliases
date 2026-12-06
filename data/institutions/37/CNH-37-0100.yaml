@@ -1,0 +1,15 @@
+id: CNH-37-0100
+name: 寿光综合医院
+province: 山东省
+city: 寿光市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000152
+  status: filed
+  cfdi_company_id: 1498FCD6C0A803333D45605047D19DB1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1498fcd6c0a803333d45605047d19db1

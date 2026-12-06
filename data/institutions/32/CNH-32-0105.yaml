@@ -1,0 +1,15 @@
+id: CNH-32-0105
+name: 南通市精神卫生中心(南通市第四人民医院、南通市脑科医院、南通市精神卫生中心互联网医院)
+province: 江苏省
+city: 南通市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000203
+  status: filed
+  cfdi_company_id: 1916A43FC0A8033355BFFCAA27811D3F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1916a43fc0a8033355bffcaa27811d3f

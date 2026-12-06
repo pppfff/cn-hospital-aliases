@@ -1,0 +1,15 @@
+id: CNH-50-0024
+name: 中国人民解放军陆军特色医学中心
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000604
+  status: filed
+  cfdi_company_id: 123ED715C0A8033356250D3278CC2C0D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-123ed715c0a8033356250d3278cc2c0d

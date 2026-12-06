@@ -1,0 +1,28 @@
+id: CNH-53-0035
+name: 大理白族自治州精神病医院（大理白族自治州第二人民医院）
+province: 云南省
+city: 大理白族自治州
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000202
+  status: filed
+  cfdi_company_id: C6D47D57C0A80333429C2E0C2AF1BA7E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c6d47d57c0a80333429c2e0c2af1ba7e
+aliases:
+- name: 大理白族自治州第二人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 大理白族自治州精神病医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

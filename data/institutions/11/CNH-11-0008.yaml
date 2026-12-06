@@ -1,0 +1,15 @@
+id: CNH-11-0008
+name: 首都医科大学附属北京中医医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000043
+  status: filed
+  cfdi_company_id: 1420D698C0A8033363BF75FBBCE59853
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1420d698c0a8033363bf75fbbce59853

@@ -1,0 +1,24 @@
+id: CNH-51-0006
+name: 达州市中心医院
+province: 四川省
+city: 达州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000086
+  status: filed
+  cfdi_company_id: D69F82DCC0A803334D7D817D180F6075
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d69f82dcc0a803334d7d817d180f6075
+  ror: https://ror.org/05qz7n275
+aliases:
+- name: Dazhou Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05qz7n275
+    accessed: '2026-09-05'
+english_name: Dazhou Central Hospital

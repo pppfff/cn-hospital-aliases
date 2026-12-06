@@ -1,0 +1,35 @@
+id: CNH-11-0020
+name: 首都医科大学附属北京积水潭医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000233
+  status: filed
+  cfdi_company_id: 8704DF14C0A80333043B8DDD0761BDA5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8704df14c0a80333043b8ddd0761bda5
+aliases:
+- name: 北京积水潭医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 积水潭医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 骨科领域高频简称
+- name: Beijing Jishuitan Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Beijing Jishuitan Hospital

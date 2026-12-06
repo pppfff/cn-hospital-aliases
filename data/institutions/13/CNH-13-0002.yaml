@@ -1,0 +1,15 @@
+id: CNH-13-0002
+name: 河北中石油中心医院
+province: 河北省
+city: 廊坊市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000046
+  status: filed
+  cfdi_company_id: F3AC208EC0A803333941C2B1CD907CB2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f3ac208ec0a803333941c2b1cd907cb2

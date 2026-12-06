@@ -1,0 +1,30 @@
+id: CNH-44-0031
+name: 广东药科大学附属第一医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000200
+  status: filed
+  cfdi_company_id: 3BBB9B13C0A80333757B560B5AB9E182
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3bbb9b13c0a80333757b560b5ab9e182
+  ror: https://ror.org/02gr42472
+aliases:
+- name: First Affiliated Hospital of Guangdong Pharmaceutical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02gr42472
+    accessed: '2026-09-05'
+- name: 广东药学院第一附属医院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02gr42472
+    accessed: '2026-09-05'
+english_name: First Affiliated Hospital of Guangdong Pharmaceutical University

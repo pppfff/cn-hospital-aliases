@@ -1,0 +1,15 @@
+id: CNH-43-0031
+name: 湖南医药学院第一附属医院
+province: 湖南省
+city: 怀化市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000799
+  status: filed
+  cfdi_company_id: D03FA11CC0A803332BF9716CFE12529C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d03fa11cc0a803332bf9716cfe12529c

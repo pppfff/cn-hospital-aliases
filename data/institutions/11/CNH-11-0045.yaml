@@ -1,0 +1,65 @@
+id: CNH-11-0045
+name: 北京大学人民医院（北京大学第二临床医学院）
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000497
+  status: filed
+  cfdi_company_id: D5D39237C0A80333089149662DB7A5BE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+english_name: Peking University People's Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-d5d39237c0a80333089149662db7a5be
+  legacy_project_id: cnha-110102-pku-peoples
+  ror: https://ror.org/035adwg89
+aliases:
+- name: 北京大学人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'
+- name: Peking University People's Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://english.pkuph.cn/events_detail/581.html
+    accessed: '2026-09-05'
+- name: 北京中央医院
+  kind: historical
+  grade: A
+  evidence:
+  - url: https://www.pkuph.cn/about
+    accessed: '2026-09-04'
+  valid_from: '1918'
+- name: 中央医院
+  status: rejected
+  reason: 裸名通用词；同机构已收带地名限定的‘北京中央医院’
+- name: 北大人民医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 北大人民
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: PKUPH
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常见英文缩写
+- name: 北京大学第二临床医学院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'

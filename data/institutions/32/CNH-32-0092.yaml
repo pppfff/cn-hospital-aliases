@@ -1,0 +1,22 @@
+id: CNH-32-0092
+name: 启东市人民医院（启东肝癌防治研究所）
+province: 江苏省
+city: 南通市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000136
+  status: filed
+  cfdi_company_id: BB227303C0A80333649177BF19B9E15C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bb227303c0a80333649177bf19b9e15c
+aliases:
+- name: 启东市人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'

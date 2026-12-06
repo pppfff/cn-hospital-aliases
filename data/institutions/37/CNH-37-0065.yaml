@@ -1,0 +1,16 @@
+id: CNH-37-0065
+name: 济南市人民医院
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000012
+  status: filed
+  cfdi_company_id: FE331B2CC0A8033358190F7D21422464
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fe331b2cc0a8033358190f7d21422464
+  ror: https://ror.org/05b2ycy47

@@ -1,0 +1,15 @@
+id: CNH-44-0014
+name: 广东省第二中医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000049
+  status: filed
+  cfdi_company_id: FCB8120AC0A8033340C01CCFA2B34379
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fcb8120ac0a8033340c01ccfa2b34379

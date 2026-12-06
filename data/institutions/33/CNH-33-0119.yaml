@@ -1,0 +1,15 @@
+id: CNH-33-0119
+name: 长兴县人民医院临床试验机构
+province: 浙江省
+city: 湖州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000155
+  status: filed
+  cfdi_company_id: 565D604DC0A8033340898798133EA4C4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-565d604dc0a8033340898798133ea4c4

@@ -1,0 +1,15 @@
+id: CNH-42-0034
+name: 武汉儿童医院（武汉市妇女儿童医疗保健中心、武汉市妇幼保健院、华中科技大学同济医学院附属武汉儿童医院）
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000649
+  status: filed
+  cfdi_company_id: D112D063C0A8033341CD76959212B350
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d112d063c0a8033341cd76959212b350

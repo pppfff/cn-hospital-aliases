@@ -1,0 +1,15 @@
+id: CNH-36-0014
+name: 江西中医药大学附属医院
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000368
+  status: filed
+  cfdi_company_id: FC4E642EC0A803331A1DB1F79332BCC6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fc4e642ec0a803331a1db1f79332bcc6

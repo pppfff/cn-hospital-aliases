@@ -1,0 +1,29 @@
+id: CNH-11-0051
+name: 北京医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000732
+  status: filed
+  cfdi_company_id: 4081BD87C0A80333377FC61B8410805A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4081bd87c0a80333377fc61b8410805a
+aliases:
+- name: 卫生部北京医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 原卫生部直属称谓
+- name: Beijing Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Beijing Hospital

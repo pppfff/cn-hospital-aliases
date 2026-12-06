@@ -1,0 +1,15 @@
+id: CNH-21-0021
+name: 辽宁爱尔眼科医院（有限公司）
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000509
+  status: filed
+  cfdi_company_id: B6896D9BC0A803332105775AE0528266
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b6896d9bc0a803332105775ae0528266

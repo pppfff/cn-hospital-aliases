@@ -1,0 +1,15 @@
+id: CNH-12-0031
+name: 中国人民武装警察部队特色医学中心
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000019
+  status: filed
+  cfdi_company_id: CDBA6313C0A803336E68FC4F95E0B78A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cdba6313c0a803336e68fc4f95e0b78a

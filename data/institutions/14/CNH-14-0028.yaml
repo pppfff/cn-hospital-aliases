@@ -1,0 +1,15 @@
+id: CNH-14-0028
+name: 忻州市人民医院
+province: 山西省
+city: 忻州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000139
+  status: filed
+  cfdi_company_id: 4DA3866AC0A8033311760CA25C9F385E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4da3866ac0a8033311760ca25c9f385e

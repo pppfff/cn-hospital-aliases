@@ -1,0 +1,24 @@
+id: CNH-50-0002
+name: 重庆医科大学附属第二医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000016
+  status: filed
+  cfdi_company_id: 330A5A5DC0A8033377E4178E3D5A8695
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-330a5a5dc0a8033377e4178e3d5a8695
+  ror: https://ror.org/00r67fz39
+aliases:
+- name: Second Affiliated Hospital of Chongqing Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00r67fz39
+    accessed: '2026-09-05'
+english_name: Second Affiliated Hospital of Chongqing Medical University

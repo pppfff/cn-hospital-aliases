@@ -1,0 +1,16 @@
+id: CNH-23-0034
+name: 鹤岗市人民医院
+province: 黑龙江省
+city: 鹤岗市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000121
+  status: filed
+  cfdi_company_id: 448DCC59C0A80333001DB6167761A323
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-448dcc59c0a80333001db6167761a323
+  ror: https://ror.org/02sx09p05

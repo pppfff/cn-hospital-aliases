@@ -1,0 +1,15 @@
+id: CNH-37-0054
+name: 山东省戴庄医院
+province: 山东省
+city: 济宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000869
+  status: filed
+  cfdi_company_id: 91DE0074C0A803335DF07F2622FB11C3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-91de0074c0a803335df07f2622fb11c3

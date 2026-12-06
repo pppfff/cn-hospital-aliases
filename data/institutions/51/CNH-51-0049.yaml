@@ -1,0 +1,15 @@
+id: CNH-51-0049
+name: 广安市人民医院
+province: 四川省
+city: 广安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000015
+  status: filed
+  cfdi_company_id: 88BFD972C0A8033360F10049929D9AF6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-88bfd972c0a8033360f10049929d9af6

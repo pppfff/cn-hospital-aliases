@@ -1,0 +1,15 @@
+id: CNH-13-0029
+name: 唐山市妇幼保健院药物临床试验机构
+province: 河北省
+city: 唐山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000786
+  status: filed
+  cfdi_company_id: 449B0220C0A8033372B9FB9AA4702B3B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-449b0220c0a8033372b9fb9aa4702b3b

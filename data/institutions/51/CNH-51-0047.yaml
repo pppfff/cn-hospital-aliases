@@ -1,0 +1,15 @@
+id: CNH-51-0047
+name: 成都爱尔眼科医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000968
+  status: filed
+  cfdi_company_id: 60AB9D38C0A80333265666C2621FD111
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-60ab9d38c0a80333265666c2621fd111

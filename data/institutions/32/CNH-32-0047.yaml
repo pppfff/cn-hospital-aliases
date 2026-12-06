@@ -1,0 +1,23 @@
+id: CNH-32-0047
+name: 宜兴市人民医院,宜兴市人民医院互联网医院
+province: 江苏省
+city: 无锡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000730
+  status: filed
+  cfdi_company_id: A28B3933C0A803335F687833F986F8F0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a28b3933c0a803335f687833f986f8f0
+  ror: https://ror.org/049avne82
+aliases:
+- name: 宜兴市人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+    accessed: '2026-09-05'

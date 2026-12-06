@@ -1,0 +1,36 @@
+id: CNH-42-0016
+name: 咸宁市中心医院(湖北科技学院附属第一医院)
+province: 湖北省
+city: 咸宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000189
+  status: filed
+  cfdi_company_id: DA01ECACC0A8033339460C91FAE5A533
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-da01ecacc0a8033339460c91fae5a533
+  ror: https://ror.org/0138a8a04
+aliases:
+- name: 湖北科技学院附属第一医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+- name: 咸宁市中心医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+- name: Xianning Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0138a8a04
+    accessed: '2026-09-05'
+english_name: Xianning Central Hospital

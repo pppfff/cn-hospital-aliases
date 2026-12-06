@@ -1,0 +1,28 @@
+id: CNH-36-0051
+name: 南昌市高新区人民医院（南昌大学第一附属医院高新医院）
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000190
+  status: filed
+  cfdi_company_id: 1D41F7BCC0A8033364D72D0F80B9A686
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1d41f7bcc0a8033364d72d0f80b9a686
+aliases:
+- name: 南昌大学第一附属医院高新医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'
+- name: 南昌市高新区人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'

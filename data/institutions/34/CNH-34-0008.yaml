@@ -1,0 +1,39 @@
+id: CNH-34-0008
+name: 中国科学技术大学附属第一医院（安徽省立医院）
+province: 安徽省
+city: 合肥市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000476
+  status: filed
+  cfdi_company_id: 85EB4B82C0A803331DF18FB4918E3BF6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+english_name: Anhui Provincial Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-85eb4b82c0a803331df18fb4918e3bf6
+  ror: https://ror.org/03n5gdd09
+aliases:
+- name: 中国科学技术大学附属第一医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: http://www.ahslyy.com.cn/
+    accessed: '2026-09-05'
+- name: 安徽省立医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.ahslyy.com.cn/
+    accessed: '2026-09-05'
+- name: Anhui Provincial Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
+    accessed: '2026-09-05'
+- name: Hefei Christ's Hospital
+  status: rejected
+  reason: 冷僻历史英文名，无临床试验使用场景，误匹配风险高

@@ -1,0 +1,15 @@
+id: CNH-46-0018
+name: 海南省安宁医院
+province: 海南省
+city: 海口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000067
+  status: filed
+  cfdi_company_id: 3F46838AC0A80333270B9352E639D16A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3f46838ac0a80333270b9352e639d16a

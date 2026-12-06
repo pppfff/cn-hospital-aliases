@@ -1,0 +1,15 @@
+id: CNH-44-0037
+name: 中山大学附属第五医院
+province: 广东省
+city: 珠海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000245
+  status: filed
+  cfdi_company_id: 8E5ED22AC0A80333652C1698B68CDAC4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8e5ed22ac0a80333652c1698b68cdac4

@@ -1,0 +1,28 @@
+id: CNH-32-0090
+name: 常熟市中医院（常熟市新区医院）
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000073
+  status: filed
+  cfdi_company_id: E43EECE1C0A8033301150E5193ED0C64
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e43eece1c0a8033301150e5193ed0c64
+aliases:
+- name: 常熟市新区医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: 常熟市中医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'

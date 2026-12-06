@@ -1,0 +1,15 @@
+id: CNH-42-0038
+name: 武汉市第六医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000029
+  status: filed
+  cfdi_company_id: 9C6D29EAC0A80333366CBC5275DADDA3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9c6d29eac0a80333366cbc5275dadda3

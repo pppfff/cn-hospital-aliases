@@ -1,0 +1,29 @@
+id: CNH-32-0050
+name: 江苏省省级机关医院（南京医科大学附属老年医院）
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000748
+  status: filed
+  cfdi_company_id: 80E0D7E7C0A803331DCF2361AD2B01F1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-80e0d7e7c0a803331dcf2361ad2b01f1
+  ror: https://ror.org/02aj9jk84
+aliases:
+- name: 南京医科大学附属老年医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+    accessed: '2026-09-05'
+- name: 江苏省省级机关医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+    accessed: '2026-09-05'

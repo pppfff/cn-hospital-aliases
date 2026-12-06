@@ -1,0 +1,15 @@
+id: CNH-36-0010
+name: 江西省妇女儿童医学中心（江西省妇幼保健院）
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000155
+  status: filed
+  cfdi_company_id: F547A255C0A803335CDE0CA1B041F82B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f547a255c0a803335cde0ca1b041f82b

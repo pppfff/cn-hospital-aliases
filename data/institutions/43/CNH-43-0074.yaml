@@ -1,0 +1,15 @@
+id: CNH-43-0074
+name: 湖南师范大学附属湘东医院
+province: 湖南省
+city: 醴陵市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000227
+  status: filed
+  cfdi_company_id: FD70A434C0A80333580434C9342115D1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fd70a434c0a80333580434c9342115d1

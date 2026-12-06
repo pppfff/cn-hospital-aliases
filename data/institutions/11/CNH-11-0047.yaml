@@ -1,0 +1,16 @@
+id: CNH-11-0047
+name: 北京爱尔英智眼科医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000548
+  status: filed
+  cfdi_company_id: 6D24FD09C0A8033368F413F801D34C05
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6d24fd09c0a8033368f413f801d34c05
+  ror: https://ror.org/03yvmd717

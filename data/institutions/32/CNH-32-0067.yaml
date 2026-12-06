@@ -1,0 +1,42 @@
+id: CNH-32-0067
+name: 南京医科大学附属淮安第一医院（淮安市第一人民医院）
+province: 江苏省
+city: 淮安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000883
+  status: filed
+  cfdi_company_id: 87BAD074C0A80333038E13E2148EA3DA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-87bad074c0a80333038e13e2148ea3da
+  ror: https://ror.org/00xpfw690
+aliases:
+- name: 淮安市第一人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: 南京医科大学附属淮安第一医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: Huai'an No.1 People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00xpfw690
+    accessed: '2026-09-05'
+- name: Huaian First People’s Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00xpfw690
+    accessed: '2026-09-05'
+english_name: Huai'an No.1 People's Hospital

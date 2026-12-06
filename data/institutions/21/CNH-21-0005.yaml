@@ -1,0 +1,48 @@
+id: CNH-21-0005
+name: 大连理工大学附属肿瘤医院（辽宁省肿瘤医院、辽宁省肿瘤研究所）
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000130
+  status: filed
+  cfdi_company_id: 0D9E9D19C0A803332F2E459FEFE8ECDA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0d9e9d19c0a803332f2e459fefe8ecda
+  ror: https://ror.org/05d659s21
+aliases:
+- name: 辽宁省肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+- name: 大连理工大学附属肿瘤医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+- name: 辽宁省肿瘤研究所
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+- name: Cancer Hospital of Dalian University of Technology
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05d659s21
+    accessed: '2026-09-05'
+- name: Liaoning Cancer Hospital & Institute
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05d659s21
+    accessed: '2026-09-05'
+english_name: Cancer Hospital of Dalian University of Technology

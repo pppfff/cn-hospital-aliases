@@ -1,0 +1,28 @@
+id: CNH-63-0005
+name: 青海省监狱管理局中心医院(青海红十字医院）
+province: 青海省
+city: 西宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000144
+  status: filed
+  cfdi_company_id: D94B7183C0A803331177036359F389A3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d94b7183c0a803331177036359f389a3
+aliases:
+- name: 青海红十字医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'
+- name: 青海省监狱管理局中心医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,35 @@
+id: CNH-44-0159
+name: 暨南大学附属顺德医院(佛山市顺德区第二人民医院、佛山市顺德区冯尧敬纪念医院)
+province: 广东省
+city: 佛山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000215
+  status: filed
+  cfdi_company_id: A8FF6EB3C0A8033331C18C3104C9E71B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a8ff6eb3c0a8033331c18c3104c9e71b
+  ror: https://ror.org/04x2nq985
+aliases:
+- name: 佛山市顺德区第二人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 佛山市顺德区冯尧敬纪念医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'
+- name: 暨南大学附属顺德医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

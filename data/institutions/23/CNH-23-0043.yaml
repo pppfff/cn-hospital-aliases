@@ -1,0 +1,15 @@
+id: CNH-23-0043
+name: 鹤岗市中医医院
+province: 黑龙江省
+city: 鹤岗市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000290
+  status: filed
+  cfdi_company_id: BCB353DFC0A8033378AE969FF35DA76E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bcb353dfc0a8033378ae969ff35da76e

@@ -1,0 +1,15 @@
+id: CNH-43-0086
+name: 湘潭市妇幼保健院
+province: 湖南省
+city: 湘潭市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000172
+  status: filed
+  cfdi_company_id: 83F92B12C0A8033364E699F15DDF2D0C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-83f92b12c0a8033364e699f15ddf2d0c

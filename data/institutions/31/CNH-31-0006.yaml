@@ -1,0 +1,23 @@
+id: CNH-31-0006
+name: 上海市公共卫生临床中心
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000053
+  status: filed
+  cfdi_company_id: 4686B560C0A8033305D22575A3C0B576
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+english_name: Shanghai Public Health Clinical Center
+identifiers:
+  legacy_v04: cnha-cfdi-4686b560c0a8033305d22575a3c0b576
+aliases:
+- name: Shanghai Public Health Clinical Center
+  kind: english
+  grade: A
+  evidence:
+  - url: https://shmc.fudan.edu.cn/eng/2094/list.htm
+    accessed: '2026-09-05'

@@ -1,0 +1,189 @@
+﻿rank,id,official_name,province,candidate_alias,kind,suggested_grade,campus,evidence_url,accessed,note,decision
+101,CNH-33-0028,浙江大学医学院附属妇产科医院,浙江省,"Women's Hospital, School of Medicine, Zhejiang University",english,B,,https://ror.org/042t7yh44,2026-09-05,ROR 参考线索（需核验）,Y
+101,CNH-33-0028,浙江大学医学院附属妇产科医院,浙江省,Zhejiang Women's Hospital,english_variant,B,,https://ror.org/042t7yh44,2026-09-05,ROR 参考线索（需核验）,Y
+102,CNH-41-0041,安阳市肿瘤医院,河南省,Anyang Tumor Hospital,english,B,,https://ror.org/01hs21r74,2026-09-05,ROR 参考线索（需核验）,Y
+103,CNH-41-0021,新乡市中心医院,河南省,Xinxiang Central Hospital,english,B,,https://ror.org/006zn6z18,2026-09-05,ROR 参考线索（需核验）,Y
+103,CNH-41-0021,新乡市中心医院,河南省,Xinxiang City Center Hospital,english_variant,B,,https://ror.org/006zn6z18,2026-09-05,ROR 参考线索（需核验）,Y
+104,CNH-44-0049,深圳市儿童医院,广东省,Shenzhen Children's Hospital,english,B,,https://ror.org/0409k5a27,2026-09-05,ROR 参考线索（需核验）,Y
+105,CNH-44-0069,粤北人民医院,广东省,People's Hospital of Shantou University,english,B,,https://ror.org/0149pmh27,2026-09-05,机构张冠李戴：粤北人民医院在韶关，非汕头大学,N
+105,CNH-44-0069,粤北人民医院,广东省,Yue Bei People's Hospital,english_variant,B,,https://ror.org/0149pmh27,2026-09-05,ROR 参考线索（需核验）,Y
+106,CNH-62-0001,甘肃省人民医院,甘肃省,Gansu Provincial Hospital,english,B,,https://ror.org/02axars19,2026-09-05,ROR 参考线索（需核验）,Y
+107,CNH-63-0001,青海大学附属医院,青海省,QUAH,short_name,B,,https://ror.org/000j1tr86,2026-09-05,ROR 参考线索（需核验）,Y
+107,CNH-63-0001,青海大学附属医院,青海省,Qinghai University Affiliated Hospital,english,B,,https://ror.org/000j1tr86,2026-09-05,ROR 参考线索（需核验）,Y
+108,CNH-13-0007,河北省人民医院,河北省,Hebei General Hospital,english,B,,https://ror.org/01nv7k942,2026-09-05,ROR 参考线索（需核验）,Y
+109,CNH-36-0018,赣州市人民医院,江西省,Ganzhou People's Hospital,english,B,,https://ror.org/00r398124,2026-09-05,ROR 参考线索（需核验）,Y
+110,CNH-13-0010,河北医科大学第四医院（河北省肿瘤医院）,河北省,河北医大四院,short_name,C,,,,行业高频简称,Y
+110,CNH-13-0010,河北医科大学第四医院（河北省肿瘤医院）,河北省,河北四院,short_name,C,,,,行业常用简称,Y
+110,CNH-13-0010,河北医科大学第四医院（河北省肿瘤医院）,河北省,Fourth Hospital of Hebei Medical University,english,B,,https://ror.org/01mdjbm03,2026-09-05,ROR 参考线索（需核验）,Y
+110,CNH-13-0010,河北医科大学第四医院（河北省肿瘤医院）,河北省,Tumor Hospital of Hebei,english_variant,B,,https://ror.org/01mdjbm03,2026-09-05,ROR 参考线索（需核验）,Y
+111,CNH-44-0001,广东省中医院（广州中医药大学第二附属医院）,广东省,Guangdong Provincial Hospital of Traditional Chinese Medicine,english,B,,https://ror.org/01gb3y148,2026-09-05,ROR 参考线索（需核验）,Y
+111,CNH-44-0001,广东省中医院（广州中医药大学第二附属医院）,广东省,Second Affiliated Hospital of Guangzhou University of Traditional Chinese Medicine,english_variant,B,,https://ror.org/01gb3y148,2026-09-05,ROR 参考线索（需核验）,Y
+112,CNH-31-0019,上海中医药大学附属龙华医院,上海市,Longhua Hospital Shanghai University of Traditional Chinese Medicine,english,B,,https://ror.org/016yezh07,2026-09-05,ROR 参考线索（需核验）,Y
+113,CNH-12-0018,天津市第三中心医院,天津市,Tianjin Third Central Hospital,english,B,,https://ror.org/00911j719,2026-09-05,ROR 参考线索（需核验）,Y
+114,CNH-31-0005,上海交通大学医学院附属新华医院,上海市,上海新华医院,short_name,C,,,,行业高频简称,Y
+114,CNH-31-0005,上海交通大学医学院附属新华医院,上海市,新华医院,short_name,C,,,,行业常用简称,Y
+114,CNH-31-0005,上海交通大学医学院附属新华医院,上海市,"Xinhua Hospital, Shanghai Jiao Tong University School of Medicine",english,C,,,,建议核对官网升级A级,Y
+114,CNH-31-0005,上海交通大学医学院附属新华医院,上海市,XinHua Hospital,english,B,,https://ror.org/04dzvks42,2026-09-05,ROR 参考线索（需核验）,Y
+115,CNH-44-0030,广州医科大学附属第一医院,广东省,广医一院,short_name,C,,,,呼吸领域高频简称,Y
+115,CNH-44-0030,广州医科大学附属第一医院,广东省,广州呼吸健康研究院,parallel_name,C,,,,研究院为院内机构，原表备注即未定是否按医院级收录,N
+116,CNH-15-0004,赤峰市医院,内蒙古自治区,Chifeng Municipal Hospital,english,B,,https://ror.org/02j136k79,2026-09-05,ROR 参考线索（需核验）,Y
+117,CNH-21-0024,沈阳市第六人民医院（沈阳市传染病医院）,辽宁省,The Sixth People's Hospital of Shenyang,english,B,,https://ror.org/0524grj14,2026-09-05,ROR 参考线索（需核验）,Y
+118,CNH-51-0001,成都市妇女儿童中心医院,四川省,Chengdu Women's and Children's Central Hospital,english,B,,https://ror.org/008x2am79,2026-09-05,ROR 参考线索（需核验）,Y
+119,CNH-21-0004,中国医科大学附属第一医院,辽宁省,中国医大一院,short_name,C,,,,行业高频简称,Y
+119,CNH-21-0004,中国医科大学附属第一医院,辽宁省,医大一院,short_name,C,,,,跨省通用简称，歧义不可控；同机构已收‘中国医大一院’,N
+119,CNH-21-0004,中国医科大学附属第一医院,辽宁省,First Affiliated Hospital of China Medical University,english_variant,B,,https://ror.org/04wjghj95,2026-09-05,ROR 参考线索（需核验）,Y
+120,CNH-31-0068,上海市儿童医院,上海市,Shanghai Children's Hospital,english,B,,https://ror.org/05pea1m70,2026-09-05,ROR 参考线索（需核验）,Y
+120,CNH-31-0068,上海市儿童医院,上海市,Underprivileged Children's Hospital,english_variant,B,,https://ror.org/05pea1m70,2026-09-05,冷僻历史英文名，误匹配风险高,N
+121,CNH-33-0035,杭州市肿瘤医院,浙江省,Hangzhou Cancer Hospital,english,B,,https://ror.org/05psp9534,2026-09-05,ROR 参考线索（需核验）,Y
+122,CNH-12-0006,泰达国际心血管病医院,天津市,TEDA International Cardiovascular Hospital,english,B,,https://ror.org/0247xav12,2026-09-05,ROR 参考线索（需核验）,Y
+123,CNH-37-0058,济宁市第一人民医院,山东省,Jining First People's Hospital,english,B,,https://ror.org/04gs6v336,2026-09-05,ROR 参考线索（需核验）,Y
+123,CNH-37-0058,济宁市第一人民医院,山东省,Third Branch of Shandong Provincial Hospital,english_variant,B,,https://ror.org/04gs6v336,2026-09-05,分院旧称作别名，易与山东省立医院混淆,N
+123,CNH-37-0058,济宁市第一人民医院,山东省,United Church of Christ Barco Gate Hospital,english_variant,B,,https://ror.org/04gs6v336,2026-09-05,冷僻历史英文名，误匹配风险高,N
+124,CNH-42-0010,武汉市中西医结合医院（武汉市第一医院）,湖北省,Wuhan No.1 Hospital,english,B,,https://ror.org/021ty3131,2026-09-05,ROR 参考线索（需核验）,Y
+125,CNH-65-0006,新疆医科大学第一附属医院,新疆维吾尔自治区,First Affiliated Hospital of Xinjiang Medical University,english,B,,https://ror.org/02qx1ae98,2026-09-05,ROR 参考线索（需核验）,Y
+126,CNH-44-0016,深圳市第三人民医院,广东省,Shenzhen Third People’s Hospital,official_variant,B,,https://ror.org/04xfsbk97,2026-09-05,ROR 参考线索（需核验）,Y
+127,CNH-32-0065,苏州大学附属第一医院,江苏省,苏大附一院,short_name,C,,,,血液领域高频简称,Y
+127,CNH-32-0065,苏州大学附属第一医院,江苏省,苏大附一,short_name,C,,,,行业高频简称,Y
+128,CNH-33-0039,绍兴市人民医院,浙江省,Shaoxing People's Hospital,english,B,,https://ror.org/05v58y004,2026-09-05,ROR 参考线索（需核验）,Y
+129,CNH-35-0012,福建省漳州市医院,福建省,Zhangzhou Municipal Hospital of Fujian Province,english,B,,https://ror.org/01cny4f98,2026-09-05,ROR 参考线索（需核验）,Y
+130,CNH-37-0020,山东第一医科大学第一附属医院（山东省千佛山医院）,山东省,Shandong Provincial QianFoShan Hospital,english,B,,https://ror.org/03wnrsb51,2026-09-05,ROR 参考线索（需核验）,Y
+131,CNH-37-0024,威海市立医院,山东省,Weihai Municipal Hospital,english,B,,https://ror.org/03vpa9q11,2026-09-05,ROR 参考线索（需核验）,Y
+132,CNH-42-0003,十堰市太和医院,湖北省,Taihe Hospital,english,B,,https://ror.org/02ftdsn70,2026-09-05,ROR 参考线索（需核验）,Y
+132,CNH-42-0003,十堰市太和医院,湖北省,Yunyang Region People's Hospital,english_variant,B,,https://ror.org/02ftdsn70,2026-09-05,ROR 参考线索（需核验）,Y
+134,CNH-11-0033,首都医科大学附属北京儿童医院,北京市,北京儿童医院,short_name,A,,https://ncrcr.bch.com.cn/Doctors/Main/ExpertTeamIndex/1005,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,Y
+134,CNH-11-0033,首都医科大学附属北京儿童医院,北京市,北平私立儿童医院,historical,A,,https://ncrcr.bch.com.cn/Doctors/Main/ExpertTeamIndex/1005,2026-09-04,Migrated from v0.4 seed_source_reviewed; pending re-confirmation,Y
+134,CNH-11-0033,首都医科大学附属北京儿童医院,北京市,Beijing Children’s Hospital,official_variant,B,,https://ror.org/04skmn292,2026-09-05,ROR 参考线索（需核验）,Y
+135,CNH-44-0081,揭阳市人民医院（中山大学附属揭阳医院）,广东省,Jieyang People's Hospital,english,B,,https://ror.org/03mpy3k07,2026-09-05,ROR 参考线索（需核验）,Y
+135,CNH-44-0081,揭阳市人民医院（中山大学附属揭阳医院）,广东省,Sun Yat-sen University Affiliated Jieyang Hospital,english_variant,B,,https://ror.org/03mpy3k07,2026-09-05,ROR 参考线索（需核验）,Y
+136,CNH-13-0041,华北理工大学附属医院,河北省,North China University of Science and Technology Affiliated Hospital,english,B,,https://ror.org/015kdfj59,2026-09-05,ROR 参考线索（需核验）,Y
+137,CNH-32-0018,南通市第一人民医院,江苏省,Affiliated Hospital 2 of Nantong University,english,B,,https://ror.org/05pdn2z45,2026-09-05,ROR 参考线索（需核验）,Y
+137,CNH-32-0018,南通市第一人民医院,江苏省,Nantong First People’s Hospital,official_variant,B,,https://ror.org/05pdn2z45,2026-09-05,ROR 参考线索（需核验）,Y
+137,CNH-32-0018,南通市第一人民医院,江苏省,Second Affiliated Hospital of Nantong University,english_variant,B,,https://ror.org/05pdn2z45,2026-09-05,ROR 参考线索（需核验）,Y
+137,CNH-32-0018,南通市第一人民医院,江苏省,第一人民医院,official_variant,B,,https://ror.org/05pdn2z45,2026-09-05,全国通用裸名，不可解析,N
+138,CNH-36-0022,江西省儿童医院,江西省,Jiangxi Provincial Children's Hospital,english,B,,https://ror.org/03tws3217,2026-09-05,ROR 参考线索（需核验）,Y
+139,CNH-43-0032,长沙市第一医院,湖南省,The First Hospital of Changsha,english,B,,https://ror.org/01sy5t684,2026-09-05,ROR 参考线索（需核验）,Y
+140,CNH-44-0048,广州医科大学附属市八医院(广州市第八人民医院、广州市肝病医院、广州市第八人民医院互联网医院）,广东省,广州市第八人民医院互联网医院,official_variant,B,,https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100,2026-09-05,ROR 参考线索（需核验）,Y
+140,CNH-44-0048,广州医科大学附属市八医院(广州市第八人民医院、广州市肝病医院、广州市第八人民医院互联网医院）,广东省,Guangzhou Eighth People's Hospital,english,B,,https://ror.org/0534awx66,2026-09-05,ROR 参考线索（需核验）,Y
+141,CNH-21-0022,中国医科大学附属盛京医院,辽宁省,盛京医院,short_name,C,,,,行业高频简称,Y
+141,CNH-21-0022,中国医科大学附属盛京医院,辽宁省,中国医科大学附属第二医院,historical,C,,,,旧称，建议核对院史升A级,Y
+141,CNH-21-0022,中国医科大学附属盛京医院,辽宁省,Sheng Jing Hospital,english_variant,B,,https://ror.org/0202bj006,2026-09-05,ROR 参考线索（需核验）,Y
+142,CNH-31-0032,复旦大学附属妇产科医院,上海市,Obstetrics and Gynecology Hospital of Fudan University,english_variant,B,,https://ror.org/04rhdtb47,2026-09-05,ROR 参考线索（需核验）,Y
+142,CNH-31-0032,复旦大学附属妇产科医院,上海市,Shanghai Red House Obstetrics and Gynecology Hospital,english_variant,B,,https://ror.org/04rhdtb47,2026-09-05,ROR 参考线索（需核验）,Y
+143,CNH-12-0014,天津市中西医结合医院（天津市南开医院）,天津市,Tianjin Nankai Hospital,english,B,,https://ror.org/00hq79z10,2026-09-05,ROR 参考线索（需核验）,Y
+144,CNH-21-0016,大连理工大学附属中心医院（大连市中心医院）,辽宁省,Dalian Municipal Central Hospital,english,B,,https://ror.org/01n6v0a11,2026-09-05,ROR 参考线索（需核验）,Y
+145,CNH-32-0003,无锡市第二人民医院,江苏省,Wuxi No.2 People's Hospital,english,B,,https://ror.org/0399zkh42,2026-09-05,ROR 参考线索（需核验）,Y
+146,CNH-34-0001,安徽医科大学第二附属医院,安徽省,Second Affiliated Hospital of Anhui Medical University,english,B,,https://ror.org/047aw1y82,2026-09-05,ROR 参考线索（需核验）,Y
+146,CNH-34-0001,安徽医科大学第二附属医院,安徽省,Second Hospital of Anhui Medical University,english_variant,B,,https://ror.org/047aw1y82,2026-09-05,ROR 参考线索（需核验）,Y
+147,CNH-37-0040,枣庄市立医院,山东省,Zaozhuang Municipal Hospital,english,B,,https://ror.org/01nvdh647,2026-09-05,ROR 参考线索（需核验）,Y
+148,CNH-51-0013,首都医科大学附属北京安贞医院南充医院 (南充市中心医院),四川省,Kawakita Hospital,english,B,,https://ror.org/05n50qc07,2026-09-05,冷僻历史英文名（川北医院旧称），误匹配风险高,N
+148,CNH-51-0013,首都医科大学附属北京安贞医院南充医院 (南充市中心医院),四川省,Nanchong Central Hospital,english_variant,B,,https://ror.org/05n50qc07,2026-09-05,ROR 参考线索（需核验）,Y
+149,CNH-31-0021,上海市浦东医院,上海市,Pudong Medical Center,english,B,,https://ror.org/02nptez24,2026-09-05,ROR 参考线索（需核验）,Y
+149,CNH-31-0021,上海市浦东医院,上海市,Shanghai Pudong Hospital,english_variant,B,,https://ror.org/02nptez24,2026-09-05,ROR 参考线索（需核验）,Y
+150,CNH-33-0036,金华市中心医院,浙江省,Jinhua Central Hospital,english,B,,https://ror.org/04z13ha89,2026-09-05,ROR 参考线索（需核验）,Y
+151,CNH-37-0025,山东中医药大学附属医院,山东省,Affiliated Hospital of Shandong University of Traditional Chinese Medicine,english,B,,https://ror.org/052q26725,2026-09-05,ROR 参考线索（需核验）,Y
+152,CNH-41-0032,河南省传染病医院（郑州市第六人民医院）,河南省,The Sixth People's Hospital of Zhengzhou,english,B,,https://ror.org/046znv447,2026-09-05,ROR 参考线索（需核验）,Y
+152,CNH-41-0032,河南省传染病医院（郑州市第六人民医院）,河南省,Zhengzhou Infectious Disease Hospital,english_variant,B,,https://ror.org/046znv447,2026-09-05,ROR 参考线索（需核验）,Y
+152,CNH-41-0032,河南省传染病医院（郑州市第六人民医院）,河南省,Zhengzhou Isolation Hospital,english_variant,B,,https://ror.org/046znv447,2026-09-05,ROR 参考线索（需核验）,Y
+153,CNH-43-0036,娄底市中心医院,湖南省,Loudi Central Hospital,english,B,,https://ror.org/04jref587,2026-09-05,ROR 参考线索（需核验）,Y
+154,CNH-44-0051,汕头市中心医院,广东省,Affiliated Hospital of Shantou,english,B,,https://ror.org/04jmrra88,2026-09-05,残缺名，且易与汕头大学医学院附属医院混淆,N
+154,CNH-44-0051,汕头市中心医院,广东省,Shantou Central Hospital,english_variant,B,,https://ror.org/04jmrra88,2026-09-05,ROR 参考线索（需核验）,Y
+155,CNH-44-0068,珠海市人民医院,广东省,Zhuhai People's Hospital,english,B,,https://ror.org/01k1x3b35,2026-09-05,ROR 参考线索（需核验）,Y
+156,CNH-51-0017,自贡市第一人民医院（自贡市传染病医院）,四川省,Zigong First People's Hospital,english,B,,https://ror.org/04khs3e04,2026-09-05,ROR 参考线索（需核验）,Y
+157,CNH-21-0011,大连医科大学附属第一医院,辽宁省,First Affiliated Hospital of Dalian Medical University,english,B,,https://ror.org/055w74b96,2026-09-05,ROR 参考线索（需核验）,Y
+158,CNH-63-0002,青海省人民医院,青海省,Qinghai Provincial Peoples Hospital,english,B,,https://ror.org/04vtzbx16,2026-09-05,ROR 参考线索（需核验）,Y
+159,CNH-11-0032,航天中心医院,北京市,ASCH,short_name,B,,https://ror.org/01yb3sb52,2026-09-05,ROR 参考线索（需核验）,Y
+159,CNH-11-0032,航天中心医院,北京市,Aerospace Center Hospital,english,B,,https://ror.org/01yb3sb52,2026-09-05,ROR 参考线索（需核验）,Y
+160,CNH-23-0019,黑龙江省医院(黑龙江省中日友谊医院、黑龙江省医院互联网医院）,黑龙江省,黑龙江省医院互联网医院,official_variant,B,,https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100,2026-09-05,ROR 参考线索（需核验）,Y
+160,CNH-23-0019,黑龙江省医院(黑龙江省中日友谊医院、黑龙江省医院互联网医院）,黑龙江省,Heilongjiang Provincial Hospital,english,B,,https://ror.org/03qrkhd32,2026-09-05,ROR 参考线索（需核验）,Y
+161,CNH-32-0044,南京市儿童医院,江苏省,Nanjing Children's Hospital,english,B,,https://ror.org/000xvke80,2026-09-05,ROR 参考线索（需核验）,Y
+162,CNH-33-0055,台州市第一人民医院,浙江省,First People's Hospital Taizhou,english,B,,https://ror.org/04jyt7608,2026-09-05,ROR 参考线索（需核验）,Y
+162,CNH-33-0055,台州市第一人民医院,浙江省,Hospital of Wenzhou Medical College Huangyan,english_variant,B,,https://ror.org/04jyt7608,2026-09-05,冷僻历史英文名，误匹配风险高,N
+162,CNH-33-0055,台州市第一人民医院,浙江省,Taizhou First People's Hospital,english_variant,B,,https://ror.org/04jyt7608,2026-09-05,ROR 参考线索（需核验）,Y
+163,CNH-44-0060,深圳市康宁医院,广东省,Shenzhen KangNing Hospital,english,B,,https://ror.org/02skpkw64,2026-09-05,ROR 参考线索（需核验）,Y
+164,CNH-45-0039,梧州市红十字会医院,广西壮族自治区,Wuzhou Red Cross Hospital,english,B,,https://ror.org/059wqqf58,2026-09-05,ROR 参考线索（需核验）,Y
+165,CNH-51-0025,西南医科大学附属中医医院,四川省,Affiliated Hospital of Southwest Medical University,english,B,,https://ror.org/0014a0n68,2026-09-05,机构张冠李戴：此为西南医大附属医院，非附属中医医院,N
+166,CNH-61-0018,西安市中心医院,陕西省,Xian Central Hospital,english,B,,https://ror.org/004cdc714,2026-09-05,ROR 参考线索（需核验）,Y
+167,CNH-32-0073,苏州市第五人民医院,江苏省,The Fifth People’s Hospital of Suzhou,official_variant,B,,https://ror.org/05jy72h47,2026-09-05,ROR 参考线索（需核验）,Y
+168,CNH-32-0074,盐城市第一人民医院,江苏省,Yancheng First People's Hospital,english,B,,https://ror.org/02rbkz523,2026-09-05,ROR 参考线索（需核验）,Y
+170,CNH-33-0019,温州市中心医院,浙江省,Wenzhou Cancer Hospital,english,B,,https://ror.org/00w5h0n54,2026-09-05,机构张冠李戴：温州市肿瘤医院为另一机构,N
+170,CNH-33-0019,温州市中心医院,浙江省,Wenzhou Central Hospital,english_variant,B,,https://ror.org/00w5h0n54,2026-09-05,ROR 参考线索（需核验）,Y
+170,CNH-33-0019,温州市中心医院,浙江省,Wenzhou City Central Hospital,english_variant,B,,https://ror.org/00w5h0n54,2026-09-05,ROR 参考线索（需核验）,Y
+170,CNH-33-0019,温州市中心医院,浙江省,Wenzhou No.6 People's Hospital,english_variant,B,,https://ror.org/00w5h0n54,2026-09-05,与温州市中心医院对应关系未证实，疑为他院旧名,N
+171,CNH-41-0033,信阳市中心医院,河南省,Xinyang Central Hospital,english,B,,https://ror.org/03hqvqf51,2026-09-05,ROR 参考线索（需核验）,Y
+172,CNH-42-0027,黄石市中心医院,湖北省,Huangshi Central Hospital,english,B,,https://ror.org/05ncqj764,2026-09-05,ROR 参考线索（需核验）,Y
+172,CNH-42-0027,黄石市中心医院,湖北省,Pu Ai Hospital,english_variant,B,,https://ror.org/05ncqj764,2026-09-05,ROR 参考线索（需核验）,Y
+173,CNH-44-0070,广州医科大学附属脑科医院（广州市惠爱医院、广州市精神病医院、广州市脑科医院）,广东省,Guangzhou Brain Hospital,english,B,,https://ror.org/03k4xgp92,2026-09-05,ROR 参考线索（需核验）,Y
+173,CNH-44-0070,广州医科大学附属脑科医院（广州市惠爱医院、广州市精神病医院、广州市脑科医院）,广东省,Guangzhou Psychiatric Hospital,english_variant,B,,https://ror.org/03k4xgp92,2026-09-05,ROR 参考线索（需核验）,Y
+174,CNH-11-0001,首都医科大学附属北京佑安医院,北京市,北京佑安医院,short_name,C,,,,肝病/感染领域高频简称,Y
+174,CNH-11-0001,首都医科大学附属北京佑安医院,北京市,佑安医院,short_name,C,,,,行业常用简称,Y
+174,CNH-11-0001,首都医科大学附属北京佑安医院,北京市,"Beijing YouAn Hospital, Capital Medical University",english,C,,,,建议核对官网升级A级,Y
+174,CNH-11-0001,首都医科大学附属北京佑安医院,北京市,Beijing YouAn Hospital,english,B,,https://ror.org/04etaja30,2026-09-05,ROR 参考线索（需核验）,Y
+174,CNH-11-0001,首都医科大学附属北京佑安医院,北京市,Youan Hospital of Beijing,english_variant,B,,https://ror.org/04etaja30,2026-09-05,ROR 参考线索（需核验）,Y
+175,CNH-13-0023,衡水市人民医院（哈励逊国际和平医院）,河北省,Harrison International Peace Hospital,english,B,,https://ror.org/03kgydk02,2026-09-05,ROR 参考线索（需核验）,Y
+176,CNH-13-0032,承德医学院附属医院,河北省,Affiliated Hospital of Chengde Medical College,english,B,,https://ror.org/01bgds823,2026-09-05,ROR 参考线索（需核验）,Y
+177,CNH-33-0037,浙江省立同德医院,浙江省,Tongde Hospital of Zhejiang Province,english,B,,https://ror.org/00trnhw76,2026-09-05,ROR 参考线索（需核验）,Y
+178,CNH-34-0038,安徽省儿童医院（安徽省新华医院、安徽省儿科医学研究所、复旦大学附属儿科医院安徽医院）,安徽省,安徽省儿科医学研究所,official_variant,B,,https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100,2026-09-05,ROR 参考线索（需核验）,Y
+178,CNH-34-0038,安徽省儿童医院（安徽省新华医院、安徽省儿科医学研究所、复旦大学附属儿科医院安徽医院）,安徽省,Anhui Provincial Children's Hospital,english,B,,https://ror.org/04je70584,2026-09-05,ROR 参考线索（需核验）,Y
+179,CNH-36-0001,南昌大学第二附属医院,江西省,No.2 Affiliated Hospital of Nanchang University,english,B,,https://ror.org/01nxv5c88,2026-09-05,ROR 参考线索（需核验）,Y
+179,CNH-36-0001,南昌大学第二附属医院,江西省,Second Affiliated Hospital of Nanchang University,english_variant,B,,https://ror.org/01nxv5c88,2026-09-05,ROR 参考线索（需核验）,Y
+180,CNH-42-0026,武汉市第四医院（武汉市普爱医院、武汉市骨科医院）,湖北省,Wuhan Fourth Hospital,english,B,,https://ror.org/00qavst65,2026-09-05,ROR 参考线索（需核验）,Y
+180,CNH-42-0026,武汉市第四医院（武汉市普爱医院、武汉市骨科医院）,湖北省,Wuhan Puai Hospital,english_variant,B,,https://ror.org/00qavst65,2026-09-05,ROR 参考线索（需核验）,Y
+181,CNH-44-0019,广州医科大学附属第二医院,广东省,Second Affiliated Hospital of Guangzhou Medical University,english,B,,https://ror.org/00a98yf63,2026-09-05,ROR 参考线索（需核验）,Y
+182,CNH-53-0017,昆明市儿童医院,云南省,Kunming Children's Hospital,english,B,,https://ror.org/00fjv1g65,2026-09-05,ROR 参考线索（需核验）,Y
+183,CNH-21-0012,辽宁省人民医院,辽宁省,Liaoning Provincial People's Hospital,english,B,,https://ror.org/01n3v7c44,2026-09-05,ROR 参考线索（需核验）,Y
+183,CNH-21-0012,辽宁省人民医院,辽宁省,Worker's Hospital,english_variant,B,,https://ror.org/01n3v7c44,2026-09-05,冷僻历史英文名，误匹配风险高,N
+184,CNH-41-0017,河南省胸科医院,河南省,Henan Provincial Chest Hospital,english,B,,https://ror.org/04d3sf574,2026-09-05,ROR 参考线索（需核验）,Y
+185,CNH-42-0005,武汉市金银潭医院（武汉市传染病医院）,湖北省,Jinyintan Hospital,english,B,,https://ror.org/038p1ty61,2026-09-05,ROR 参考线索（需核验）,Y
+185,CNH-42-0005,武汉市金银潭医院（武汉市传染病医院）,湖北省,Wuhan Jinyintan Hospital,english_variant,B,,https://ror.org/038p1ty61,2026-09-05,ROR 参考线索（需核验）,Y
+185,CNH-42-0005,武汉市金银潭医院（武汉市传染病医院）,湖北省,Wuhan Medical Treatment Center,english_variant,B,,https://ror.org/038p1ty61,2026-09-05,ROR 参考线索（需核验）,Y
+186,CNH-43-0027,常德市第一人民医院,湖南省,The First People's Hospital of Changde,english,B,,https://ror.org/02h2ywm64,2026-09-05,ROR 参考线索（需核验）,Y
+187,CNH-45-0011,南宁市第二人民医院,广西壮族自治区,The Second Nanning People's Hospital,english,B,,https://ror.org/02qmhct90,2026-09-05,ROR 参考线索（需核验）,Y
+188,CNH-53-0003,云南省第一人民医院,云南省,First People's Hospital of Yunnan Province,english,B,,https://ror.org/00c099g34,2026-09-05,ROR 参考线索（需核验）,Y
+189,CNH-11-0036,中国医学科学院肿瘤医院,北京市,医科院肿瘤医院,short_name,C,,,,行业高频简称,Y
+189,CNH-11-0036,中国医学科学院肿瘤医院,北京市,医科院肿瘤,short_name,C,,,,行业高频简称,Y
+189,CNH-11-0036,中国医学科学院肿瘤医院,北京市,中国医学科学院肿瘤医院（国家癌症中心）,official_variant,C,,,,请核对官网,Y
+189,CNH-11-0036,中国医学科学院肿瘤医院,北京市,CICAMS,short_name,B,,https://www.cicams.ac.cn/,,官网缩写,Y
+189,CNH-11-0036,中国医学科学院肿瘤医院,北京市,"National Cancer Center/Cancer Hospital, Chinese Academy of Medical Sciences",english_variant,B,,,,CTG 常见英文写法,Y
+189,CNH-11-0036,中国医学科学院肿瘤医院,北京市,Cancer Hospital of Chinese Academy of Medical Sciences,english_variant,B,,https://ror.org/03x937183,2026-09-05,ROR 参考线索（需核验）,Y
+189,CNH-11-0036,中国医学科学院肿瘤医院,北京市,Ritan Hospital,english_variant,B,,https://ror.org/03x937183,2026-09-05,ROR 参考线索（需核验）,Y
+190,CNH-22-0015,吉林省肿瘤医院,吉林省,Jilin Province Tumor Hospital,english,B,,https://ror.org/00vgek070,2026-09-05,ROR 参考线索（需核验）,Y
+191,CNH-37-0043,滕州市中心人民医院,山东省,Tengzhou Central People's Hospital,english,B,,https://ror.org/03b867n98,2026-09-05,ROR 参考线索（需核验）,Y
+192,CNH-33-0027,浙江大学医学院附属第一医院,浙江省,浙大一院,short_name,C,,,,行业高频简称,Y
+192,CNH-33-0027,浙江大学医学院附属第一医院,浙江省,浙一,short_name,C,,,,行业高频简称,Y
+192,CNH-33-0027,浙江大学医学院附属第一医院,浙江省,浙一医院,short_name,C,,,,行业常用简称,Y
+192,CNH-33-0027,浙江大学医学院附属第一医院,浙江省,浙大一院庆春院区,campus,C,庆春院区,,,院区表述,Y
+192,CNH-33-0027,浙江大学医学院附属第一医院,浙江省,浙大一院之江院区,campus,C,之江院区,,,院区表述,Y
+192,CNH-33-0027,浙江大学医学院附属第一医院,浙江省,浙大一院总部一期,campus,C,总部一期（余杭）,,,院区表述,Y
+192,CNH-33-0027,浙江大学医学院附属第一医院,浙江省,FAHZU,short_name,C,,,,常见英文缩写,Y
+193,CNH-33-0018,浙江大学医学院附属第二医院,浙江省,浙大二院,short_name,C,,,,行业高频简称,Y
+193,CNH-33-0018,浙江大学医学院附属第二医院,浙江省,浙二,short_name,C,,,,行业高频简称,Y
+193,CNH-33-0018,浙江大学医学院附属第二医院,浙江省,浙二医院,short_name,C,,,,行业常用简称,Y
+193,CNH-33-0018,浙江大学医学院附属第二医院,浙江省,浙大二院解放路院区,campus,C,解放路院区,,,院区表述,Y
+193,CNH-33-0018,浙江大学医学院附属第二医院,浙江省,浙大二院滨江院区,campus,C,滨江院区,,,院区表述,Y
+193,CNH-33-0018,浙江大学医学院附属第二医院,浙江省,SAHZU,short_name,C,,,,常见英文缩写,Y
+194,CNH-43-0017,中南大学湘雅二医院,湖南省,湘雅二院,short_name,C,,,,行业高频简称,Y
+194,CNH-43-0017,中南大学湘雅二医院,湖南省,湘雅二医院,short_name,C,,,,行业高频简称,Y
+194,CNH-43-0017,中南大学湘雅二医院,湖南省,湖南医科大学附属第二医院,historical,C,,,,2000年并入中南大学前曾用名，建议核对院史升A级,Y
+195,CNH-43-0002,中南大学湘雅三医院,湖南省,湘雅三院,short_name,C,,,,行业高频简称,Y
+195,CNH-43-0002,中南大学湘雅三医院,湖南省,湘雅三医院,short_name,C,,,,行业常用简称,Y
+196,CNH-42-0028,华中科技大学同济医学院附属同济医院,湖北省,武汉同济医院,short_name,C,,,,行业高频简称,Y
+196,CNH-42-0028,华中科技大学同济医学院附属同济医院,湖北省,华中同济医院,short_name,C,,,,行业常用简称,Y
+196,CNH-42-0028,华中科技大学同济医学院附属同济医院,湖北省,同济医院,short_name,C,,,,跨机构同名（汉/沪同济），裸名不可解析,N
+196,CNH-42-0028,华中科技大学同济医学院附属同济医院,湖北省,同济医科大学附属同济医院,historical,C,,,,2000年前曾用名，建议核对院史升A级,Y
+196,CNH-42-0028,华中科技大学同济医学院附属同济医院,湖北省,"Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology",english,C,,,,建议核对官网升级A级,Y
+197,CNH-37-0004,山东大学齐鲁医院,山东省,齐鲁医院,short_name,C,,,,行业高频简称,Y
+197,CNH-37-0004,山东大学齐鲁医院,山东省,山大齐鲁医院,short_name,C,,,,行业常用简称,Y
+197,CNH-37-0004,山东大学齐鲁医院,山东省,山东医科大学附属医院,historical,C,,,,2000年前曾用名，建议核对院史升A级,Y
+198,CNH-11-0031,中国人民解放军总医院第一医学中心,北京市,301医院,short_name,C,,,,行业高频简称（解放军总医院主院区/第一医学中心）,Y
+198,CNH-11-0031,中国人民解放军总医院第一医学中心,北京市,北京301医院,short_name,C,,,,行业常用简称,Y
+198,CNH-11-0031,中国人民解放军总医院第一医学中心,北京市,解放军总医院第一医学中心,short_name,C,,,,行业常用简称,Y
+198,CNH-11-0031,中国人民解放军总医院第一医学中心,北京市,中国人民解放军总医院,historical,C,,,,重组分医学中心前总称，需注意与第五/七/八医学中心区分,Y
+198,CNH-11-0031,中国人民解放军总医院第一医学中心,北京市,Chinese PLA General Hospital,english,C,,,,CTG 常见英文名，建议核对官网,Y
+199,CNH-11-0006,中国人民解放军总医院第五医学中心,北京市,302医院,short_name,C,,,,原解放军第302医院（现第五医学中心南院区），临床肝病/肿瘤常用简称,Y
+199,CNH-11-0006,中国人民解放军总医院第五医学中心,北京市,307医院,short_name,C,,,,原解放军第307医院（现第五医学中心北院区），血液/肿瘤常用简称,Y
+199,CNH-11-0006,中国人民解放军总医院第五医学中心,北京市,解放军总医院第五医学中心,short_name,C,,,,行业常用简称,Y
+199,CNH-11-0006,中国人民解放军总医院第五医学中心,北京市,中国人民解放军第302医院,historical,C,,,,2018年整合前曾用名,Y
+199,CNH-11-0006,中国人民解放军总医院第五医学中心,北京市,中国人民解放军第307医院,historical,C,,,,2018年整合前曾用名,Y
+200,CNH-11-0024,首都医科大学宣武医院,北京市,宣武医院,short_name,C,,,,神经领域高频简称,Y
+200,CNH-11-0024,首都医科大学宣武医院,北京市,北京宣武医院,short_name,C,,,,行业常用简称,Y
+200,CNH-11-0024,首都医科大学宣武医院,北京市,Xuanwu Hospital Capital Medical University,english,C,,,,建议核对官网升级A级,Y

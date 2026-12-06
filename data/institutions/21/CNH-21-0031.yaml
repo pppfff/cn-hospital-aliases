@@ -1,0 +1,16 @@
+id: CNH-21-0031
+name: 沈阳市第四人民医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000873
+  status: filed
+  cfdi_company_id: 698C53F4C0A803330FEB1F8E3EA3B91B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-698c53f4c0a803330feb1f8e3ea3b91b
+  ror: https://ror.org/05m9m3d82

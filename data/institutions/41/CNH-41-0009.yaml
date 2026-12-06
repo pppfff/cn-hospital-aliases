@@ -1,0 +1,15 @@
+id: CNH-41-0009
+name: 焦作市第二人民医院
+province: 河南省
+city: 焦作市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000093
+  status: filed
+  cfdi_company_id: ABBF980CC0A8033379128DAA1AF12D86
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-abbf980cc0a8033379128daa1af12d86

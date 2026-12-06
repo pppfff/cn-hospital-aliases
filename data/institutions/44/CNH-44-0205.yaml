@@ -1,0 +1,15 @@
+id: CNH-44-0205
+name: 普宁华侨医院
+province: 广东省
+city: 普宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000126
+  status: filed
+  cfdi_company_id: F8646FE5C0A803331597EB046F75DF88
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f8646fe5c0a803331597eb046f75df88

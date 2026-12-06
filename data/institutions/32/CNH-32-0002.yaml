@@ -1,0 +1,15 @@
+id: CNH-32-0002
+name: 南京高新医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000168
+  status: filed
+  cfdi_company_id: C54BCA2BC0A8033345D4151F9DC43748
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c54bca2bc0a8033345d4151f9dc43748

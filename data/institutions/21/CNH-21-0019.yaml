@@ -1,0 +1,15 @@
+id: CNH-21-0019
+name: 锦州医科大学附属第一医院
+province: 辽宁省
+city: 锦州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000434
+  status: filed
+  cfdi_company_id: C8FD0071C0A803330E206A19720E11C1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c8fd0071c0a803330e206a19720e11c1

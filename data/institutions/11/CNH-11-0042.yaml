@@ -1,0 +1,36 @@
+id: CNH-11-0042
+name: 中日友好医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000419
+  status: filed
+  cfdi_company_id: AA1EE30BC0A80333230B8748F2D0263C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+english_name: China-Japan Friendship Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-aa1ee30bc0a80333230b8748f2d0263c
+  ror: https://ror.org/037cjxp13
+aliases:
+- name: China-Japan Friendship Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
+    accessed: '2026-09-05'
+- name: 中日医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: CJFH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/037cjxp13
+    accessed: '2026-09-05'

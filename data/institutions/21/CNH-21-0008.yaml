@@ -1,0 +1,15 @@
+id: CNH-21-0008
+name: 大连大学附属中山医院
+province: 辽宁省
+city: 大连市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000269
+  status: filed
+  cfdi_company_id: 0134209CC0A803333F9D3F2FF5E6D540
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0134209cc0a803333f9d3f2ff5e6d540

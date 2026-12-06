@@ -1,0 +1,26 @@
+id: CNH-44-0051
+name: 汕头市中心医院
+province: 广东省
+city: 汕头市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000444
+  status: filed
+  cfdi_company_id: 473FE7D4C0A80333369E1812752D6F58
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-473fe7d4c0a80333369e1812752d6f58
+  ror: https://ror.org/04jmrra88
+aliases:
+- name: Affiliated Hospital of Shantou
+  status: rejected
+  reason: 残缺名，且易与汕头大学医学院附属医院混淆
+- name: Shantou Central Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04jmrra88
+    accessed: '2026-09-05'

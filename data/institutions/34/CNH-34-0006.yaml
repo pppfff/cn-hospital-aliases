@@ -1,0 +1,56 @@
+id: CNH-34-0006
+name: 安徽医科大学第一附属医院
+province: 安徽省
+city: 合肥市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000441
+  status: filed
+  cfdi_company_id: F9225458C0A8033321F824BBB774A21F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+english_name: The First Affiliated Hospital of Anhui Medical University
+identifiers:
+  legacy_v04: cnha-cfdi-f9225458c0a8033321f824bbb774a21f
+  ror: https://ror.org/03t1yn780
+aliases:
+- name: 安医大一附院
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://www.ayfy.com/info/1196/14417.htm
+    accessed: '2026-09-05'
+- name: 安医附院
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://www.ayfy.com/info/1196/14417.htm
+    accessed: '2026-09-05'
+- name: 安医
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://www.ayfy.com/info/1196/14417.htm
+    accessed: '2026-09-05'
+- name: AYFY
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://www.ayfy.com/info/1196/14417.htm
+    accessed: '2026-09-05'
+- name: 安徽医学院附属医院
+  kind: historical
+  grade: A
+  valid_from: '1952'
+  valid_to: '1985'
+  evidence:
+  - url: https://www.ayfy.com/yyjs/lsyg.htm
+    accessed: '2026-09-05'
+- name: The First Affiliated Hospital of Anhui Medical University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.ayfy.com/info/1196/14417.htm
+    accessed: '2026-09-05'

@@ -1,0 +1,30 @@
+id: CNH-31-0021
+name: 上海市浦东医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000243
+  status: filed
+  cfdi_company_id: A15CC9CBC0A8033339BD35FD623E7255
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a15cc9cbc0a8033339bd35fd623e7255
+  ror: https://ror.org/02nptez24
+aliases:
+- name: Pudong Medical Center
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02nptez24
+    accessed: '2026-09-05'
+- name: Shanghai Pudong Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02nptez24
+    accessed: '2026-09-05'
+english_name: Pudong Medical Center

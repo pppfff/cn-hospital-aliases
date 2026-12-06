@@ -1,0 +1,28 @@
+id: CNH-15-0016
+name: 北京中医医院内蒙古医院（巴彦淖尔市中医医院、巴彦淖尔市中医药研究所）
+province: 内蒙古自治区
+city: 巴彦淖尔市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000026
+  status: filed
+  cfdi_company_id: 6F0F5FCBC0A80333441420E40A83ED4B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6f0f5fcbc0a80333441420e40a83ed4b
+aliases:
+- name: 巴彦淖尔市中医医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'
+- name: 北京中医医院内蒙古医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'

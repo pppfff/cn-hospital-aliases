@@ -1,0 +1,16 @@
+id: CNH-32-0022
+name: 淮安市第二人民医院
+province: 江苏省
+city: 淮安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000566
+  status: filed
+  cfdi_company_id: C5606AE5C0A80333747962D788FB303B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c5606ae5c0a80333747962d788fb303b
+  ror: https://ror.org/02sqxcg48

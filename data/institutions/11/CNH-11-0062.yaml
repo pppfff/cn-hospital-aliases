@@ -1,0 +1,15 @@
+id: CNH-11-0062
+name: 北京和睦家医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000918
+  status: filed
+  cfdi_company_id: B170E259C0A8033340CDBB0CAB4D98D9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b170e259c0a8033340cdbb0cab4d98d9

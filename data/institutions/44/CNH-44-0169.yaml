@@ -1,0 +1,15 @@
+id: CNH-44-0169
+name: 珠海市中西医结合医院
+province: 广东省
+city: 珠海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000004
+  status: filed
+  cfdi_company_id: 1D884979C0A8033345BEF700CB1D1D72
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1d884979c0a8033345bef700cb1d1d72

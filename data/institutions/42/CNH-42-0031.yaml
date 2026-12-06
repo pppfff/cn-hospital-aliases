@@ -1,0 +1,16 @@
+id: CNH-42-0031
+name: 中国人民解放军中部战区总医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000619
+  status: filed
+  cfdi_company_id: 93522BD2C0A803336E15782F2702AF34
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-93522bd2c0a803336e15782f2702af34
+  ror: https://ror.org/030ev1m28

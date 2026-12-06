@@ -1,0 +1,15 @@
+id: CNH-37-0115
+name: 临沂市精神卫生中心（临沂市第四人民医院）
+province: 山东省
+city: 临沂市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000125
+  status: filed
+  cfdi_company_id: FEC318CDC0A803334C85C8B1E407DD09
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fec318cdc0a803334c85c8b1e407dd09

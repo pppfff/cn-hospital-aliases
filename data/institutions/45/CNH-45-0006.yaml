@@ -1,0 +1,15 @@
+id: CNH-45-0006
+name: 南宁市第一人民医院
+province: 广西壮族自治区
+city: 南宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000397
+  status: filed
+  cfdi_company_id: A090CB81C0A80333331FE495FBFCD2B2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a090cb81c0a80333331fe495fbfcd2b2

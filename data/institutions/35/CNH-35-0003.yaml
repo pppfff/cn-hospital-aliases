@@ -1,0 +1,15 @@
+id: CNH-35-0003
+name: 厦门莲花医院
+province: 福建省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000009
+  status: filed
+  cfdi_company_id: 03C69237C0A80333202442A9D46FA5E6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-03c69237c0a80333202442a9d46fa5e6

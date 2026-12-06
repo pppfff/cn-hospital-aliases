@@ -1,0 +1,15 @@
+id: CNH-41-0093
+name: 焦作煤业（集团）有限责任公司中央医院
+province: 河南省
+city: 焦作市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000250
+  status: filed
+  cfdi_company_id: 64E60A39C0A803334ED8FF452F6473FD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-64e60a39c0a803334ed8ff452f6473fd

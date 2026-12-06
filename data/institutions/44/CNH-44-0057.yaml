@@ -1,0 +1,15 @@
+id: CNH-44-0057
+name: 梅州市人民医院（黄塘医院、梅州市医学科学院）
+province: 广东省
+city: 梅州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000527
+  status: filed
+  cfdi_company_id: 47197C41C0A80333363AB11071F07D10
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-47197c41c0a80333363ab11071f07d10

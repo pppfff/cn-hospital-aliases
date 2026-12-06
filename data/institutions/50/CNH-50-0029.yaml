@@ -1,0 +1,15 @@
+id: CNH-50-0029
+name: 重庆市妇幼保健院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000022
+  status: filed
+  cfdi_company_id: DA432E13C0A8033315BCCE698F7AA3BD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-da432e13c0a8033315bcce698f7aa3bd

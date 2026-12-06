@@ -1,0 +1,15 @@
+id: CNH-11-0084
+name: 北京京都儿童医院有限公司
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000205
+  status: filed
+  cfdi_company_id: DEA693BDC0A8033373572A6D33B80F01
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dea693bdc0a8033373572a6d33b80f01

@@ -1,0 +1,15 @@
+id: CNH-21-0041
+name: 辽宁省健康产业集团阜新矿总医院
+province: 辽宁省
+city: 阜新市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000132
+  status: filed
+  cfdi_company_id: 418943CAC0A803330CD481989EF321C8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-418943cac0a803330cd481989ef321c8

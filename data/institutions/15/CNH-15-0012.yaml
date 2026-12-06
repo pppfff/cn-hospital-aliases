@@ -1,0 +1,15 @@
+id: CNH-15-0012
+name: 内蒙古自治区第四医院
+province: 内蒙古自治区
+city: 呼和浩特市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000139
+  status: filed
+  cfdi_company_id: 08A88FFBC0A80333301D7C9454703702
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-08a88ffbc0a80333301d7c9454703702

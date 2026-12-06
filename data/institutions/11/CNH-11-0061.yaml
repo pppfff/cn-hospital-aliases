@@ -1,0 +1,72 @@
+id: CNH-11-0061
+name: 北京大学第一医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000910
+  status: filed
+  cfdi_company_id: 88D3B2B8C0A803331B12A6CC08D63A3F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+english_name: Peking University First Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-88d3b2b8c0a803331b12a6cc08d63a3f
+  ror: https://ror.org/02z1vqm45
+aliases:
+- name: 北大医院
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://www.pkufh.com/News/Articles/ProtectedIndex/1198?isPreview=False
+    accessed: '2026-09-05'
+- name: 北京医科大学校附属医院
+  kind: historical
+  grade: A
+  evidence:
+  - url: https://www.pkufh.com/News/Articles/ProtectedIndex/1198?isPreview=False
+    accessed: '2026-09-05'
+- name: 北平大学医学院附属医院
+  kind: historical
+  grade: A
+  evidence:
+  - url: https://www.pkufh.com/News/Articles/ProtectedIndex/1198?isPreview=False
+    accessed: '2026-09-05'
+- name: Peking University First Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://research.bjmu.edu.cn/jdpt/jdml/bwjkyjd/jybzdsys/db6fda93d7b548ee841293259ba29f77.htm
+    accessed: '2026-09-05'
+- name: 北大一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 北医一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 北京医科大学第一医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2000年前曾用名
+- name: PKUFH
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常见英文缩写
+- name: Beida Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02z1vqm45
+    accessed: '2026-09-05'

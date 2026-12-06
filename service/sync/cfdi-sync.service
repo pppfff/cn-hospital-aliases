@@ -1,0 +1,12 @@
+[Unit]
+Description=Monthly CFDI drug-trial institution sync and PR generator
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/cn-hospital-aliases/repo
+EnvironmentFile=/opt/cn-hospital-aliases/sync.env
+ExecStart=/bin/bash -c 'set -euo pipefail; git fetch origin main && git checkout main && git reset --hard origin/main && .venv/bin/python tools/sync_cfdi.py && .venv/bin/python tools/cfdi_diff.py --open-pr'
+StandardOutput=journal
+StandardError=journal

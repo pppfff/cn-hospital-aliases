@@ -1,0 +1,15 @@
+id: CNH-51-0007
+name: 绵阳市第三人民医院
+province: 四川省
+city: 绵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000098
+  status: filed
+  cfdi_company_id: 0DCD9ACFC0A8033361AE85CFD69BD748
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0dcd9acfc0a8033361ae85cfd69bd748

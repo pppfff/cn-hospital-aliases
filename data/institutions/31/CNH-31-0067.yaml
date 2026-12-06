@@ -1,0 +1,15 @@
+id: CNH-31-0067
+name: 上海市养志康复医院（上海市阳光康复中心）
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000113
+  status: filed
+  cfdi_company_id: CFC802DEC0A8033313D5DC27EDC11890
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cfc802dec0a8033313d5dc27edc11890

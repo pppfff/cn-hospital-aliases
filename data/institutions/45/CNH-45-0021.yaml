@@ -1,0 +1,15 @@
+id: CNH-45-0021
+name: 广西医科大学附属武鸣医院
+province: 广西壮族自治区
+city: 南宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000915
+  status: filed
+  cfdi_company_id: CAD00A88C0A803335DB9A19290F78697
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cad00a88c0a803335db9a19290f78697

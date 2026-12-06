@@ -1,0 +1,22 @@
+id: CNH-33-0021
+name: 温州市中医院、温州市中医院互联网医院
+province: 浙江省
+city: 温州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000277
+  status: filed
+  cfdi_company_id: FED3593DC0A80333600B18EAEAECF1F8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fed3593dc0a80333600b18eaeaecf1f8
+aliases:
+- name: 温州市中医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'

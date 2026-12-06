@@ -1,0 +1,48 @@
+id: CNH-11-0001
+name: 首都医科大学附属北京佑安医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000001
+  status: filed
+  cfdi_company_id: CAC245E9C0A80333661CE99773E9B741
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cac245e9c0a80333661ce99773e9b741
+  ror: https://ror.org/04etaja30
+aliases:
+- name: 北京佑安医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 肝病/感染领域高频简称
+- name: 佑安医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Beijing YouAn Hospital, Capital Medical University
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: Beijing YouAn Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04etaja30
+    accessed: '2026-09-05'
+- name: Youan Hospital of Beijing
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04etaja30
+    accessed: '2026-09-05'
+english_name: Beijing YouAn Hospital, Capital Medical University

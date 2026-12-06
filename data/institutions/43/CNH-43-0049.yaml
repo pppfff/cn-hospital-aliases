@@ -1,0 +1,15 @@
+id: CNH-43-0049
+name: 衡阳市中心医院
+province: 湖南省
+city: 衡阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000014
+  status: filed
+  cfdi_company_id: 1CDCDE2EC0A803337BE20F40A1EE5257
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1cdcde2ec0a803337be20f40a1ee5257

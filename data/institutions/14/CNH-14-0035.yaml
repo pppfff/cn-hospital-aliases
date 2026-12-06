@@ -1,0 +1,15 @@
+id: CNH-14-0035
+name: 长治市妇幼保健院
+province: 山西省
+city: 长治市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000184
+  status: filed
+  cfdi_company_id: 08FBD4B3C0A803334057F747625612A6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-08fbd4b3c0a803334057f747625612a6

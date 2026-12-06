@@ -1,0 +1,15 @@
+id: CNH-32-0028
+name: 徐州市第一人民医院
+province: 江苏省
+city: 徐州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000592
+  status: filed
+  cfdi_company_id: 8CD2410EC0A803333954A748A0F28FFB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8cd2410ec0a803333954a748a0f28ffb

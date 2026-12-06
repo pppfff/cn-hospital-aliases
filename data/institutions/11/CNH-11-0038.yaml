@@ -1,0 +1,60 @@
+id: CNH-11-0038
+name: 中国医学科学院北京协和医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000347
+  status: filed
+  cfdi_company_id: F4272EC5C0A80333460485425A122D1D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+english_name: Peking Union Medical College Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-f4272ec5c0a80333460485425a122d1d
+  legacy_project_id: cnha-110101-pumch
+  ror: https://ror.org/04jztag35
+aliases:
+- name: 北京协和医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://www.pumch.cn/research/gudie.html
+    accessed: '2026-09-05'
+- name: PUMCH
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://www.pumch.cn/en/detail/43267.html
+    accessed: '2026-09-05'
+- name: Peking Union Medical College Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.pumch.cn/en/detail/43267.html
+    accessed: '2026-09-05'
+- name: 协和医院
+  status: rejected
+  reason: 跨机构同名（京/汉/闽协和），裸名不可解析，须登记歧义后亦不宜收录
+- name: 北京协和医院东单院区
+  kind: campus
+  grade: C
+  campus: 东单院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 主院区常用院区表述，建议核对官网升级A级
+- name: 北京协和医院西单院区
+  kind: campus
+  grade: C
+  campus: 西单院区
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常用院区表述，建议核对官网升级A级
+- name: Beijing Xiehe Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04jztag35
+    accessed: '2026-09-05'

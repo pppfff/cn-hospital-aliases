@@ -1,0 +1,16 @@
+id: CNH-37-0062
+name: 威海市妇幼保健院
+province: 山东省
+city: 威海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000962
+  status: filed
+  cfdi_company_id: 042323DEC0A8033323262E1B2D9A6D4C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-042323dec0a8033323262e1b2d9a6d4c
+  ror: https://ror.org/0384ea937

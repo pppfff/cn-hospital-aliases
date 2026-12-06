@@ -1,0 +1,35 @@
+id: CNH-32-0021
+name: 南京大学医学院附属鼓楼医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000557
+  status: filed
+  cfdi_company_id: 56903411C0A8033314D5485E8488750D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+english_name: Nanjing Drum Tower Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-56903411c0a8033314d5485e8488750d
+aliases:
+- name: Nanjing Drum Tower Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000940.html
+    accessed: '2026-09-05'
+- name: 南京鼓楼医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 鼓楼医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称

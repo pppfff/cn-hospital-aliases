@@ -1,0 +1,15 @@
+id: CNH-44-0175
+name: 江门市妇幼保健院
+province: 广东省
+city: 江门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000046
+  status: filed
+  cfdi_company_id: F875D55EC0A803337A922B80694DE21A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f875d55ec0a803337a922b80694de21a

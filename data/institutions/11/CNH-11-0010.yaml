@@ -1,0 +1,50 @@
+id: CNH-11-0010
+name: 中国医学科学院阜外医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000085
+  status: filed
+  cfdi_company_id: DAC651F9C0A8033306F8C466867E4477
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dac651f9c0a8033306f8c466867e4477
+  ror: https://ror.org/0590dnz19
+aliases:
+- name: 中国医学科学院阜外心血管病医院
+  kind: historical
+  grade: A
+  valid_from: '1994'
+  valid_to: '2014'
+  evidence:
+  - url: https://www.fuwaihospital.org/Sites/Uploaded/File/2025/3/2022%E5%B9%B4%E5%A4%96%E7%A7%91%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf
+    accessed: '2026-09-05'
+- name: 阜外医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 心血管试验同行高频简称
+- name: 北京阜外医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称（用于区分深圳/云南阜外）
+- name: Fuwai Hospital, Chinese Academy of Medical Sciences
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对英文官网后升A级
+- name: Fu Wai Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/0590dnz19
+    accessed: '2026-09-05'
+english_name: Fuwai Hospital, Chinese Academy of Medical Sciences

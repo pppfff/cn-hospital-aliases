@@ -1,0 +1,28 @@
+id: CNH-23-0048
+name: 伊春市第一医院（伊春市儿童医院）
+province: 黑龙江省
+city: 伊春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000137
+  status: filed
+  cfdi_company_id: D5122990C0A80333589DDB9764637CBF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d5122990c0a80333589ddb9764637cbf
+aliases:
+- name: 伊春市儿童医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'
+- name: 伊春市第一医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+    accessed: '2026-09-05'

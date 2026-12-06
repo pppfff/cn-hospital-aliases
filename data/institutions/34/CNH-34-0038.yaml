@@ -1,0 +1,48 @@
+id: CNH-34-0038
+name: 安徽省儿童医院（安徽省新华医院、安徽省儿科医学研究所、复旦大学附属儿科医院安徽医院）
+province: 安徽省
+city: 合肥市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000101
+  status: filed
+  cfdi_company_id: FFF9474DC0A80333235F1A3D04D0FCC9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fff9474dc0a80333235f1a3d04d0fcc9
+  ror: https://ror.org/04je70584
+aliases:
+- name: 安徽省新华医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: 复旦大学附属儿科医院安徽医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: 安徽省儿童医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: 安徽省儿科医学研究所
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: Anhui Provincial Children's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04je70584
+    accessed: '2026-09-05'
+english_name: Anhui Provincial Children's Hospital

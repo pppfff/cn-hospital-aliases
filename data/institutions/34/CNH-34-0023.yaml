@@ -1,0 +1,15 @@
+id: CNH-34-0023
+name: 安徽省第二人民医院（安徽医学高等专科学校附属医院、安徽省职业病防治院）
+province: 安徽省
+city: 合肥市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000104
+  status: filed
+  cfdi_company_id: CE2163F1C0A803334F5903B8630DE77F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ce2163f1c0a803334f5903b8630de77f

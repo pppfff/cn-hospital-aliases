@@ -1,0 +1,15 @@
+id: CNH-41-0135
+name: 光山县人民医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000276
+  status: filed
+  cfdi_company_id: DA04285AC0A80333765AAE982C8DBC18
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-da04285ac0a80333765aae982c8dbc18

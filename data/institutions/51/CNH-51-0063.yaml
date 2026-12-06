@@ -1,0 +1,24 @@
+id: CNH-51-0063
+name: 成都市双流区第一人民医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000037
+  status: filed
+  cfdi_company_id: ED4D836EC0A803330121353252F3A595
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ed4d836ec0a803330121353252f3a595
+  ror: https://ror.org/04cjrj888
+aliases:
+- name: 四川大学华西空港医院
+  kind: parallel_name
+  grade: A
+  valid_from: '2020-03-18'
+  evidence:
+  - url: https://jy.scu.edu.cn/index/index/employjobdetail.html?data=MDAwMDAwMDAwMJG6n3_Ed6imi4qQtLh4iZmKz7ausnbddricp9CWi5qikaeWacSdqLqGfaK2w4iil5C4zNbGiL-E
+    accessed: '2026-09-06'

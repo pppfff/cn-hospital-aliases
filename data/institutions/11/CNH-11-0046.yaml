@@ -1,0 +1,15 @@
+id: CNH-11-0046
+name: 中国人民解放军总医院第七医学中心
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000511
+  status: filed
+  cfdi_company_id: 571BC3F7C0A80333716ADE8EF5DCA732
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-571bc3f7c0a80333716ade8ef5dca732

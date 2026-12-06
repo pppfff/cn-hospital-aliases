@@ -1,0 +1,15 @@
+id: CNH-53-0019
+name: 大理大学第一附属医院
+province: 云南省
+city: 大理市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000015
+  status: filed
+  cfdi_company_id: 57188E84C0A8033378E7969E61A358A3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-57188e84c0a8033378e7969e61a358a3

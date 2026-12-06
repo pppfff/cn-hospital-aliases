@@ -1,0 +1,15 @@
+id: CNH-22-0013
+name: 吉林大学中日联谊医院
+province: 吉林省
+city: 长春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000457
+  status: filed
+  cfdi_company_id: 179BC7CCC0A803332BDB45204550353A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-179bc7ccc0a803332bdb45204550353a

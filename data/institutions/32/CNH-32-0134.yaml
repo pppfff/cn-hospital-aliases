@@ -1,0 +1,15 @@
+id: CNH-32-0134
+name: 南京鼓楼医院集团宿迁医院有限公司
+province: 江苏省
+city: 宿迁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000104
+  status: filed
+  cfdi_company_id: 4578CDF3C0A8033313608A97DCDF006A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4578cdf3c0a8033313608a97dcdf006a

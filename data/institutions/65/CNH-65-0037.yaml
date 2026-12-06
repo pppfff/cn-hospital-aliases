@@ -1,0 +1,15 @@
+id: CNH-65-0037
+name: 克孜勒苏柯尔克孜自治州人民医院
+province: 新疆维吾尔自治区
+city: 阿图什市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000034
+  status: filed
+  cfdi_company_id: 8D0A6DE1C0A80333125A01C0ABF3D341
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8d0a6de1c0a80333125a01c0abf3d341

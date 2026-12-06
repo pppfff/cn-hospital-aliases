@@ -1,0 +1,23 @@
+id: CNH-42-0001
+name: 武汉大学中南医院
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000007
+  status: filed
+  cfdi_company_id: 1D285607C0A8033317501FFAC20BF2DE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: Zhongnan Hospital of Wuhan University
+identifiers:
+  legacy_v04: cnha-cfdi-1d285607c0a8033317501ffac20bf2de
+aliases:
+- name: Zhongnan Hospital of Wuhan University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://en.whu.edu.cn/info/4691/50291.htm
+    accessed: '2026-09-05'

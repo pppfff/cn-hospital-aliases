@@ -1,0 +1,30 @@
+id: CNH-62-0004
+name: 兰州大学第一医院
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000099
+  status: filed
+  cfdi_company_id: B45B220CC0A803337480611370B57181
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b45b220cc0a803337480611370b57181
+  ror: https://ror.org/05d2xpa49
+aliases:
+- name: First Hospital of Lanzhou University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05d2xpa49
+    accessed: '2026-09-05'
+- name: 兰大一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 网页标题抓取残留，改写为实际简称‘兰大一院’（按C级收录）
+english_name: First Hospital of Lanzhou University

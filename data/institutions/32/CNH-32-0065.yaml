@@ -1,0 +1,36 @@
+id: CNH-32-0065
+name: 苏州大学附属第一医院
+province: 江苏省
+city: 苏州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000866
+  status: filed
+  cfdi_company_id: B5CD6543C0A803330D96755E77D8DAA5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+english_name: The First Affiliated Hospital of Soochow University
+identifiers:
+  legacy_v04: cnha-cfdi-b5cd6543c0a803330d96755e77d8daa5
+  ror: https://ror.org/051jg5p78
+aliases:
+- name: The First Affiliated Hospital of Soochow University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://eng.suda.edu.cn/eng/Research/AffiliatedHospitals/201712/befa099f-4704-4eda-b4f1-7445e1fbe20f.html
+    accessed: '2026-09-05'
+- name: 苏大附一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 血液领域高频简称
+- name: 苏大附一
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称

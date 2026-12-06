@@ -1,0 +1,15 @@
+id: CNH-11-0015
+name: 中国医学科学院整形外科医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000179
+  status: filed
+  cfdi_company_id: B06E8B61C0A803331CB77CC82775FBD5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b06e8b61c0a803331cb77cc82775fbd5

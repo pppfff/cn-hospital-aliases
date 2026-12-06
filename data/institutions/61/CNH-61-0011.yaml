@@ -1,0 +1,15 @@
+id: CNH-61-0011
+name: 延安大学附属医院
+province: 陕西省
+city: 延安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000357
+  status: filed
+  cfdi_company_id: 0CA7B7F4C0A8033325F7D2E9D62A2A59
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0ca7b7f4c0a8033325f7d2e9d62a2a59

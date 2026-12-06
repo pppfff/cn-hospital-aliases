@@ -1,0 +1,28 @@
+id: CNH-32-0063
+name: 扬州大学附属医院（扬州市第一人民医院）
+province: 江苏省
+city: 扬州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000834
+  status: filed
+  cfdi_company_id: C0A0ED4BC0A803335F2B6B9B0D63469A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c0a0ed4bc0a803335f2b6b9b0d63469a
+aliases:
+- name: 扬州市第一人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: 扬州大学附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'

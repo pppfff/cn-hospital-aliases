@@ -1,0 +1,15 @@
+id: CNH-44-0168
+name: 韶关市第一人民医院
+province: 广东省
+city: 韶关市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000003
+  status: filed
+  cfdi_company_id: 25B4DA5CC0A803332B3AB8EB43EBEDD4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-25b4da5cc0a803332b3ab8eb43ebedd4

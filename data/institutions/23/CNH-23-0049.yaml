@@ -1,0 +1,15 @@
+id: CNH-23-0049
+name: 七台河七煤医院
+province: 黑龙江省
+city: 七台河市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000172
+  status: filed
+  cfdi_company_id: D9D496D4C0A803337EDF83C2076C722E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d9d496d4c0a803337edf83c2076c722e

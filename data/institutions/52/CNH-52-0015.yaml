@@ -1,0 +1,15 @@
+id: CNH-52-0015
+name: 黔西南布依族苗族自治州人民医院
+province: 贵州省
+city: 兴义市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000171
+  status: filed
+  cfdi_company_id: 1D944F1AC0A803331F53EA1710F341A0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1d944f1ac0a803331f53ea1710f341a0

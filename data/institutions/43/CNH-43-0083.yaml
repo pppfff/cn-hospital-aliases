@@ -1,0 +1,28 @@
+id: CNH-43-0083
+name: 长沙市中医医院（长沙市第八医院）
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000068
+  status: filed
+  cfdi_company_id: 6152AAFAC0A8033374AF5FDBB64566BC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6152aafac0a8033374af5fdbb64566bc
+aliases:
+- name: 长沙市第八医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'
+- name: 长沙市中医医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-13-0037
+name: 河北燕达医院
+province: 河北省
+city: 廊坊市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000976
+  status: filed
+  cfdi_company_id: 33BD2C3EC0A803332984F5BF4B837C5D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-33bd2c3ec0a803332984f5bf4b837c5d

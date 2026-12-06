@@ -1,0 +1,15 @@
+id: CNH-14-0038
+name: 运城市妇幼保健院
+province: 山西省
+city: 运城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000142
+  status: filed
+  cfdi_company_id: 0EF0BFA6C0A803332587B073F70D0E7A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0ef0bfa6c0a803332587b073f70d0e7a

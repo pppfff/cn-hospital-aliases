@@ -1,0 +1,15 @@
+id: CNH-65-0018
+name: 新疆生产建设兵团第四师医院（新疆生产建设兵团第四师药品不良反应监测中心）
+province: 新疆维吾尔自治区
+city: 伊犁哈萨克自治州
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000130
+  status: filed
+  cfdi_company_id: 22F12680C0A8033369BB5BC3E8E72229
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-22f12680c0a8033369bb5bc3e8e72229

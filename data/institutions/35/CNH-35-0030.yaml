@@ -1,0 +1,28 @@
+id: CNH-35-0030
+name: 晋江市医院（上海市第六人民医院福建医院）
+province: 福建省
+city: 晋江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000128
+  status: filed
+  cfdi_company_id: 023CA52EC0A8033358655F82B112F925
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-023ca52ec0a8033358655f82b112f925
+aliases:
+- name: 上海市第六人民医院福建医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'
+- name: 晋江市医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'

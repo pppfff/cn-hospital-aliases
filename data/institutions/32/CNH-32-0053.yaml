@@ -1,0 +1,15 @@
+id: CNH-32-0053
+name: 徐州医科大学第二附属医院
+province: 江苏省
+city: 徐州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000766
+  status: filed
+  cfdi_company_id: FF4170DDC0A803337A09DC8AA8A80F22
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ff4170ddc0a803337a09dc8aa8a80f22

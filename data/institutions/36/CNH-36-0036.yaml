@@ -1,0 +1,15 @@
+id: CNH-36-0036
+name: 丰城市中医院
+province: 江西省
+city: 丰城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000148
+  status: filed
+  cfdi_company_id: 9A5DF1C7C0A8033368A88941110BD93F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9a5df1c7c0a8033368a88941110bd93f

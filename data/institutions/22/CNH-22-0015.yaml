@@ -1,0 +1,24 @@
+id: CNH-22-0015
+name: 吉林省肿瘤医院
+province: 吉林省
+city: 长春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000473
+  status: filed
+  cfdi_company_id: 3340923CC0A803335613D72A9247A1B9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3340923cc0a803335613d72a9247a1b9
+  ror: https://ror.org/00vgek070
+aliases:
+- name: Jilin Province Tumor Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00vgek070
+    accessed: '2026-09-05'
+english_name: Jilin Province Tumor Hospital

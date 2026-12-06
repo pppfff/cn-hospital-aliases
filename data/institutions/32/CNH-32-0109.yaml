@@ -1,0 +1,15 @@
+id: CNH-32-0109
+name: 金湖县人民医院
+province: 江苏省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000233
+  status: filed
+  cfdi_company_id: C5E588FAC0A803330F9946E880A3B1A7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c5e588fac0a803330f9946e880a3b1a7

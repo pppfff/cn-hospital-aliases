@@ -1,0 +1,15 @@
+id: CNH-37-0009
+name: 泰安市中心医院（青岛大学附属泰安市中心医院、泰山医养中心）
+province: 山东省
+city: 泰安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000021
+  status: filed
+  cfdi_company_id: 4B8422C5C0A8033350C88914990D6CA4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4b8422c5c0a8033350c88914990d6ca4

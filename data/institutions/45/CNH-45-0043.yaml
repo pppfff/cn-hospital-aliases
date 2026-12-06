@@ -1,0 +1,15 @@
+id: CNH-45-0043
+name: 广西壮族自治区民族医院
+province: 广西壮族自治区
+city: 南宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000240
+  status: filed
+  cfdi_company_id: 87BFC648C0A803335C66142358E8CC60
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-87bfc648c0a803335c66142358e8cc60

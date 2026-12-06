@@ -1,0 +1,15 @@
+id: CNH-51-0078
+name: 眉山市东坡区人民医院
+province: 四川省
+city: 眉山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000170
+  status: filed
+  cfdi_company_id: D48108DAC0A803337F4D71EC54D78055
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d48108dac0a803337f4d71ec54d78055

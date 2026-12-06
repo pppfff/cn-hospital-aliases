@@ -1,0 +1,15 @@
+id: CNH-41-0082
+name: 许昌市人民医院
+province: 河南省
+city: 许昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000041
+  status: filed
+  cfdi_company_id: D1951284C0A8033347BA9766508CEFF8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d1951284c0a8033347ba9766508ceff8

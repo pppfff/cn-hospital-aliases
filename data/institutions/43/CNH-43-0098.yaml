@@ -1,0 +1,15 @@
+id: CNH-43-0098
+name: 双牌县中医医院
+province: 湖南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000118
+  status: filed
+  cfdi_company_id: 645D0329C0A8033353B36D334392555A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-645d0329c0a8033353b36d334392555a

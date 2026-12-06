@@ -1,0 +1,15 @@
+id: CNH-32-0152
+name: 高邮市中医医院
+province: 江苏省
+city: 高邮市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000055
+  status: filed
+  cfdi_company_id: AB339BEFC0A803336DD411BA55203387
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ab339befc0a803336dd411ba55203387

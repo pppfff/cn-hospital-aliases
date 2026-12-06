@@ -1,0 +1,24 @@
+id: CNH-36-0002
+name: 南昌大学第一附属医院
+province: 江西省
+city: 南昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000065
+  status: filed
+  cfdi_company_id: 56984763C0A803336779BABB6FC8FA42
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: The First Affiliated Hospital of Nanchang University
+identifiers:
+  legacy_v04: cnha-cfdi-56984763c0a803336779babb6fc8fa42
+  ror: https://ror.org/05gbwr869
+aliases:
+- name: The First Affiliated Hospital of Nanchang University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://english.ncu.edu.cn/Schools__Departments/College_Settings.htm
+    accessed: '2026-09-05'

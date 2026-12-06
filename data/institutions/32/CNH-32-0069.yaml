@@ -1,0 +1,15 @@
+id: CNH-32-0069
+name: 南京医科大学附属逸夫医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000890
+  status: filed
+  cfdi_company_id: 0A4B17F2C0A8033352DD41DA28452FC3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0a4b17f2c0a8033352dd41da28452fc3

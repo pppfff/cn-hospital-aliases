@@ -4,15 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cn-hospital-aliases"
-version = "0.4.0"
-description = "Auditable canonical-name and alias resolution for Chinese hospitals"
+dynamic = ["version"]
+description = "中国医院与临床试验研究中心别名标准化库 | Filing-anchored Chinese hospital alias resolution"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "cn-hospital-aliases contributors" }]
-keywords = ["china", "hospital", "alias", "entity-resolution", "healthcare"]
+authors = [{ name = "pppfff" }]
+keywords = ["china", "hospital", "alias", "clinical-trials", "entity-resolution", "nmpa", "cfdi"]
 classifiers = [
-  "Development Status :: 3 - Alpha",
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Healthcare Industry",
+  "Intended Audience :: Science/Research",
   "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
@@ -23,14 +25,56 @@ classifiers = [
 ]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/pppfff/cn-hospital-aliases"
+Repository = "https://github.com/pppfff/cn-hospital-aliases"
+Issues = "https://github.com/pppfff/cn-hospital-aliases/issues"
+
+[project.optional-dependencies]
+service = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "jinja2>=3.1",
+  "python-multipart>=0.0.12",
+]
+dev = [
+  "pyyaml>=6.0",
+  "jsonschema>=4.23",
+  "pytest>=8.3",
+  "ruff>=0.7",
+  "httpx>=0.27",
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "jinja2>=3.1",
+  "python-multipart>=0.0.12",
+]
+
 [project.scripts]
+cnh = "cn_hospital_aliases.cli:main"
 cn-hospital-alias = "cn_hospital_aliases.cli:main"
 
 [tool.setuptools]
 license-files = ["LICENSE", "DATA_LICENSE.md"]
 
+[tool.setuptools.dynamic]
+version = { attr = "cn_hospital_aliases.__version__" }
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-"cn_hospital_aliases.data" = ["*.jsonl", "*.jsonl.gz"]
+"cn_hospital_aliases.data" = ["cnh-data.json.gz"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"service/app/*.py" = ["B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

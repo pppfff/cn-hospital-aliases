@@ -1,0 +1,15 @@
+id: CNH-11-0039
+name: 中国中医科学院广安门医院  中国中医科学院第二临床医药研究所
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000362
+  status: filed
+  cfdi_company_id: 02C48E10C0A8033368AE38AA591FC2A8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-02c48e10c0a8033368ae38aa591fc2a8

@@ -1,0 +1,28 @@
+id: CNH-41-0084
+name: 息县人民医院（信阳师范学院附属息县医院）
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000105
+  status: filed
+  cfdi_company_id: 6600126CC0A80233072C5734ABA5051D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6600126cc0a80233072c5734aba5051d
+aliases:
+- name: 信阳师范学院附属息县医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'
+- name: 息县人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'

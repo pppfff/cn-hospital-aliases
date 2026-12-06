@@ -1,0 +1,15 @@
+id: CNH-50-0018
+name: 重庆市人民医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000461
+  status: filed
+  cfdi_company_id: 427943F0C0A803331B8CE5016CEBCC0B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-427943f0c0a803331b8ce5016cebcc0b

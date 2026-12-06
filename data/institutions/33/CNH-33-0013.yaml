@@ -1,0 +1,15 @@
+id: CNH-33-0013
+name: 宁波大学附属妇女儿童医院
+province: 浙江省
+city: 宁波市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000120
+  status: filed
+  cfdi_company_id: CB559381C0A803337E76379F3DEB71FD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-cb559381c0a803337e76379f3deb71fd

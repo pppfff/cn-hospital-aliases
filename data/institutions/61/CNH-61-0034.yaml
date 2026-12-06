@@ -1,0 +1,16 @@
+id: CNH-61-0034
+name: 西北妇女儿童医院
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000081
+  status: filed
+  cfdi_company_id: 9460A6C2C0A803331308E8B6E4D1BBF2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9460a6c2c0a803331308e8b6e4d1bbf2
+  ror: https://ror.org/00wydr975

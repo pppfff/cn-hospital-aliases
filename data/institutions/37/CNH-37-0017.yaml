@@ -1,0 +1,30 @@
+id: CNH-37-0017
+name: 济南市中心医院
+province: 山东省
+city: 济南市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000229
+  status: filed
+  cfdi_company_id: 377CBC83C0A8033328258152D0DF5C96
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-377cbc83c0a8033328258152d0df5c96
+  ror: https://ror.org/01fr19c68
+aliases:
+- name: Jinan Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01fr19c68
+    accessed: '2026-09-05'
+- name: Jinan Central Hospital Affiliated to Shandong University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01fr19c68
+    accessed: '2026-09-05'
+english_name: Jinan Central Hospital

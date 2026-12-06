@@ -1,0 +1,22 @@
+id: CNH-43-0045
+name: 长沙市妇幼保健院（长沙市妇幼保健计划生育服务中心）
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000125
+  status: filed
+  cfdi_company_id: 44EBE5C4C0A803336BC8983C0C7855FD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-44ebe5c4c0a803336bc8983c0c7855fd
+aliases:
+- name: 长沙市妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+    accessed: '2026-09-05'

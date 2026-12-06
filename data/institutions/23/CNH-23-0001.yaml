@@ -1,0 +1,15 @@
+id: CNH-23-0001
+name: 齐齐哈尔市中医医院
+province: 黑龙江省
+city: 齐齐哈尔市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000002
+  status: filed
+  cfdi_company_id: E48D8E77C0A803336A2642DBB2C5F9C0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e48d8e77c0a803336a2642dbb2c5f9c0

@@ -1,0 +1,28 @@
+id: CNH-23-0041
+name: 北大荒集团总医院(黑龙江省第二肿瘤医院、北大荒集团总医院互联网医院）
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000224
+  status: filed
+  cfdi_company_id: 6FA97338C0A80333236FB8630457ACFA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6fa97338c0a80333236fb8630457acfa
+aliases:
+- name: 黑龙江省第二肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+    accessed: '2026-09-05'
+- name: 北大荒集团总医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+    accessed: '2026-09-05'

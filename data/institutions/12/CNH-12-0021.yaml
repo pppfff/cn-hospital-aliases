@@ -1,0 +1,28 @@
+id: CNH-12-0021
+name: 天津医科大学朱宪彝纪念医院(天津医科大学代谢病医院、天津代谢病防治中心)
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000536
+  status: filed
+  cfdi_company_id: C67A9A6AC0A80333722FE5CA5230E903
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c67a9a6ac0a80333722fe5ca5230e903
+aliases:
+- name: 天津医科大学代谢病医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'
+- name: 天津医科大学朱宪彝纪念医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'

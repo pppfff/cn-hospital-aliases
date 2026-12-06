@@ -1,0 +1,24 @@
+id: CNH-51-0002
+name: 成都医学院第一附属医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000013
+  status: filed
+  cfdi_company_id: 035AF3A9C0A80333643874C85A536742
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-035af3a9c0a80333643874c85a536742
+  ror: https://ror.org/03jckbw05
+aliases:
+- name: First Affiliated Hospital of Chengdu Medical College
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03jckbw05
+    accessed: '2026-09-05'
+english_name: First Affiliated Hospital of Chengdu Medical College

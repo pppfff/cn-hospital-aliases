@@ -1,0 +1,15 @@
+id: CNH-51-0054
+name: 成都市龙泉驿区第一人民医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000112
+  status: filed
+  cfdi_company_id: 148BB0D3C0A803332D1655E00A494C06
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-148bb0d3c0a803332d1655e00a494c06

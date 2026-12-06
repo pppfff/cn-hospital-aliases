@@ -1,0 +1,15 @@
+id: CNH-33-0102
+name: 安吉县人民医院
+province: 浙江省
+city: 湖州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000014
+  status: filed
+  cfdi_company_id: F8ED7888C0A8033355EAACC0BC8EF6EC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f8ed7888c0a8033355eaacc0bc8ef6ec

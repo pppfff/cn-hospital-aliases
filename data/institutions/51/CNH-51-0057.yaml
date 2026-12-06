@@ -1,0 +1,15 @@
+id: CNH-51-0057
+name: 四川大学华西第四医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000027
+  status: filed
+  cfdi_company_id: D912A5E4C0A8033345A8E5BA6CAB3E4D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d912a5e4c0a8033345a8e5ba6cab3e4d

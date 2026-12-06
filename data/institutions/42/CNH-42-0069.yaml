@@ -1,0 +1,15 @@
+id: CNH-42-0069
+name: 钟祥市人民医院
+province: 湖北省
+city: 钟祥市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000075
+  status: filed
+  cfdi_company_id: 36370CE0C0A8033326B2F9A9BBFDCACF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-36370ce0c0a8033326b2f9a9bbfdcacf

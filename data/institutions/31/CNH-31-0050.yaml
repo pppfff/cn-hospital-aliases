@@ -1,0 +1,15 @@
+id: CNH-31-0050
+name: 上海嘉会国际医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000743
+  status: filed
+  cfdi_company_id: E454752AC0A80333511C5756303148F2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e454752ac0a80333511c5756303148f2

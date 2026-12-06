@@ -1,0 +1,15 @@
+id: CNH-51-0050
+name: 成都中医大银海眼科医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000025
+  status: filed
+  cfdi_company_id: 95F8070FC0A8033367A70C162FABD804
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-95f8070fc0a8033367a70c162fabd804

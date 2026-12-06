@@ -1,0 +1,41 @@
+id: CNH-50-0010
+name: 中国人民解放军陆军军医大学第二附属医院
+province: 重庆市
+city: 重庆市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000215
+  status: filed
+  cfdi_company_id: A4E8DD40C0A8033379C17BDE5E33B12F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a4e8dd40c0a8033379c17bde5e33b12f
+aliases:
+- name: 新桥医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 陆军军医大学新桥医院
+  kind: official_variant
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: 第三军医大学新桥医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2017年前曾用名
+- name: Xinqiao Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: CTG 常见英文名
+english_name: Xinqiao Hospital

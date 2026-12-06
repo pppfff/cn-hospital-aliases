@@ -1,0 +1,29 @@
+id: CNH-31-0033
+name: 上海交通大学医学院附属第九人民医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000439
+  status: filed
+  cfdi_company_id: A64E5DC5C0A803332B6331EF58B10BF5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a64e5dc5c0a803332b6331ef58b10bf5
+aliases:
+- name: 上海九院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 口腔/整形领域高频简称
+- name: Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine

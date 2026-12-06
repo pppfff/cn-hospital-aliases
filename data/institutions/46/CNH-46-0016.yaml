@@ -1,0 +1,15 @@
+id: CNH-46-0016
+name: 琼海市人民医院
+province: 海南省
+city: 琼海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000057
+  status: filed
+  cfdi_company_id: 3D6B0DE8C0A803331F3E5FFA998E9B7E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3d6b0de8c0a803331f3e5ffa998e9b7e

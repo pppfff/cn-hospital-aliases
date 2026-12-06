@@ -1,0 +1,15 @@
+id: CNH-36-0006
+name: 宜春市人民医院
+province: 江西省
+city: 宜春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000057
+  status: filed
+  cfdi_company_id: 83C68B1CC0A803331499073EB96B0C01
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-83c68b1cc0a803331499073eb96b0c01

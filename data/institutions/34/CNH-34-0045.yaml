@@ -1,0 +1,15 @@
+id: CNH-34-0045
+name: 安徽医科大学附属阜阳医院
+province: 安徽省
+city: 阜阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000050
+  status: filed
+  cfdi_company_id: AF4A6352C0A803335EAD0B53A3DEEB77
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-af4a6352c0a803335ead0b53a3deeb77

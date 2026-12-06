@@ -1,0 +1,15 @@
+id: CNH-51-0081
+name: 自贡市精神卫生中心（自贡市第五人民医院、自贡市老年病医院）
+province: 四川省
+city: 自贡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000229
+  status: filed
+  cfdi_company_id: 9C8945FDC0A80333536D1B5819728078
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9c8945fdc0a80333536d1b5819728078

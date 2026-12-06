@@ -1,0 +1,15 @@
+id: CNH-36-0021
+name: 萍乡市妇幼保健院
+province: 江西省
+city: 萍乡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000630
+  status: filed
+  cfdi_company_id: DA86A7F0C0A8033352D78560F6E63048
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-da86a7f0c0a8033352d78560f6e63048

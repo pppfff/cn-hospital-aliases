@@ -1,0 +1,24 @@
+id: CNH-11-0025
+name: 中国中医科学院西苑医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000251
+  status: filed
+  cfdi_company_id: 03936A7CC0A803336EA258B096C459D4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-03936a7cc0a803336ea258b096c459d4
+  ror: https://ror.org/02y0vze35
+aliases:
+- name: Xiyuan Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02y0vze35
+    accessed: '2026-09-05'
+english_name: Xiyuan Hospital

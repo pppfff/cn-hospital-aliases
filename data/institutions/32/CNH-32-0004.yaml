@@ -1,0 +1,15 @@
+id: CNH-32-0004
+name: 泰州市中医院
+province: 江苏省
+city: 泰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000259
+  status: filed
+  cfdi_company_id: 167FF9E6C0A8033330C5F4F8493652CF
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-167ff9e6c0a8033330c5f4f8493652cf

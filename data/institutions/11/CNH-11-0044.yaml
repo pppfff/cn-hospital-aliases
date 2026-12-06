@@ -1,0 +1,15 @@
+id: CNH-11-0044
+name: 中国人民解放军总医院第六医学中心
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000456
+  status: filed
+  cfdi_company_id: F87AE5C9C0A8033377AC8A877133C133
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f87ae5c9c0a8033377ac8a877133c133

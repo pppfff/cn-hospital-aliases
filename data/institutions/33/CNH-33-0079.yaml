@@ -1,0 +1,15 @@
+id: CNH-33-0079
+name: 宁波市中西医结合医院
+province: 浙江省
+city: 宁波市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000126
+  status: filed
+  cfdi_company_id: 388BD9B6C0A803333CECEA5DE7A9130B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-388bd9b6c0a803333cecea5de7a9130b

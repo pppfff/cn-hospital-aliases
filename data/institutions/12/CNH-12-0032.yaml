@@ -1,0 +1,15 @@
+id: CNH-12-0032
+name: 天津市北辰医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000055
+  status: filed
+  cfdi_company_id: FD6C81E3C0A80333747B636B63F7B0D4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fd6c81e3c0a80333747b636b63f7b0d4

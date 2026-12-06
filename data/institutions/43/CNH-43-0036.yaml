@@ -1,0 +1,24 @@
+id: CNH-43-0036
+name: 娄底市中心医院
+province: 湖南省
+city: 娄底市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000847
+  status: filed
+  cfdi_company_id: A68DAE61C0A803330AA87C8EFDE9C72B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a68dae61c0a803330aa87c8efde9c72b
+  ror: https://ror.org/04jref587
+aliases:
+- name: Loudi Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04jref587
+    accessed: '2026-09-05'
+english_name: Loudi Central Hospital

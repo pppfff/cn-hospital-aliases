@@ -1,0 +1,15 @@
+id: CNH-13-0050
+name: 首都医科大学附属北京儿童医院保定医院
+province: 河北省
+city: 保定市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000025
+  status: filed
+  cfdi_company_id: 2032D24CC0A80333360DBE6C13C7E773
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-2032d24cc0a80333360dbe6c13c7e773

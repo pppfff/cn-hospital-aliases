@@ -1,0 +1,24 @@
+id: CNH-32-0025
+name: 常州市第一人民医院
+province: 江苏省
+city: 常州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000572
+  status: filed
+  cfdi_company_id: F37348C4C0A803336341AC6F21808C84
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f37348c4c0a803336341ac6f21808c84
+  ror: https://ror.org/01gaj0s81
+aliases:
+- name: The First People's Hospital of Changzhou
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01gaj0s81
+    accessed: '2026-09-05'
+english_name: The First People's Hospital of Changzhou

@@ -1,0 +1,29 @@
+id: CNH-33-0086
+name: 绍兴市妇幼保健院（绍兴市妇女儿童医院，绍兴市妇幼保健院互联网医院）
+province: 浙江省
+city: 绍兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000235
+  status: filed
+  cfdi_company_id: 073AC2ADC0A803332217C5CF5A33C89E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-073ac2adc0a803332217c5cf5a33c89e
+  ror: https://ror.org/01hvjym56
+aliases:
+- name: 绍兴市妇女儿童医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'
+- name: 绍兴市妇幼保健院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,24 @@
+id: CNH-32-0003
+name: 无锡市第二人民医院
+province: 江苏省
+city: 无锡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000219
+  status: filed
+  cfdi_company_id: B1B916E1C0A803337959D7FCACBD5DB1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b1b916e1c0a803337959d7fcacbd5db1
+  ror: https://ror.org/0399zkh42
+aliases:
+- name: Wuxi No.2 People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0399zkh42
+    accessed: '2026-09-05'
+english_name: Wuxi No.2 People's Hospital

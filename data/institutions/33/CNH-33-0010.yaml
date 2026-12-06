@@ -1,0 +1,57 @@
+id: CNH-33-0010
+name: 杭州市第一人民医院（西湖大学附属杭州市第一人民医院）
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000103
+  status: filed
+  cfdi_company_id: E9931CAFC0A80333076533365DAF5152
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e9931cafc0a80333076533365daf5152
+  ror: https://ror.org/05pwsw714
+aliases:
+- name: 西湖大学附属杭州市第一人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'
+- name: 西湖大学医学院附属杭州市第一人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://medicine.westlake.edu.cn/News/202311/t20231120_35311.shtml
+    accessed: '2026-09-06'
+- name: 杭州市第一人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+    accessed: '2026-09-05'
+- name: Affiliated Hangzhou First People's Hospital, School of Medicine, Westlake University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05pwsw714
+    accessed: '2026-09-05'
+- name: Affiliated Hangzhou First People's Hospital, Westlake University School of Medicine
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05pwsw714
+    accessed: '2026-09-05'
+- name: Hangzhou First People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05pwsw714
+    accessed: '2026-09-05'
+- name: Nanjing Medical University affiliated Hangzhou hospital
+  status: rejected
+  reason: 隶属关系错误/过时：杭州市一现为西湖大学附属
+english_name: Affiliated Hangzhou First People's Hospital, School of Medicine, Westlake University

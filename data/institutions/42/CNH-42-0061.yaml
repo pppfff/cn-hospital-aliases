@@ -1,0 +1,15 @@
+id: CNH-42-0061
+name: 湖北航天医院
+province: 湖北省
+city: 孝感市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000163
+  status: filed
+  cfdi_company_id: 4761C7D4C0A8033344728803A1A0ECF3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4761c7d4c0a8033344728803a1a0ecf3

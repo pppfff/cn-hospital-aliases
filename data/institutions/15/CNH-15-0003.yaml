@@ -1,0 +1,36 @@
+id: CNH-15-0003
+name: 内蒙古自治区人民医院
+province: 内蒙古自治区
+city: 呼和浩特市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000232
+  status: filed
+  cfdi_company_id: 558F64C8C0A803333B2960FDBCB95BB7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-558f64c8c0a803333b2960fdbcb95bb7
+  ror: https://ror.org/02yng3249
+aliases:
+- name: IMPH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/02yng3249
+    accessed: '2026-09-05'
+- name: Inner Mongolia Autonomous Region People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02yng3249
+    accessed: '2026-09-05'
+- name: Inner Mongolia People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02yng3249
+    accessed: '2026-09-05'
+english_name: Inner Mongolia Autonomous Region People's Hospital

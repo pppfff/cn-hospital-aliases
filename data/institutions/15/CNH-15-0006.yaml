@@ -1,0 +1,15 @@
+id: CNH-15-0006
+name: 内蒙古自治区国际蒙医医院
+province: 内蒙古自治区
+city: 呼和浩特市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000403
+  status: filed
+  cfdi_company_id: 5E5E92F9C0A803331CD5FA4EBC4EB732
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5e5e92f9c0a803331cd5fa4ebc4eb732

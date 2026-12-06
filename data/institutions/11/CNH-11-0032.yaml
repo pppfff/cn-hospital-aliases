@@ -1,0 +1,30 @@
+id: CNH-11-0032
+name: 航天中心医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000303
+  status: filed
+  cfdi_company_id: D707CAE9C0A8033355A48DC114D9C7E4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d707cae9c0a8033355a48dc114d9c7e4
+  ror: https://ror.org/01yb3sb52
+aliases:
+- name: ASCH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/01yb3sb52
+    accessed: '2026-09-05'
+- name: Aerospace Center Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01yb3sb52
+    accessed: '2026-09-05'
+english_name: Aerospace Center Hospital

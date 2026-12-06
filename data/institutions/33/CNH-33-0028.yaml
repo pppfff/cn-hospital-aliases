@@ -1,0 +1,30 @@
+id: CNH-33-0028
+name: 浙江大学医学院附属妇产科医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000360
+  status: filed
+  cfdi_company_id: B7D8B816C0A80333148E2D188B047F39
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b7d8b816c0a80333148e2d188b047f39
+  ror: https://ror.org/042t7yh44
+aliases:
+- name: Women's Hospital, School of Medicine, Zhejiang University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/042t7yh44
+    accessed: '2026-09-05'
+- name: Zhejiang Women's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/042t7yh44
+    accessed: '2026-09-05'
+english_name: Women's Hospital, School of Medicine, Zhejiang University

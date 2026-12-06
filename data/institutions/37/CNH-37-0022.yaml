@@ -1,0 +1,15 @@
+id: CNH-37-0022
+name: 潍坊市第二人民医院
+province: 山东省
+city: 潍坊市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000432
+  status: filed
+  cfdi_company_id: 226B0245C0A8033320FCD10E9F745B07
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-226b0245c0a8033320fcd10e9f745b07

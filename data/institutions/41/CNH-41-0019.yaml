@@ -1,0 +1,15 @@
+id: CNH-41-0019
+name: 新乡市第二人民医院
+province: 河南省
+city: 新乡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000236
+  status: filed
+  cfdi_company_id: 49BD0362C0A8033358EF269E066A9107
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-49bd0362c0a8033358ef269e066a9107

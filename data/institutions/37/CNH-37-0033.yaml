@@ -1,0 +1,15 @@
+id: CNH-37-0033
+name: 山东国欣颐养集团枣庄中心医院
+province: 山东省
+city: 枣庄市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000585
+  status: filed
+  cfdi_company_id: 3DC0AF37C0A803331E1651E793825954
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3dc0af37c0a803331e1651e793825954

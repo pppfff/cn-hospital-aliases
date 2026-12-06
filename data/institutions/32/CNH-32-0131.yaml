@@ -1,0 +1,15 @@
+id: CNH-32-0131
+name: 仪征市人民医院(仪征市卫生进修学校)
+province: 江苏省
+city: 仪征市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000085
+  status: filed
+  cfdi_company_id: C5DDEB78C0A803332ECAE97A2084CD34
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c5ddeb78c0a803332ecae97a2084cd34

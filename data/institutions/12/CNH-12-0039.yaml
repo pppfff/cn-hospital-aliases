@@ -1,0 +1,15 @@
+id: CNH-12-0039
+name: 天津康汇医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000062
+  status: filed
+  cfdi_company_id: B2939DB6C0A80333536F1CB82206B70C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b2939db6c0a80333536f1cb82206b70c

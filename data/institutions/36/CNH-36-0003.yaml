@@ -1,0 +1,15 @@
+id: CNH-36-0003
+name: 赣南医科大学第一附属医院
+province: 江西省
+city: 赣州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000082
+  status: filed
+  cfdi_company_id: 24798BB1C0A8033356C0DB5E7170A5C9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-24798bb1c0a8033356c0db5e7170a5c9

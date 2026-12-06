@@ -1,0 +1,24 @@
+id: CNH-44-0021
+name: 汕头大学医学院附属肿瘤医院
+province: 广东省
+city: 汕头市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000102
+  status: filed
+  cfdi_company_id: 8E20A2DAC0A80333543D3DD8675674E1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8e20a2dac0a80333543d3dd8675674e1
+  ror: https://ror.org/00a53nq42
+aliases:
+- name: Cancer Hospital of Shantou University Medical College
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00a53nq42
+    accessed: '2026-09-05'
+english_name: Cancer Hospital of Shantou University Medical College

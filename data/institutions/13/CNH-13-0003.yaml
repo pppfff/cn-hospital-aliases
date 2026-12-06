@@ -1,0 +1,22 @@
+id: CNH-13-0003
+name: 邢台市骨科医院（华北医疗健康集团邢台总医院  华北医疗健康集团邢台总医院互联网医院）
+province: 河北省
+city: 邢台市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000053
+  status: filed
+  cfdi_company_id: 04E3BE8BC0A80333183ED2B535C3E007
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-04e3be8bc0a80333183ed2b535c3e007
+aliases:
+- name: 邢台市骨科医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-65-0030
+name: 石河子市人民医院
+province: 新疆维吾尔自治区
+city: 石河子市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000053
+  status: filed
+  cfdi_company_id: B2549F3AC0A803331C8B3DFCE20BC9D7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b2549f3ac0a803331c8b3dfce20bc9d7

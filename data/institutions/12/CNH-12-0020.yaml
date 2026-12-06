@@ -1,0 +1,30 @@
+id: CNH-12-0020
+name: 天津市安定医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000531
+  status: filed
+  cfdi_company_id: 4513D0E5C0A80333752F89BCE81D221B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4513d0e5c0a80333752f89bce81d221b
+  ror: https://ror.org/011n2s048
+aliases:
+- name: Tianjin Anding Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/011n2s048
+    accessed: '2026-09-05'
+- name: Tianjin Mental Health Center
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/011n2s048
+    accessed: '2026-09-05'
+english_name: Tianjin Anding Hospital

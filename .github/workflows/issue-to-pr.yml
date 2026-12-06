@@ -1,0 +1,46 @@
+name: Issue to PR
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  create-pr:
+    if: github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+
+      - name: Apply issue fields to institution YAML
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+          REVIEWER: ${{ github.event.sender.login }}
+        run: |
+          printf '%s' "$ISSUE_BODY" > /tmp/issue_body.md
+          python tools/issue_to_pr.py \
+            --body-file /tmp/issue_body.md \
+            --reviewer "$REVIEWER" \
+            --issue-number "$ISSUE_NUM"
+          python tools/validate.py
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: "data/issue-${{ github.event.issue.number }}"
+          commit-message: "data: apply approved alias from #${{ github.event.issue.number }}"
+          title: "data: 新增已审核别名 (#${{ github.event.issue.number }})"
+          body: |
+            由 Issue #${{ github.event.issue.number }}（经 @${{ github.event.sender.login }} 标记 `approved`）自动生成。
+
+            Closes #${{ github.event.issue.number }}
+          delete-branch: true

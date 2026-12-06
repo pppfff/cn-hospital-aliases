@@ -1,0 +1,29 @@
+id: CNH-43-0029
+name: 湖南省第二人民医院（湖南省脑科医院）
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000765
+  status: filed
+  cfdi_company_id: 8CF388E0C0A803337749671C48B11E67
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8cf388e0c0a803337749671c48b11e67
+  ror: https://ror.org/01eda7a75
+aliases:
+- name: 湖南省脑科医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+    accessed: '2026-09-05'
+- name: 湖南省第二人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+    accessed: '2026-09-05'

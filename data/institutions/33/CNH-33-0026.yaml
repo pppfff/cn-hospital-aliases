@@ -1,0 +1,35 @@
+id: CNH-33-0026
+name: 温州医科大学附属第一医院
+province: 浙江省
+city: 温州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000307
+  status: filed
+  cfdi_company_id: 21DC9BC3C0A803336131A58F7C89C395
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+english_name: The First Affiliated Hospital of Wenzhou Medical University
+identifiers:
+  legacy_v04: cnha-cfdi-21dc9bc3c0a803336131a58f7c89c395
+aliases:
+- name: The First Affiliated Hospital of Wenzhou Medical University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://sis.wmu.edu.cn/info/7979/32003.htm
+    accessed: '2026-09-05'
+- name: 温医大附一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 温附一
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 收录规范与分级说明
+    url: https://github.com/pppfff/cn-hospital-aliases/blob/main/docs/policy.md
+    about: 提交前请先查看 A/B/C 分级标准与院区/分院规则

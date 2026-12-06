@@ -1,0 +1,72 @@
+name: 建议新增医院别名
+description: 提交一个药物临床试验备案机构的简称、俗称、曾用名、院区名或英文名
+title: "[别名] "
+labels: ["alias-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢贡献！请按以下字段填写。维护者核实并打上 `approved` 标签后会自动生成 PR。
+        收录分级：**A=官方来源**（备案/医院官网/卫健委）、**B=公开可查证**（官方公众号/主流媒体/论文/CTG）、**C=行业通用口语**（维护者确认）。
+  - type: input
+    id: institution
+    attributes:
+      label: 所属机构（ID 或完整备案名称）
+      description: 例如 `CNH-43-0017` 或 `中南大学湘雅二医院`
+      placeholder: CNH-43-0017
+    validations:
+      required: true
+  - type: input
+    id: alias
+    attributes:
+      label: 建议别名
+      description: 每次只提交一个名称（多个请分条提交）
+      placeholder: 湘雅二院
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 别名类型
+      options:
+        - short_name（简称/俗称）
+        - campus（院区名称）
+        - historical（曾用名）
+        - official_variant（官方变体）
+        - parallel_name（并列挂牌名称）
+        - english（官方英文名）
+        - english_variant（常见英文变体）
+    validations:
+      required: true
+  - type: input
+    id: campus
+    attributes:
+      label: 院区标签（仅类型为 campus 时填写）
+      placeholder: 天府院区
+    validations:
+      required: false
+  - type: dropdown
+    id: grade
+    attributes:
+      label: 建议证据等级
+      options:
+        - A（官方来源：医院官网/备案/卫健委）
+        - B（公开可查证：公众号/媒体/论文/CTG）
+        - C（行业通用口语：需维护者确认）
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据链接（A/B 级必填）
+      description: 贴出可直接访问的 http/https 链接
+      placeholder: https://...
+    validations:
+      required: false
+  - type: textarea
+    id: note
+    attributes:
+      label: 补充说明
+      placeholder: 有效年代、区分说明等（可选）
+    validations:
+      required: false

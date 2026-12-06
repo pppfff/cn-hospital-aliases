@@ -1,0 +1,15 @@
+id: CNH-37-0118
+name: 平阴县中医医院
+province: 山东省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000148
+  status: filed
+  cfdi_company_id: B6A36998C0A80333442B5FE87F5D3142
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b6a36998c0a80333442b5fe87f5d3142

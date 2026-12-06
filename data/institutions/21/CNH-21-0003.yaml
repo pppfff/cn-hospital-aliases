@@ -1,0 +1,15 @@
+id: CNH-21-0003
+name: 辽宁中医药大学附属第二医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000036
+  status: filed
+  cfdi_company_id: A4A5F17DC0A803336476B00328B3E303
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a4a5f17dc0a803336476b00328b3e303

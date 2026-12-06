@@ -1,0 +1,24 @@
+id: CNH-41-0012
+name: 河南省人民医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000124
+  status: filed
+  cfdi_company_id: CB7EEF02C0A8033372362DB264A58311
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+english_name: Henan Provincial People's Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-cb7eef02c0a8033372362db264a58311
+  ror: https://ror.org/03f72zw41
+aliases:
+- name: Henan Provincial People's Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.qk.sjtu.edu.cn/jdcp/CN/abstract/abstract50913.shtml
+    accessed: '2026-09-05'

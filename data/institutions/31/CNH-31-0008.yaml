@@ -1,0 +1,48 @@
+id: CNH-31-0008
+name: 复旦大学附属中山医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000073
+  status: filed
+  cfdi_company_id: AAF35C6EC0A803332E232C9DE3002662
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+english_name: Zhongshan Hospital, Fudan University
+identifiers:
+  legacy_v04: cnha-cfdi-aaf35c6ec0a803332e232c9de3002662
+  ror: https://ror.org/032x22645
+aliases:
+- name: Zhongshan Hospital, Fudan University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://shmc.fudan.edu.cn/eng/2094/list.htm
+    accessed: '2026-09-05'
+- name: 上海中山医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 复旦中山医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 中山医院
+  status: rejected
+  reason: 跨机构同名（沪/厦/大连中山），裸名不可解析
+- name: Chung Shan Memorial Hospital
+  status: rejected
+  reason: 名称指向中山纪念医院体系，非复旦中山医院通行英文名
+- name: Zhongshan Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/032x22645
+    accessed: '2026-09-05'

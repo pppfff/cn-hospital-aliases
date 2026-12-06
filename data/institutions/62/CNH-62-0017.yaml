@@ -1,0 +1,15 @@
+id: CNH-62-0017
+name: 甘肃中医药大学附属医院
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000063
+  status: filed
+  cfdi_company_id: 6C211856C0A8033332F8C31EA1DB6E35
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-6c211856c0a8033332f8c31ea1db6e35

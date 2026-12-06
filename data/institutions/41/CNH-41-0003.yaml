@@ -1,0 +1,15 @@
+id: CNH-41-0003
+name: 河南省疾病预防控制中心
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000061
+  status: filed
+  cfdi_company_id: 701D362EC0A803337327825A8EEE4AE7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-701d362ec0a803337327825a8eee4ae7

@@ -1,0 +1,15 @@
+id: CNH-11-0052
+name: 北京市密云区医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000756
+  status: filed
+  cfdi_company_id: DBE9EE89C0A803335A2A97414E8E3D41
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dbe9ee89c0a803335a2a97414e8e3d41

@@ -1,0 +1,28 @@
+id: CNH-33-0073
+name: 台州市肿瘤医院(温岭市第二人民医院)
+province: 浙江省
+city: 温岭市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000066
+  status: filed
+  cfdi_company_id: 63BB5391C0A803336CB1AE1E8E76BC27
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-63bb5391c0a803336cb1ae1e8e76bc27
+aliases:
+- name: 温岭市第二人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'
+- name: 台州市肿瘤医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+    accessed: '2026-09-05'

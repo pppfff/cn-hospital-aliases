@@ -1,0 +1,30 @@
+id: CNH-22-0003
+name: 吉林省人民医院
+province: 吉林省
+city: 长春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000055
+  status: filed
+  cfdi_company_id: 0B0C702AC0A803331BFA908B88234450
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0b0c702ac0a803331bfa908b88234450
+  ror: https://ror.org/00n5w1596
+aliases:
+- name: Jilin People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00n5w1596
+    accessed: '2026-09-05'
+- name: People 's Hospital of Jilin Province
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00n5w1596
+    accessed: '2026-09-05'
+english_name: Jilin People's Hospital

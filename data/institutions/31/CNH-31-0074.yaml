@@ -1,0 +1,15 @@
+id: CNH-31-0074
+name: 上海市宝山区大场医院/上海交通大学医学院附属仁济医院宝山分院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000014
+  status: filed
+  cfdi_company_id: 19F38B93C0A803335668768B1EDB3C8F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-19f38b93c0a803335668768b1edb3c8f

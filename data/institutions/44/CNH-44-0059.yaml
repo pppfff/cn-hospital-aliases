@@ -1,0 +1,16 @@
+id: CNH-44-0059
+name: 深圳市宝安区松岗人民医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000587
+  status: filed
+  cfdi_company_id: EFEA42A5C0A803331E021FB0528498E7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-efea42a5c0a803331e021fb0528498e7
+  ror: https://ror.org/04zgjsw72

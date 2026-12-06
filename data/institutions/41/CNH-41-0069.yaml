@@ -1,0 +1,15 @@
+id: CNH-41-0069
+name: 襄城县人民医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000173
+  status: filed
+  cfdi_company_id: A97994F6C0A80333429A953202E9209D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a97994f6c0a80333429a953202e9209d

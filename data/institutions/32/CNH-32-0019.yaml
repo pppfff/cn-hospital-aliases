@@ -1,0 +1,16 @@
+id: CNH-32-0019
+name: 昆山市第一人民医院
+province: 江苏省
+city: 昆山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000549
+  status: filed
+  cfdi_company_id: C5CCE4B1C0A803335033AF7C44BE0FFA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c5cce4b1c0a803335033af7c44be0ffa
+  ror: https://ror.org/01kzsq416

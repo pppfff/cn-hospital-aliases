@@ -1,0 +1,15 @@
+id: CNH-33-0110
+name: 海宁市人民医院
+province: 浙江省
+city: 海宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000176
+  status: filed
+  cfdi_company_id: 95E94D3CC0A80333445A7EBF48247F26
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-95e94d3cc0a80333445a7ebf48247f26

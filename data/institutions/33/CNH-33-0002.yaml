@@ -1,0 +1,15 @@
+id: CNH-33-0002
+name: 浙江省人民医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000026
+  status: filed
+  cfdi_company_id: EB0B899AC0A80333456B302EC62F8443
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-eb0b899ac0a80333456b302ec62f8443

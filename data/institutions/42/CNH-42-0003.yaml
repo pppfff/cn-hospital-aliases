@@ -1,0 +1,30 @@
+id: CNH-42-0003
+name: 十堰市太和医院
+province: 湖北省
+city: 十堰市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000012
+  status: filed
+  cfdi_company_id: E9CABD3DC0A803335C3D6F6CF27E207C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e9cabd3dc0a803335c3d6f6cf27e207c
+  ror: https://ror.org/02ftdsn70
+aliases:
+- name: Taihe Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02ftdsn70
+    accessed: '2026-09-05'
+- name: Yunyang Region People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/02ftdsn70
+    accessed: '2026-09-05'
+english_name: Taihe Hospital

@@ -1,0 +1,30 @@
+id: CNH-53-0005
+name: 云南省第三人民医院
+province: 云南省
+city: 昆明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000254
+  status: filed
+  cfdi_company_id: 71459876C0A803331478331A585293DB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-71459876c0a803331478331a585293db
+  ror: https://ror.org/0555qme52
+aliases:
+- name: Third People's Hospital of Yunnan Province
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/0555qme52
+    accessed: '2026-09-05'
+- name: Yunnan Third People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/0555qme52
+    accessed: '2026-09-05'
+english_name: Third People's Hospital of Yunnan Province

@@ -1,0 +1,15 @@
+id: CNH-51-0021
+name: 四川大学华西第二医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000428
+  status: filed
+  cfdi_company_id: 724A3AB3C0A80333232F96AB34303977
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-724a3ab3c0a80333232f96ab34303977

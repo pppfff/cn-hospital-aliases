@@ -1,0 +1,15 @@
+id: CNH-32-0007
+name: 泰州市人民医院
+province: 江苏省
+city: 泰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000283
+  status: filed
+  cfdi_company_id: BC0224CDC0A803333C494C112CEB6A1E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bc0224cdc0a803333c494c112ceb6a1e

@@ -1,0 +1,15 @@
+id: CNH-44-0010
+name: 广州中医药大学第一附属医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000012
+  status: filed
+  cfdi_company_id: B3F0E53DC0A8033329CB5DE80259FD87
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b3f0e53dc0a8033329cb5de80259fd87

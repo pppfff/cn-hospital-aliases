@@ -1,0 +1,54 @@
+id: CNH-32-0061
+name: 南京医科大学第一附属医院（江苏省人民医院）
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000824
+  status: filed
+  cfdi_company_id: 382BA8B0C0A803335B4CE03A0DBA2371
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+english_name: Jiangsu Province Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-382ba8b0c0a803335b4ce03a0dba2371
+  ror: https://ror.org/04py1g812
+aliases:
+- name: 江苏省人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: 南京医科大学第一附属医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: Jiangsu Province Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000940.html
+    accessed: '2026-09-05'
+- name: 江苏省医
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 南医大一附院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: First Affiliated Hospital of Nanjing Medical University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/04py1g812
+    accessed: '2026-09-05'

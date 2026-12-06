@@ -1,0 +1,27 @@
+id: CNH-44-0017
+name: 北京大学深圳医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000078
+  status: filed
+  cfdi_company_id: 45E31950C0A80333157EAF9EAD1B853B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-45e31950c0a80333157eaf9ead1b853b
+  ror: https://ror.org/03kkjyb15
+aliases:
+- name: Peking University Shenzhen Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03kkjyb15
+    accessed: '2026-09-05'
+- name: Shenzhen Central Hospital
+  status: rejected
+  reason: 机构张冠李戴：北大深圳医院并非深圳市中心医院
+english_name: Peking University Shenzhen Hospital

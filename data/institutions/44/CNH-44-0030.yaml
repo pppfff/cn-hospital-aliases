@@ -1,0 +1,33 @@
+id: CNH-44-0030
+name: 广州医科大学附属第一医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000194
+  status: filed
+  cfdi_company_id: 3BBE3CEEC0A803331320F715D583EF2C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+english_name: The First Affiliated Hospital of Guangzhou Medical University
+identifiers:
+  legacy_v04: cnha-cfdi-3bbe3ceec0a803331320f715d583ef2c
+  ror: https://ror.org/00z0j0d77
+aliases:
+- name: The First Affiliated Hospital of Guangzhou Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
+    accessed: '2026-09-05'
+- name: 广医一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 呼吸领域高频简称
+- name: 广州呼吸健康研究院
+  status: rejected
+  reason: 研究院为院内机构，原表备注即未定是否按医院级收录

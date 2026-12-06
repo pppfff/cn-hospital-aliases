@@ -1,0 +1,10 @@
+[Unit]
+Description=Run CFDI institution sync on the 1st of every month at 03:00
+
+[Timer]
+OnCalendar=*-*-01 03:00:00
+Persistent=true
+RandomizedDelaySec=1800
+
+[Install]
+WantedBy=timers.target

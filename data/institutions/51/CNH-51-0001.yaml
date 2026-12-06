@@ -1,0 +1,24 @@
+id: CNH-51-0001
+name: 成都市妇女儿童中心医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000004
+  status: filed
+  cfdi_company_id: ACA5253CC0A803331756B31326D171C1
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-aca5253cc0a803331756b31326d171c1
+  ror: https://ror.org/008x2am79
+aliases:
+- name: Chengdu Women's and Children's Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/008x2am79
+    accessed: '2026-09-05'
+english_name: Chengdu Women's and Children's Central Hospital

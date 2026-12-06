@@ -1,0 +1,54 @@
+id: CNH-12-0029
+name: 天津市肿瘤医院（天津医科大学肿瘤医院）
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000803
+  status: filed
+  cfdi_company_id: F38BBD78C0A80333056A73B8390ED2C2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+english_name: Tianjin Medical University Cancer Institute and Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-f38bbd78c0a80333056a73b8390ed2c2
+  ror: https://ror.org/0152hn881
+aliases:
+- name: 天津医科大学肿瘤医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: 天津市肿瘤医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: Tianjin Medical University Cancer Institute and Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://gs.tmu.edu.cn/_upload/article/files/25/92/b1ddeac8440d816796748f7f9544/6b270462-3758-4b0a-85f4-f306c880f31e.pdf
+    accessed: '2026-09-05'
+- name: 天津肿瘤医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 天肿
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 肿瘤领域高频简称
+- name: TMUCIH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/0152hn881
+    accessed: '2026-09-05'

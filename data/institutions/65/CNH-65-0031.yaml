@@ -1,0 +1,15 @@
+id: CNH-65-0031
+name: 昌吉市人民医院
+province: 新疆维吾尔自治区
+city: 昌吉回族自治州
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000065
+  status: filed
+  cfdi_company_id: 025E0D70C0A803331B14C3A75E70769D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-025e0d70c0a803331b14c3a75e70769d

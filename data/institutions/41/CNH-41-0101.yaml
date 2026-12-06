@@ -1,0 +1,15 @@
+id: CNH-41-0101
+name: 太康县人民医院
+province: 河南省
+city: 周口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000134
+  status: filed
+  cfdi_company_id: 2B5B1A74C0A803332B005FC6B285FDA9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-2b5b1a74c0a803332b005fc6b285fda9

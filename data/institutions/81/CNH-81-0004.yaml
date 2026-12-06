@@ -1,0 +1,29 @@
+id: CNH-81-0004
+name: 玛丽医院
+province: 中国香港
+city: 香港
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000045
+  status: filed
+  cfdi_company_id: B51A5D83C0A8033320AF88F899DC8978
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b51a5d83c0a8033320af88f899dc8978
+aliases:
+- name: 香港玛丽医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 内地同行常用表述
+- name: Queen Mary Hospital
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+english_name: Queen Mary Hospital

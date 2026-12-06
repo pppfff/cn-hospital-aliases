@@ -1,0 +1,15 @@
+id: CNH-37-0112
+name: 荣成市人民医院
+province: 山东省
+city: 荣成市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000091
+  status: filed
+  cfdi_company_id: 222781C6C0A8033326734E8CF9BD1355
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-222781c6c0a8033326734e8cf9bd1355

@@ -1,0 +1,15 @@
+id: CNH-36-0024
+name: 赣州市肿瘤医院
+province: 江西省
+city: 赣州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000801
+  status: filed
+  cfdi_company_id: 1907957FC0A8033367635446B4CED5DA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1907957fc0a8033367635446b4ced5da

@@ -1,0 +1,15 @@
+id: CNH-14-0011
+name: 山西省运城市中心医院
+province: 山西省
+city: 运城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000384
+  status: filed
+  cfdi_company_id: 4D0CB7E0C0A8033352F00ED30DDC2033
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4d0cb7e0c0a8033352f00ed30ddc2033

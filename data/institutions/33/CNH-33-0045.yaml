@@ -1,0 +1,15 @@
+id: CNH-33-0045
+name: 东阳市人民医院
+province: 浙江省
+city: 东阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000839
+  status: filed
+  cfdi_company_id: 1943CBBEC0A8033322E3DCE9E2583B0B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1943cbbec0a8033322e3dce9e2583b0b

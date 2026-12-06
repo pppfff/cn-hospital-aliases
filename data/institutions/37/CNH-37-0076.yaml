@@ -1,0 +1,15 @@
+id: CNH-37-0076
+name: 德州市第二人民医院
+province: 山东省
+city: 德州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000116
+  status: filed
+  cfdi_company_id: 25291A95C0A803335E2E7F6C7642BFE2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-25291a95c0a803335e2e7f6c7642bfe2

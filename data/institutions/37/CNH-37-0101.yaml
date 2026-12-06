@@ -1,0 +1,15 @@
+id: CNH-37-0101
+name: 滨州市中心医院
+province: 山东省
+city: 滨州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000177
+  status: filed
+  cfdi_company_id: DF251CD8C0A80333691C16B2CCD02981
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-df251cd8c0a80333691c16b2ccd02981

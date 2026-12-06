@@ -1,0 +1,42 @@
+id: CNH-22-0006
+name: 吉林大学第一医院
+province: 吉林省
+city: 长春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000193
+  status: filed
+  cfdi_company_id: 28C180C3C0A803337C9A4EAF72B893EA
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+english_name: The First Hospital of Jilin University
+identifiers:
+  legacy_v04: cnha-cfdi-28c180c3c0a803337c9a4eaf72b893ea
+  ror: https://ror.org/034haf133
+aliases:
+- name: The First Hospital of Jilin University
+  kind: english
+  grade: A
+  evidence:
+  - url: https://cie.jlu.edu.cn/info/1137/1681.htm
+    accessed: '2026-09-05'
+- name: 吉大一院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 白求恩第一医院
+  kind: parallel_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: 白求恩医科大学第一临床学院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2000年前曾用名

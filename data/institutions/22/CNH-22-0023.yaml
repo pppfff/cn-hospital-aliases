@@ -1,0 +1,15 @@
+id: CNH-22-0023
+name: 通化市中医院
+province: 吉林省
+city: 通化市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000098
+  status: filed
+  cfdi_company_id: C562890EC0A803330AE831B8A33659DC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c562890ec0a803330ae831b8a33659dc

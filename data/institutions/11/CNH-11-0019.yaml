@@ -1,0 +1,15 @@
+id: CNH-11-0019
+name: 北京高博博仁医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000217
+  status: filed
+  cfdi_company_id: 5B7156D2C0A803335A9928F48F4315CC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5b7156d2c0a803335a9928f48f4315cc

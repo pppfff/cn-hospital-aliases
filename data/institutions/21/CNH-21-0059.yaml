@@ -1,0 +1,15 @@
+id: CNH-21-0059
+name: 东港市中心医院
+province: 辽宁省
+city: 东港市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000267
+  status: filed
+  cfdi_company_id: 43CC418CC0A8033367A8CB086D7FF73F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-43cc418cc0a8033367a8cb086d7ff73f

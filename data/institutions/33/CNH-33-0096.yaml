@@ -1,0 +1,15 @@
+id: CNH-33-0096
+name: 衢州市柯城区人民医院
+province: 浙江省
+city: 衢州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000110
+  status: filed
+  cfdi_company_id: 7170125FC0A803331495ABB8EF0E6B22
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-7170125fc0a803331495abb8ef0e6b22

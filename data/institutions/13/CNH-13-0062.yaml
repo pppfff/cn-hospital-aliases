@@ -1,0 +1,15 @@
+id: CNH-13-0062
+name: 华北医疗健康集团峰峰总医院
+province: 河北省
+city: 邯郸市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000217
+  status: filed
+  cfdi_company_id: 9E4789F3C0A803330E6DE19AF2A0B4C2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9e4789f3c0a803330e6de19af2a0b4c2

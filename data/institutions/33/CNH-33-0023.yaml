@@ -1,0 +1,24 @@
+id: CNH-33-0023
+name: 丽水市中心医院
+province: 浙江省
+city: 丽水市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000294
+  status: filed
+  cfdi_company_id: A19CDCF4C0A8033304A04100126047C3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a19cdcf4c0a8033304a04100126047c3
+  ror: https://ror.org/023e72x78
+aliases:
+- name: Lishui Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/023e72x78
+    accessed: '2026-09-05'
+english_name: Lishui Central Hospital

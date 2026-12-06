@@ -1,0 +1,15 @@
+id: CNH-52-0025
+name: 铜仁市人民医院
+province: 贵州省
+city: 铜仁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000270
+  status: filed
+  cfdi_company_id: 3FE4F577C0A8033355A40FF64065116B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3fe4f577c0a8033355a40ff64065116b

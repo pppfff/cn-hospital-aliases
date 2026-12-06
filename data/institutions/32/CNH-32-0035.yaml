@@ -1,0 +1,15 @@
+id: CNH-32-0035
+name: 徐州市儿童医院
+province: 江苏省
+city: 徐州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000692
+  status: filed
+  cfdi_company_id: C5D26C31C0A803336617F6879A6343E5
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c5d26c31c0a803336617f6879a6343e5

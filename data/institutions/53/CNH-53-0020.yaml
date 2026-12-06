@@ -1,0 +1,15 @@
+id: CNH-53-0020
+name: 曲靖市中医医院
+province: 云南省
+city: 曲靖市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000026
+  status: filed
+  cfdi_company_id: BA8EC4BDC0A8033305E23BB1E26FD5E6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ba8ec4bdc0a8033305e23bb1e26fd5e6

@@ -1,0 +1,15 @@
+id: CNH-51-0053
+name: 成都市郫都区中医医院
+province: 四川省
+city: 成都市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000100
+  status: filed
+  cfdi_company_id: C489258AC0A80333463E0B89FF82139D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c489258ac0a80333463e0b89ff82139d

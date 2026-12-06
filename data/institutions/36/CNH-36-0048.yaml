@@ -1,0 +1,15 @@
+id: CNH-36-0048
+name: 宜春市妇幼保健院
+province: 江西省
+city: 宜春市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000137
+  status: filed
+  cfdi_company_id: 5A92AAD5C0A803330DC6648696963642
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5a92aad5c0a803330dc6648696963642

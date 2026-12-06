@@ -1,0 +1,15 @@
+id: CNH-65-0016
+name: 和田地区维吾尔医医院
+province: 新疆维吾尔自治区
+city: 和田市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000084
+  status: filed
+  cfdi_company_id: DAD5103FC0A8033367ADBEA3AF23AA32
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dad5103fc0a8033367adbea3af23aa32

@@ -1,0 +1,15 @@
+id: CNH-41-0133
+name: 新野县人民医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000235
+  status: filed
+  cfdi_company_id: BC55CDB8C0A803331DE0DB43970B3158
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bc55cdb8c0a803331de0db43970b3158

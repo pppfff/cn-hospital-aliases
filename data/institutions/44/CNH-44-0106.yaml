@@ -1,0 +1,15 @@
+id: CNH-44-0106
+name: 深圳市眼科医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000082
+  status: filed
+  cfdi_company_id: 555E3F43C0A803332000B466FB387472
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-555e3f43c0a803332000b466fb387472

@@ -1,0 +1,15 @@
+id: CNH-41-0048
+name: 河南省儿童医院郑州儿童医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000864
+  status: filed
+  cfdi_company_id: 4210A8EDC0A8033344F3811B997FD70B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4210a8edc0a8033344f3811b997fd70b

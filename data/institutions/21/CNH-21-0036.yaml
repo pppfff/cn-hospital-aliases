@@ -1,0 +1,15 @@
+id: CNH-21-0036
+name: 北票市中心医院药物临床试验机构
+province: 辽宁省
+city: 北票市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000085
+  status: filed
+  cfdi_company_id: A9BBE141C0A803337FF187B035DF12EC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a9bbe141c0a803337ff187b035df12ec

@@ -1,0 +1,16 @@
+id: CNH-44-0075
+name: 深圳市中医院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000836
+  status: filed
+  cfdi_company_id: F4A48744C0A803333867DA16826D2699
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f4a48744c0a803333867da16826d2699
+  ror: https://ror.org/00b16vp10

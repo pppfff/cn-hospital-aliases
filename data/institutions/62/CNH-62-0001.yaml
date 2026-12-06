@@ -1,0 +1,24 @@
+id: CNH-62-0001
+name: 甘肃省人民医院
+province: 甘肃省
+city: 兰州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000007
+  status: filed
+  cfdi_company_id: 5577712BC0A8033304FCB807DBD904E0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5577712bc0a8033304fcb807dbd904e0
+  ror: https://ror.org/02axars19
+aliases:
+- name: Gansu Provincial Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/02axars19
+    accessed: '2026-09-05'
+english_name: Gansu Provincial Hospital

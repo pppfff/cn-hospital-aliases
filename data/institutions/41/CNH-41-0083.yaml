@@ -1,0 +1,15 @@
+id: CNH-41-0083
+name: 登封嵩正中医院
+province: 河南省
+city: 登封市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000095
+  status: filed
+  cfdi_company_id: BB66A641C0A8033301BA4E400B62484B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bb66a641c0a8033301ba4e400b62484b

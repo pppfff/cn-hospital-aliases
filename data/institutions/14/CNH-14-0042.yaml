@@ -1,0 +1,15 @@
+id: CNH-14-0042
+name: 山西盈康一生总医院
+province: 山西省
+city: 运城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000217
+  status: filed
+  cfdi_company_id: 8CEE51A7C0A8033357845C21FDF506D3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8cee51a7c0a8033357845c21fdf506d3

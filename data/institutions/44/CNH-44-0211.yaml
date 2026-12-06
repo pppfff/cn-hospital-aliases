@@ -1,0 +1,15 @@
+id: CNH-44-0211
+name: 罗定市人民医院
+province: 广东省
+city: 云浮市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000177
+  status: filed
+  cfdi_company_id: E3FCC8A5C0A803333722534B69E96C42
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e3fcc8a5c0a803333722534b69e96c42

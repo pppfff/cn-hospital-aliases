@@ -1,0 +1,15 @@
+id: CNH-33-0071
+name: 杭州市妇产科医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000170
+  status: filed
+  cfdi_company_id: 0D9C16CAC0A8033308C292AB2C8D527C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0d9c16cac0a8033308c292ab2c8d527c

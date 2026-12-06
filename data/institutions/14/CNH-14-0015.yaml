@@ -1,0 +1,51 @@
+id: CNH-14-0015
+name: 山西医科大学第二医院（山西医科大学第二医院互联网医院、山西红十字医院）
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000537
+  status: filed
+  cfdi_company_id: 90498CB3C0A80333608CF87EC8056CE6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-90498cb3c0a80333608cf87ec8056ce6
+  ror: https://ror.org/03tn5kh37
+aliases:
+- name: 山西红十字医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'
+- name: 山西医科大学第二医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'
+- name: 山西医科大学第二医院互联网医院
+  kind: official_variant
+  grade: B
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+    accessed: '2026-09-05'
+- name: Second Hospital of Shanxi Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/03tn5kh37
+    accessed: '2026-09-05'
+- name: Shanxi Medical University Second Clinical Medical College
+  status: rejected
+  reason: 临床医学院名称，非医院别名
+- name: Shanxi Red Cross Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/03tn5kh37
+    accessed: '2026-09-05'
+english_name: Second Hospital of Shanxi Medical University

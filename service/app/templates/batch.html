@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}批量归一{% endblock %}
+{% block content %}
+<h1>中心列表批量标准化</h1>
+<p class="subtitle">上传临床试验中心列表（<code>.xlsx</code> 或 <code>.csv</code>），保留原始列并追加标准名称、机构 ID、备案号、证据等级与候选列表。</p>
+
+<div class="notice">
+  <strong>隐私与限制说明：</strong>网页批量免登录，限 <strong>500 行 / 2 MB / 每小时 10 次</strong>。上传文件仅在服务器内存中实时处理，不落盘、不记录内容。HTTP 阶段请勿上传含受试者隐私信息的文件；更大文件请使用 <code>POST /v1/batch</code> 或离线 CLI / WorkBuddy 技能。
+</div>
+
+{% if error %}
+<div class="alert alert-error">{{ error }}</div>
+{% endif %}
+
+<form class="card form-grid" method="post" action="/batch" enctype="multipart/form-data">
+  <div class="field full">
+    <label for="batch-file">选择文件（.xlsx / .csv）</label>
+    <input id="batch-file" type="file" name="file" accept=".xlsx,.csv" required>
+  </div>
+  <div class="field">
+    <label for="col-name">医院名称列名（留空自动识别）</label>
+    <input id="col-name" type="text" name="column" placeholder="如：中心名称 / hospital_name">
+  </div>
+  <div class="field">
+    <label for="col-prov">省份列名（可选，用于消歧）</label>
+    <input id="col-prov" type="text" name="province_column" placeholder="如：省份 / province">
+  </div>
+  <div class="field">
+    <label for="col-city">城市列名（可选，用于消歧）</label>
+    <input id="col-city" type="text" name="city_column" placeholder="如：城市 / city">
+  </div>
+  <div class="field">
+    <label for="out-fmt">输出格式</label>
+    <select id="out-fmt" name="output_format">
+      <option value="xlsx">Excel (.xlsx，含汇总统计页)</option>
+      <option value="csv">CSV (.csv，UTF-8 BOM)</option>
+    </select>
+  </div>
+  <div class="field full form-actions">
+    <button type="submit" name="mode" value="download" class="btn btn-primary">直接标准化并下载</button>
+    <button type="submit" name="mode" value="preview" class="btn btn-outline">在线预览前 50 行</button>
+  </div>
+</form>
+
+{% if summary %}
+<section class="section">
+  <h2>本次处理统计（数据版本 <code>v{{ summary.data_version }}</code>）</h2>
+  <div class="stats-strip">
+    <div class="stat-item"><div class="stat-num">{{ summary.total }}</div><div class="stat-label">总行数</div></div>
+    <div class="stat-item"><div class="stat-num">{{ summary.matched }} ({{ "%.1f"|format(summary.matched_rate * 100) }}%)</div><div class="stat-label">精确匹配</div></div>
+    <div class="stat-item"><div class="stat-num">{{ summary.ambiguous }}</div><div class="stat-label">存在歧义</div></div>
+    <div class="stat-item"><div class="stat-num">{{ summary.suggested }}</div><div class="stat-label">模糊候选（未填ID）</div></div>
+    <div class="stat-item"><div class="stat-num">{{ summary.unmatched }}</div><div class="stat-label">未匹配</div></div>
+  </div>
+</section>
+{% endif %}
+
+{% if preview %}
+<section class="section">
+  <h2>结果预览{% if preview.truncated %}（仅展示前 50 行，请重新选择文件点击“直接标准化并下载”获取全量）{% endif %}</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>{% for h in preview.headers %}<th>{{ h }}</th>{% endfor %}</tr>
+      </thead>
+      <tbody>
+        {% for row in preview.rows %}
+        <tr>{% for cell in row %}<td>{{ cell }}</td>{% endfor %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endif %}
+{% endblock %}

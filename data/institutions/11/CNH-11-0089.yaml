@@ -1,0 +1,15 @@
+id: CNH-11-0089
+name: 北京市怀柔区中医医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000112
+  status: filed
+  cfdi_company_id: F8AC47A8C0A803337FF4FDD0955E69F8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f8ac47a8c0a803337ff4fdd0955e69f8

@@ -1,0 +1,62 @@
+id: CNH-42-0026
+name: 武汉市第四医院（武汉市普爱医院、武汉市骨科医院）
+province: 湖北省
+city: 武汉市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000451
+  status: filed
+  cfdi_company_id: 2A76F77DC0A8033311314F9BE1ED9183
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-2a76f77dc0a8033311314f9be1ed9183
+  ror: https://ror.org/00qavst65
+aliases:
+- name: 武汉市第四医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: http://www.puaihospital.net/
+    accessed: '2026-09-05'
+- name: 武汉市普爱医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.puaihospital.net/
+    accessed: '2026-09-05'
+- name: 武汉市骨科医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: http://www.puaihospital.net/
+    accessed: '2026-09-05'
+- name: 汉口普爱医院
+  kind: historical
+  grade: A
+  valid_from: '1864'
+  valid_to: '1958'
+  evidence:
+  - url: https://www.puaihospital.cn/list/2.html
+    accessed: '2026-09-06'
+- name: 武汉普爱医院
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://www.puaihospital.cn/view/14.html
+    accessed: '2026-09-06'
+- name: Wuhan Fourth Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00qavst65
+    accessed: '2026-09-05'
+- name: Wuhan Puai Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/00qavst65
+    accessed: '2026-09-05'
+english_name: Wuhan Fourth Hospital

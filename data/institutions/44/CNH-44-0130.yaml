@@ -1,0 +1,15 @@
+id: CNH-44-0130
+name: 佛山市三水区人民医院
+province: 广东省
+city: 佛山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000141
+  status: filed
+  cfdi_company_id: E379134BC0A8033322E0EAD36771814E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e379134bc0a8033322e0ead36771814e

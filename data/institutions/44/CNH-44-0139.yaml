@@ -1,0 +1,15 @@
+id: CNH-44-0139
+name: 深圳市龙岗区妇幼保健院
+province: 广东省
+city: 深圳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000292
+  status: filed
+  cfdi_company_id: DF7A4739C0A80333547166F70D4C8369
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-df7a4739c0a80333547166f70d4c8369

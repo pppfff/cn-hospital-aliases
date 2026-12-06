@@ -1,0 +1,15 @@
+id: CNH-23-0032
+name: 鸡西鸡矿医院
+province: 黑龙江省
+city: 鸡西市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000085
+  status: filed
+  cfdi_company_id: DF95984EC0A8033354635B7A497C728F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-df95984ec0a8033354635b7a497c728f

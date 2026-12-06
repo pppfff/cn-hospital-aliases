@@ -1,0 +1,15 @@
+id: CNH-41-0068
+name: 邓州市中心医院
+province: 河南省
+city: 邓州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000170
+  status: filed
+  cfdi_company_id: 3F747459C0A8033375B92ED7EA409749
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3f747459c0a8033375b92ed7ea409749

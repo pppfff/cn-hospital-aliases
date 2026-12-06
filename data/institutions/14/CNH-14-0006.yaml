@@ -1,0 +1,15 @@
+id: CNH-14-0006
+name: 晋城大医院
+province: 山西省
+city: 晋城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000028
+  status: filed
+  cfdi_company_id: FAA6CCACC0A803330061D5DA63EF4880
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-faa6ccacc0a803330061d5da63ef4880

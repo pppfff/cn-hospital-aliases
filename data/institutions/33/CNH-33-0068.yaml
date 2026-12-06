@@ -1,0 +1,15 @@
+id: CNH-33-0068
+name: 绍兴市中医院
+province: 浙江省
+city: 绍兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000090
+  status: filed
+  cfdi_company_id: D97DA206C0A803331D734DAA0BD5E3F4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d97da206c0a803331d734daa0bd5e3f4

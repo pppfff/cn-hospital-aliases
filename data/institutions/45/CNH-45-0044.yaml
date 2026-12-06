@@ -1,0 +1,15 @@
+id: CNH-45-0044
+name: 玉林市中西医结合骨科医院
+province: 广西壮族自治区
+city: 玉林市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000264
+  status: filed
+  cfdi_company_id: E3879BE0C0A803330EB93CC8D069FB52
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e3879be0c0a803330eb93cc8d069fb52

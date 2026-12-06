@@ -1,0 +1,15 @@
+id: CNH-51-0079
+name: 江油市第二人民医院
+province: 四川省
+city: 江油市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000172
+  status: filed
+  cfdi_company_id: 029C782DC0A803337234B2440A735DEC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-029c782dc0a803337234b2440a735dec

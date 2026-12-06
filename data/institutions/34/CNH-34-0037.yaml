@@ -1,0 +1,15 @@
+id: CNH-34-0037
+name: 淮北市人民医院
+province: 安徽省
+city: 淮北市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000095
+  status: filed
+  cfdi_company_id: 8FF65ECCC0A80333028F9AA7DA0C1757
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8ff65eccc0a80333028f9aa7da0c1757

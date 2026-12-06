@@ -1,0 +1,15 @@
+id: CNH-41-0067
+name: 洛阳市妇幼保健院
+province: 河南省
+city: 洛阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000163
+  status: filed
+  cfdi_company_id: 46FEAAB7C0A803332F5422E50BA75D57
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-46feaab7c0a803332f5422e50ba75d57

@@ -1,0 +1,15 @@
+id: CNH-41-0102
+name: 林州红旗渠医院
+province: 河南省
+city: 林州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000155
+  status: filed
+  cfdi_company_id: 3139983CC0A803331661BCB9F61F8A0F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3139983cc0a803331661bcb9f61f8a0f

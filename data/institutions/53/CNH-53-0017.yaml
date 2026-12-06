@@ -1,0 +1,24 @@
+id: CNH-53-0017
+name: 昆明市儿童医院
+province: 云南省
+city: 昆明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000038
+  status: filed
+  cfdi_company_id: FDD05094C0A803332E4470A4901A5DB0
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fdd05094c0a803332e4470a4901a5db0
+  ror: https://ror.org/00fjv1g65
+aliases:
+- name: Kunming Children's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00fjv1g65
+    accessed: '2026-09-05'
+english_name: Kunming Children's Hospital

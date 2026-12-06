@@ -1,0 +1,53 @@
+id: CNH-32-0018
+name: 南通市第一人民医院
+province: 江苏省
+city: 南通市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000542
+  status: filed
+  cfdi_company_id: 95A4D38CC0A803333E4235F2DDB5C2F6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-95a4d38cc0a803333e4235f2ddb5c2f6
+  ror: https://ror.org/05pdn2z45
+aliases:
+- name: 南通大学第二附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://ntdxxb.ntu.edu.cn/2017/0301/c2453a56107/page.htm
+    accessed: '2026-09-06'
+- name: 南通医学院第二附属医院
+  kind: historical
+  grade: A
+  valid_from: '1992'
+  valid_to: '2004'
+  evidence:
+  - url: https://ntdxxb.ntu.edu.cn/2017/0301/c2453a56107/page.htm
+    accessed: '2026-09-06'
+- name: Affiliated Hospital 2 of Nantong University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05pdn2z45
+    accessed: '2026-09-05'
+- name: Nantong First People’s Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05pdn2z45
+    accessed: '2026-09-05'
+- name: Second Affiliated Hospital of Nantong University
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05pdn2z45
+    accessed: '2026-09-05'
+- name: 第一人民医院
+  status: rejected
+  reason: 全国通用裸名，不可解析
+english_name: Affiliated Hospital 2 of Nantong University

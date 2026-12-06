@@ -1,0 +1,15 @@
+id: CNH-21-0045
+name: 辽宁省健康产业集团本钢总医院
+province: 辽宁省
+city: 本溪市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000109
+  status: filed
+  cfdi_company_id: FDE7A123C0A803334D2F0DA64ADE07C9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fde7a123c0a803334d2f0da64ade07c9

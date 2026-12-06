@@ -1,0 +1,15 @@
+id: CNH-41-0038
+name: 洛阳市中心医院
+province: 河南省
+city: 洛阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000645
+  status: filed
+  cfdi_company_id: F9EFD0EAC0A80333407E25E7DA152CF9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f9efd0eac0a80333407e25e7da152cf9

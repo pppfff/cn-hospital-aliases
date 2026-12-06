@@ -1,0 +1,15 @@
+id: CNH-41-0064
+name: 开封市中心医院
+province: 河南省
+city: 开封市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000130
+  status: filed
+  cfdi_company_id: 4BC1A2CCC0A8033326E042DA68A642CD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4bc1a2ccc0a8033326e042da68a642cd

@@ -1,0 +1,28 @@
+id: CNH-21-0046
+name: 沈阳市中西医结合医院（沈阳市第七人民医院、沈阳市皮肤病研究所）
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000113
+  status: filed
+  cfdi_company_id: A28C6DE9C0A8033379F837ADB6475EF8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a28c6de9c0a8033379f837adb6475ef8
+aliases:
+- name: 沈阳市第七人民医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'
+- name: 沈阳市中西医结合医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+    accessed: '2026-09-05'

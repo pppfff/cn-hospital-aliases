@@ -1,0 +1,38 @@
+id: CNH-51-0013
+name: 首都医科大学附属北京安贞医院南充医院 (南充市中心医院)
+province: 四川省
+city: 南充市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000274
+  status: filed
+  cfdi_company_id: DB373E4BC0A8033358AA9E0C82BD6C96
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-db373e4bc0a8033358aa9e0c82bd6c96
+  ror: https://ror.org/05n50qc07
+aliases:
+- name: 南充市中心医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'
+- name: 首都医科大学附属北京安贞医院南充医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+    accessed: '2026-09-05'
+- name: Kawakita Hospital
+  status: rejected
+  reason: 冷僻历史英文名（川北医院旧称），误匹配风险高
+- name: Nanchong Central Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05n50qc07
+    accessed: '2026-09-05'

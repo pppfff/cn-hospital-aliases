@@ -1,0 +1,15 @@
+id: CNH-46-0001
+name: 海南医科大学第一附属医院
+province: 海南省
+city: 海口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000068
+  status: filed
+  cfdi_company_id: 3146BE4AC0A80333693C1B253E064A82
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-3146be4ac0a80333693c1b253e064a82

@@ -1,0 +1,36 @@
+id: CNH-12-0014
+name: 天津市中西医结合医院（天津市南开医院）
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000402
+  status: filed
+  cfdi_company_id: 367D16A9C0A803334D358B8A60341C23
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-367d16a9c0a803334d358b8a60341c23
+  ror: https://ror.org/00hq79z10
+aliases:
+- name: 天津市南开医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: 天津市中西医结合医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+    accessed: '2026-09-05'
+- name: Tianjin Nankai Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00hq79z10
+    accessed: '2026-09-05'
+english_name: Tianjin Nankai Hospital

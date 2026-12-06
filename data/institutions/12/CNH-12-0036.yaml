@@ -1,0 +1,15 @@
+id: CNH-12-0036
+name: 天津医科大学总医院空港医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000076
+  status: filed
+  cfdi_company_id: DD085AE5C0A803330D11D4FEFA6EA911
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-dd085ae5c0a803330d11d4fefa6ea911

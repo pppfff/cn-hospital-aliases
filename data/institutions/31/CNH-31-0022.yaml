@@ -1,0 +1,73 @@
+id: CNH-31-0022
+name: 上海交通大学医学院附属瑞金医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000252
+  status: filed
+  cfdi_company_id: 49AF8E67C0A803336507A7BB3F8DB7BC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+english_name: Ruijin Hospital, Shanghai Jiao Tong University School of Medicine
+identifiers:
+  legacy_v04: cnha-cfdi-49af8e67c0a803336507a7bb3f8db7bc
+  legacy_project_id: cnha-310101-ruijin
+  ror: https://ror.org/01hv94n30
+aliases:
+- name: Ruijin Hospital, Shanghai Jiao Tong University School of Medicine
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.shsmu.edu.cn/qnxzforum/info/1108/1217.htm
+    accessed: '2026-09-05'
+- name: 瑞金医院
+  kind: short_name
+  grade: A
+  evidence:
+  - url: https://rjvpn2.rjh.com.cn/2018RJPortal/main/yyjs/rjgk/index.shtml
+    accessed: '2026-09-04'
+- name: 广慈医院
+  kind: historical
+  grade: A
+  evidence:
+  - url: https://rjvpn2.rjh.com.cn/2018RJPortal/main/yyjs/rjgk/index.shtml
+    accessed: '2026-09-04'
+  valid_from: '1907'
+  valid_to: '1972'
+- name: 上海瑞金医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: 上海第二医科大学附属瑞金医院
+  kind: historical
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 2005年并入上海交大前曾用名
+- name: 瑞金医院北部院区
+  kind: campus
+  grade: C
+  campus: 北部院区（嘉定）
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 常用院区表述
+- name: Guǎngcí Yīyuàn
+  status: rejected
+  reason: 拼音转写（ROR罗马化产物）
+- name: Ruijin Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01hv94n30
+    accessed: '2026-09-05'
+- name: Ruìjīn Yīyuàn
+  status: rejected
+  reason: 拼音转写（ROR罗马化产物）
+- name: St. Marie Hospital
+  status: rejected
+  reason: 广慈医院前身的冷僻英文名（圣玛利亚），无试验使用场景

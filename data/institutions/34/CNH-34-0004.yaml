@@ -1,0 +1,15 @@
+id: CNH-34-0004
+name: 安徽济民肿瘤医院
+province: 安徽省
+city: 合肥市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000072
+  status: filed
+  cfdi_company_id: 27432D93C0A803332A3F40C53BF9B4A8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-27432d93c0a803332a3f40c53bf9b4a8

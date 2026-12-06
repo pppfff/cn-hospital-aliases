@@ -1,0 +1,15 @@
+id: CNH-36-0031
+name: 江西省全南县人民医院
+province: 江西省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000047
+  status: filed
+  cfdi_company_id: E002314EC0A803332E1312A093879AF3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e002314ec0a803332e1312a093879af3

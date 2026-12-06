@@ -1,0 +1,15 @@
+id: CNH-41-0131
+name: 叶县人民医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000220
+  status: filed
+  cfdi_company_id: 4199E9BFC0A8033363C81D4A2CB2874D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-4199e9bfc0a8033363c81d4a2cb2874d

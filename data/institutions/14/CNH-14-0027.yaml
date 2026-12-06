@@ -1,0 +1,15 @@
+id: CNH-14-0027
+name: 长治市第二人民医院药物临床试验机构
+province: 山西省
+city: 长治市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000135
+  status: filed
+  cfdi_company_id: 38A302D9C0A803330589D96AD40D9C99
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-38a302d9c0a803330589d96ad40d9c99

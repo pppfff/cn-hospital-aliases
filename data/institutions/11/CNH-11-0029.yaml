@@ -1,0 +1,45 @@
+id: CNH-11-0029
+name: 首都医科大学附属北京同仁医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000292
+  status: filed
+  cfdi_company_id: EE623EDBC0A8033330DE327BAEF0596F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ee623edbc0a8033330de327baef0596f
+  ror: https://ror.org/013e4n276
+aliases:
+- name: 北京同仁医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 同仁医院
+  status: rejected
+  reason: 跨机构同名（京/沪同仁），裸名不可解析
+- name: Beijing Tongren Hospital, Capital Medical University
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: BTH
+  kind: short_name
+  grade: B
+  evidence:
+  - url: https://ror.org/013e4n276
+    accessed: '2026-09-05'
+- name: Beijing Tongren Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/013e4n276
+    accessed: '2026-09-05'
+english_name: Beijing Tongren Hospital, Capital Medical University

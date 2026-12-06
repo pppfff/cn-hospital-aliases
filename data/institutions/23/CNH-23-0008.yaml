@@ -1,0 +1,15 @@
+id: CNH-23-0008
+name: 哈尔滨医科大学附属第四医院
+province: 黑龙江省
+city: 哈尔滨市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000234
+  status: filed
+  cfdi_company_id: 21C1D4C5C0A8033303AF8330397ABA7B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-21c1d4c5c0a8033303af8330397aba7b

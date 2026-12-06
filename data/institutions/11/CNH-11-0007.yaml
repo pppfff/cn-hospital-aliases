@@ -1,0 +1,24 @@
+id: CNH-11-0007
+name: 首都医科大学附属北京潞河医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000015
+  status: filed
+  cfdi_company_id: 447C2C0FC0A8033306E7455935CE5D05
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-447c2c0fc0a8033306e7455935ce5d05
+  ror: https://ror.org/01zyn4z03
+aliases:
+- name: Beijing Luhe Hospital Affiliated to Capital Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01zyn4z03
+    accessed: '2026-09-05'
+english_name: Beijing Luhe Hospital Affiliated to Capital Medical University

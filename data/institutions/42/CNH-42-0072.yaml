@@ -1,0 +1,15 @@
+id: CNH-42-0072
+name: 大冶市中医医院
+province: 湖北省
+city: 大冶市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000133
+  status: filed
+  cfdi_company_id: B24D02ADC0A803333CEC60389A147C38
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b24d02adc0a803333cec60389a147c38

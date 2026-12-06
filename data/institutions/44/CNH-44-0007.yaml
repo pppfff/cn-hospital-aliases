@@ -1,0 +1,42 @@
+id: CNH-44-0007
+name: 暨南大学附属第一医院（广州华侨医院）
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000043
+  status: filed
+  cfdi_company_id: 9C37E137C0A803334BE840B08250055D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9c37e137c0a803334be840b08250055d
+  ror: https://ror.org/05d5vvz89
+aliases:
+- name: 广州华侨医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'
+- name: 暨南大学附属第一医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+    accessed: '2026-09-05'
+- name: First Affiliated Hospital of Jinan University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05d5vvz89
+    accessed: '2026-09-05'
+- name: Guangzhou Overseas Chinese Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/05d5vvz89
+    accessed: '2026-09-05'
+english_name: First Affiliated Hospital of Jinan University

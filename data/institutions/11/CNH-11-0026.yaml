@@ -1,0 +1,45 @@
+id: CNH-11-0026
+name: 首都医科大学附属北京朝阳医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000268
+  status: filed
+  cfdi_company_id: 312ADE48C0A803330DBBE4DC78900AB2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-312ade48c0a803330dbbe4dc78900ab2
+  ror: https://ror.org/01eff5662
+aliases:
+- name: 北京朝阳医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 朝阳医院
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业常用简称
+- name: Beijing Chaoyang Hospital, Capital Medical University
+  kind: english
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 建议核对官网升级A级
+- name: Beijing Chao-Yang Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01eff5662
+    accessed: '2026-09-05'
+- name: Běijīng Cháoyáng Yīyuàn
+  status: rejected
+  reason: 拼音转写（ROR罗马化产物，非实际使用别名）
+english_name: Beijing Chaoyang Hospital, Capital Medical University

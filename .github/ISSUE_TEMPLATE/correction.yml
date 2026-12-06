@@ -1,0 +1,39 @@
+name: 数据报错 / 纠错
+description: 反馈名称错误、别名指错、应拆分或应关联的机构记录
+title: "[纠错] "
+labels: ["data-correction"]
+body:
+  - type: input
+    id: institution
+    attributes:
+      label: 涉及机构（ID 或名称）
+      placeholder: CNH-11-0038
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: 问题类型
+      options:
+        - 别名指错机构
+        - 机构名称或地区有误
+        - 存在未登记的同名歧义
+        - 应拆分为独立备案机构
+        - 应添加关联关系（分院/托管）
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 详细说明
+      placeholder: 请描述错误现象以及正确结果
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 佐证链接（可选）
+      placeholder: https://...
+    validations:
+      required: false

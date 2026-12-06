@@ -1,0 +1,22 @@
+id: CNH-33-0076
+name: 义乌市中心医院（义乌市中心医院医共体）
+province: 浙江省
+city: 义乌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000098
+  status: filed
+  cfdi_company_id: F6F4975CC0A8033320DE9C80FCE13B2C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f6f4975cc0a8033320de9c80fce13b2c
+aliases:
+- name: 义乌市中心医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'

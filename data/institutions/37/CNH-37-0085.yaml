@@ -1,0 +1,15 @@
+id: CNH-37-0085
+name: 单县中心医院
+province: 山东省
+city: 菏泽市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000200
+  status: filed
+  cfdi_company_id: B85C426DC0A80333510D8273E68E7A24
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b85c426dc0a80333510d8273e68e7a24

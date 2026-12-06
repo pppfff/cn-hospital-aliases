@@ -1,0 +1,15 @@
+id: CNH-33-0099
+name: 永嘉县中医医院
+province: 浙江省
+city: 温州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000210
+  status: filed
+  cfdi_company_id: BB38FED6C0A80333594395D5E713613C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bb38fed6c0a80333594395d5e713613c

@@ -1,0 +1,15 @@
+id: CNH-45-0029
+name: 右江民族医学院附属医院
+province: 广西壮族自治区
+city: 百色市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000124
+  status: filed
+  cfdi_company_id: B1350357C0A8033317C4AF47A0AD3CCE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b1350357c0a8033317c4af47a0ad3cce

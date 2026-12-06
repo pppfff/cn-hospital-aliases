@@ -1,0 +1,15 @@
+id: CNH-37-0081
+name: 烟台市莱阳中心医院
+province: 山东省
+city: 烟台市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000087
+  status: filed
+  cfdi_company_id: 0246C649C0A803337BEEBD552FF02AED
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0246c649c0a803337beebd552ff02aed

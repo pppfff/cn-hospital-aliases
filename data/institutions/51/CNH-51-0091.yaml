@@ -1,0 +1,15 @@
+id: CNH-51-0091
+name: 凉山彝族自治州第一人民医院药物临床试验机构
+province: 四川省
+city: 西昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000291
+  status: filed
+  cfdi_company_id: 73D188F7C0A8033314E4BE82CD7893C6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-73d188f7c0a8033314e4be82cd7893c6

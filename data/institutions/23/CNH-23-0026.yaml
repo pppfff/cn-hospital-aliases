@@ -1,0 +1,15 @@
+id: CNH-23-0026
+name: 佳木斯大学附属第一医院
+province: 黑龙江省
+city: 佳木斯市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000093
+  status: filed
+  cfdi_company_id: BCB715F0C0A80333284AC3784E0CB9DB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bcb715f0c0a80333284ac3784e0cb9db

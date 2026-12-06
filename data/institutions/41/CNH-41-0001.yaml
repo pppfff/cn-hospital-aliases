@@ -1,0 +1,15 @@
+id: CNH-41-0001
+name: 南阳医学高等专科学校第一附属医院
+province: 河南省
+city: 南阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000035
+  status: filed
+  cfdi_company_id: F3625E47C0A803336D702AEF6F88ED58
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f3625e47c0a803336d702aef6f88ed58

@@ -1,0 +1,15 @@
+id: CNH-44-0173
+name: 前海人寿广州总医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000026
+  status: filed
+  cfdi_company_id: 074C568BC0A803335E331220E1A1574E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-074c568bc0a803335e331220e1a1574e

@@ -1,0 +1,15 @@
+id: CNH-44-0126
+name: 佛山市第三人民医院(佛山市精神卫生中心)
+province: 广东省
+city: 佛山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000085
+  status: filed
+  cfdi_company_id: E51797C0C0A80333003548798BDE2511
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e51797c0c0a80333003548798bde2511

@@ -1,0 +1,15 @@
+id: CNH-15-0014
+name: 内蒙古自治区疾病预防控制中心（内蒙古自治区预防医学科学院）
+province: 内蒙古自治区
+city: 呼和浩特市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000082
+  status: filed
+  cfdi_company_id: 1DE8A1B2C0A80333097DD3CA4B8F696B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1de8a1b2c0a80333097dd3ca4b8f696b

@@ -1,0 +1,24 @@
+id: CNH-35-0002
+name: 厦门大学附属第一医院
+province: 福建省
+city: 厦门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000097
+  status: filed
+  cfdi_company_id: F54478F4C0A803337F778CD3B4849179
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+english_name: The First Affiliated Hospital of Xiamen University
+identifiers:
+  legacy_v04: cnha-cfdi-f54478f4c0a803337f778cd3b4849179
+  ror: https://ror.org/0006swh35
+aliases:
+- name: The First Affiliated Hospital of Xiamen University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
+    accessed: '2026-09-05'

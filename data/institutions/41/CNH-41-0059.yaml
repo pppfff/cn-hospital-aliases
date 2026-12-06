@@ -1,0 +1,29 @@
+id: CNH-41-0059
+name: 郑州市中医院（郑州市红十字医院）
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000008
+  status: filed
+  cfdi_company_id: 7CD8549AC0A803334BCBD7864A8C1A2C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-7cd8549ac0a803334bcbd7864a8c1a2c
+  ror: https://ror.org/01z5evd58
+aliases:
+- name: 郑州市红十字医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+    accessed: '2026-09-05'
+- name: 郑州市中医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+    accessed: '2026-09-05'

@@ -1,0 +1,15 @@
+id: CNH-31-0061
+name: 上海市宝山区吴淞中心医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000002
+  status: filed
+  cfdi_company_id: BE3F69AAC0A8033366AAB30E0C5FFA09
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-be3f69aac0a8033366aab30e0c5ffa09

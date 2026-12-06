@@ -1,0 +1,15 @@
+id: CNH-46-0010
+name: 海南省妇女儿童医学中心
+province: 海南省
+city: 海口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000103
+  status: filed
+  cfdi_company_id: 597A1535C0A80333369F5C23FB9AE1A7
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-597a1535c0a80333369f5c23fb9ae1a7

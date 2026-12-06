@@ -1,0 +1,15 @@
+id: CNH-33-0014
+name: 杭州康柏医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000129
+  status: filed
+  cfdi_company_id: 5C0B5E9BC0A803332DB502890D855E92
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5c0b5e9bc0a803332db502890d855e92

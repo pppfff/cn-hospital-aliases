@@ -1,0 +1,15 @@
+id: CNH-35-0041
+name: 福州市第一总医院皮肤病防治院（福州市皮肤病防治院、福州市性病防治中心）
+province: 福建省
+city: 福州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000047
+  status: filed
+  cfdi_company_id: C3A8DA95C0A80333466DE7537619B84A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c3a8da95c0a80333466de7537619b84a

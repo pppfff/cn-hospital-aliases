@@ -1,0 +1,27 @@
+id: CNH-44-0020
+name: 东莞市人民医院
+province: 广东省
+city: 东莞市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000096
+  status: filed
+  cfdi_company_id: A8CA5AE4C0A803332F40CB299FDBE61D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-a8ca5ae4c0a803332f40cb299fdbe61d
+  ror: https://ror.org/022s5gm85
+aliases:
+- name: China Christian Lixian Association Dongguan Puji Hospital
+  status: rejected
+  reason: 冷僻历史英文全称，无试验使用场景
+- name: Dongguan People’s Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/022s5gm85
+    accessed: '2026-09-05'
+english_name: Dongguan People’s Hospital

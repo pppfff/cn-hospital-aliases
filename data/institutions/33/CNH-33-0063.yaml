@@ -1,0 +1,15 @@
+id: CNH-33-0063
+name: 宁波大学附属人民医院
+province: 浙江省
+city: 宁波市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000117
+  status: filed
+  cfdi_company_id: FD476543C0A803335A6801D5651E8163
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fd476543c0a803335a6801d5651e8163

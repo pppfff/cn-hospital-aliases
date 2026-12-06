@@ -1,0 +1,15 @@
+id: CNH-13-0012
+name: 河北燕达陆道培医院
+province: 河北省
+city: 廊坊市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000157
+  status: filed
+  cfdi_company_id: 9590740CC0A803330E1125B8BF326243
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9590740cc0a803330e1125b8bf326243

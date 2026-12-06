@@ -1,0 +1,15 @@
+id: CNH-14-0047
+name: 山西省中西医结合医院
+province: 山西省
+city: 太原市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000262
+  status: filed
+  cfdi_company_id: 03BF148DC0A803331FB0BCA49B01AC7C
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-03bf148dc0a803331fb0bca49b01ac7c

@@ -1,0 +1,15 @@
+id: CNH-36-0046
+name: 江西省信丰县人民医院
+province: 江西省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000108
+  status: filed
+  cfdi_company_id: C5AFA417C0A803334914728BC5CA1DD9
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-c5afa417c0a803334914728bc5ca1dd9

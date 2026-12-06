@@ -1,0 +1,28 @@
+id: CNH-34-0012
+name: 综合区域医疗中心蚌埠医院（蚌埠医科大学第二附属医院）
+province: 安徽省
+city: 蚌埠市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000821
+  status: filed
+  cfdi_company_id: 5FC668C8C0A8033327FA395C0A97017B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5fc668c8c0a8033327fa395c0a97017b
+aliases:
+- name: 蚌埠医科大学第二附属医院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+- name: 综合区域医疗中心蚌埠医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'

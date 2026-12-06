@@ -1,0 +1,24 @@
+id: CNH-12-0018
+name: 天津市第三中心医院
+province: 天津市
+city: 天津市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000490
+  status: filed
+  cfdi_company_id: 207C0E3CC0A80333422F4492F05BD844
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-207c0e3cc0a80333422f4492f05bd844
+  ror: https://ror.org/00911j719
+aliases:
+- name: Tianjin Third Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/00911j719
+    accessed: '2026-09-05'
+english_name: Tianjin Third Central Hospital

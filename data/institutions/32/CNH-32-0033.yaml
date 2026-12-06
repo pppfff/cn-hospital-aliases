@@ -1,0 +1,15 @@
+id: CNH-32-0033
+name: 沭阳医院
+province: 江苏省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000666
+  status: filed
+  cfdi_company_id: D2AD60E9C0A803336E853006ACD5C5DC
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d2ad60e9c0a803336e853006acd5c5dc

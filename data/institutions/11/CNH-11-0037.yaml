@@ -1,0 +1,15 @@
+id: CNH-11-0037
+name: 首都医科大学附属北京安定医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000333
+  status: filed
+  cfdi_company_id: 9672BB71C0A803331B76538A20132149
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9672bb71c0a803331b76538a20132149

@@ -1,0 +1,15 @@
+id: CNH-32-0001
+name: 江苏省疾病预防控制中心（江苏省预防医学科学院）
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000090
+  status: filed
+  cfdi_company_id: B752A738C0A803337E83CB2CEF61C73D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b752a738c0a803337e83cb2cef61c73d

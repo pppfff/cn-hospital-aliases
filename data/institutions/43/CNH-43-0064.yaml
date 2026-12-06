@@ -1,0 +1,15 @@
+id: CNH-43-0064
+name: 平江县第一人民医院
+province: 湖南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000255
+  status: filed
+  cfdi_company_id: 9E5C783CC0A803331B3547FAACE71742
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=15&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-9e5c783cc0a803331b3547faace71742

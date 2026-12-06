@@ -1,0 +1,15 @@
+id: CNH-61-0019
+name: 西安大兴医院
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000575
+  status: filed
+  cfdi_company_id: 70E39A82C0A803330674843FA2CEBA5A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-70e39a82c0a803330674843fa2ceba5a

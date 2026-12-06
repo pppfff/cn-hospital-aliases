@@ -1,0 +1,15 @@
+id: CNH-44-0089
+name: 东莞市中医院
+province: 广东省
+city: 东莞市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000051
+  status: filed
+  cfdi_company_id: 5E1C467EC0A8033338D3E5551098572F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5e1c467ec0a8033338d3e5551098572f

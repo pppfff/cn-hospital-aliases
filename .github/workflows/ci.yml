@@ -2,15 +2,18 @@ name: CI
 
 on:
   push:
+    branches: [main, v1]
   pull_request:
 
 permissions:
   contents: read
+  pull-requests: write
 
 jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         python-version: ["3.10", "3.11", "3.12", "3.13"]
     steps:
@@ -18,12 +21,72 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - run: python -m pip install -e .
-      - run: python -m unittest discover -s tests -v
-      - run: cn-hospital-alias validate
-      - run: python scripts/check_official_aliases.py
-      - run: python -m pip wheel . --no-deps --wheel-dir dist
-      - run: python -m pip install --force-reinstall --no-deps dist/*.whl
-      - name: Smoke test installed wheel outside checkout
-        working-directory: ${{ runner.temp }}
-        run: python -c "from cn_hospital_aliases import HospitalRegistry; r = HospitalRegistry.load_default(); assert len(r.hospitals) == 2039; assert r.get_one('中国科学院大学宁波华美医院').hospital.canonical_name == '宁波市第二医院'"
+      - name: Install dev dependencies
+        run: python -m pip install -e ".[dev]"
+      - name: Lint (ruff)
+        run: ruff check .
+      - name: Validate YAML & ambiguity rules
+        run: python tools/validate.py
+      - name: Build data bundle
+        run: python tools/build.py
+      - name: Run unit, API, and golden tests
+        run: pytest -q
+      - name: Build wheel and smoke-test outside checkout
+        run: |
+          python -m pip wheel . --no-deps --wheel-dir dist
+          python -m pip install --force-reinstall --no-deps dist/*.whl
+          cd "${{ runner.temp }}"
+          cnh info
+          python -c "from cn_hospital_aliases import Registry; r = Registry.load_default(); assert len(r.institutions) >= 2000; assert r.resolve('华西医院').status == 'matched'"
+
+  pr-data-diff:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pyyaml
+      - name: Build PR data bundle and compare with base
+        run: |
+          python tools/build.py --package-out /tmp/pr-data.json.gz
+          if git cat-file -e "origin/${{ github.base_ref }}:data/id_ledger.csv" 2>/dev/null; then
+            git worktree add /tmp/base-tree "origin/${{ github.base_ref }}"
+            python tools/build.py --data-dir /tmp/base-tree/data --package-out /tmp/base-data.json.gz
+            python tools/release_notes.py --old /tmp/base-data.json.gz --new /tmp/pr-data.json.gz --out /tmp/diff.md
+            git worktree remove --force /tmp/base-tree
+          else
+            python tools/release_notes.py --new /tmp/pr-data.json.gz --out /tmp/diff.md
+          fi
+      - name: Comment diff summary on PR
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('/tmp/diff.md', 'utf8');
+            const marker = '<!-- cnh-data-diff -->';
+            const fullBody = `${marker}\n${body}`;
+            const { data: comments } = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+            });
+            const existing = comments.find(c => c.body && c.body.includes(marker));
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: existing.id,
+                body: fullBody,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                body: fullBody,
+              });
+            }

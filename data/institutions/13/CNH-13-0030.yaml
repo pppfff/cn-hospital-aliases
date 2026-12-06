@@ -1,0 +1,15 @@
+id: CNH-13-0030
+name: 河北省眼科医院(邢台市眼科医院、河北省眼病治疗中心）
+province: 河北省
+city: 邢台市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000796
+  status: filed
+  cfdi_company_id: FDC8560EC0A80333266D215C598B4292
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-fdc8560ec0a80333266d215c598b4292

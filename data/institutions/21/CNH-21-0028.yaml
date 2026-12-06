@@ -1,0 +1,15 @@
+id: CNH-21-0028
+name: 鞍钢集团公司总医院
+province: 辽宁省
+city: 鞍山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000840
+  status: filed
+  cfdi_company_id: 214260BDC0A80333681B2F3F29C11284
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-214260bdc0a80333681b2f3f29c11284

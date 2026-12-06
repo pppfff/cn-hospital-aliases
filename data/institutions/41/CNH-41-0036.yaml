@@ -1,0 +1,15 @@
+id: CNH-41-0036
+name: 漯河市中心医院
+province: 河南省
+city: 漯河市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000530
+  status: filed
+  cfdi_company_id: D53385A2C0A803330D87F10214E6C9E2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d53385a2c0a803330d87f10214e6c9e2

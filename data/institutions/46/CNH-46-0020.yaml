@@ -1,0 +1,22 @@
+id: CNH-46-0020
+name: 文昌市人民医院（文昌市人民医院医共体总院）
+province: 海南省
+city: 文昌市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000125
+  status: filed
+  cfdi_company_id: 32C1ABC9C0A8033320455D77BFABA578
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-32c1abc9c0a8033320455d77bfaba578
+aliases:
+- name: 文昌市人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'

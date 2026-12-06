@@ -1,0 +1,15 @@
+id: CNH-37-0090
+name: 聊城市传染病医院        聊城市肿瘤防治院
+province: 山东省
+city: 聊城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000262
+  status: filed
+  cfdi_company_id: DE749A6EC0A803331ADC6248DC9B69C6
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-de749a6ec0a803331adc6248dc9b69c6

@@ -1,0 +1,38 @@
+id: CNH-44-0013
+name: 广东省人民医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000044
+  status: filed
+  cfdi_company_id: 6142322CC0A80333778027A05E997A2F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
+english_name: Guangdong Provincial People's Hospital
+identifiers:
+  legacy_v04: cnha-cfdi-6142322cc0a80333778027a05e997a2f
+aliases:
+- name: 广东省医学科学院
+  kind: parallel_name
+  grade: A
+  evidence:
+  - url: https://www.gdghospital.org.cn/introductiontothehospital/index.html
+    accessed: '2026-09-05'
+- name: Guangdong Provincial People's Hospital
+  kind: english
+  grade: A
+  evidence:
+  - url: https://www.gdghospital.org.cn/EN/
+    accessed: '2026-09-05'
+- name: 广东省医
+  kind: short_name
+  grade: C
+  reviewed_by: pppfff
+  reviewed_at: '2026-12-06'
+  note: 行业高频简称
+- name: 省医
+  status: rejected
+  reason: 各省口语通称，原表备注即建议谨慎或否决

@@ -1,0 +1,30 @@
+id: CNH-53-0004
+name: 昆明市第一人民医院
+province: 云南省
+city: 昆明市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000190
+  status: filed
+  cfdi_company_id: CA7F6785C0A803337E2D0EE1130A6E8B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ca7f6785c0a803337e2d0ee1130a6e8b
+  ror: https://ror.org/01hq7pd83
+aliases:
+- name: Kunming First People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/01hq7pd83
+    accessed: '2026-09-05'
+- name: The First Hospital of Kunming
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/01hq7pd83
+    accessed: '2026-09-05'
+english_name: Kunming First People's Hospital

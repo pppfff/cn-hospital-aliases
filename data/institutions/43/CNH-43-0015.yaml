@@ -1,0 +1,15 @@
+id: CNH-43-0015
+name: 湘雅博爱康复医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000392
+  status: filed
+  cfdi_company_id: 978EAE27C0A803330A58D60BCB5B127A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-978eae27c0a803330a58d60bcb5b127a

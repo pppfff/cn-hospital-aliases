@@ -1,0 +1,15 @@
+id: CNH-52-0019
+name: 安顺三O二医院
+province: 贵州省
+city: 安顺市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000159
+  status: filed
+  cfdi_company_id: D4B655A6C0A8033312B4DC43FB7DD94E
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d4b655a6c0a8033312b4dc43fb7dd94e

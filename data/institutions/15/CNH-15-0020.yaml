@@ -1,0 +1,22 @@
+id: CNH-15-0020
+name: 鄂尔多斯市中心医院（内蒙古自治区超声影像研究所）
+province: 内蒙古自治区
+city: 鄂尔多斯市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000048
+  status: filed
+  cfdi_company_id: 0B91B6EDC0A8033315B41F749CBDD82F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0b91b6edc0a8033315b41f749cbdd82f
+aliases:
+- name: 鄂尔多斯市中心医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=17&pageSize=100
+    accessed: '2026-09-05'

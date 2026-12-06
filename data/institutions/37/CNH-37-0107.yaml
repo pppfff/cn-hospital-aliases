@@ -1,0 +1,15 @@
+id: CNH-37-0107
+name: 北京积水潭医院聊城医院
+province: 山东省
+city: 聊城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000007
+  status: filed
+  cfdi_company_id: F299FF00C0A80333482D7734EAF53AB3
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f299ff00c0a80333482d7734eaf53ab3

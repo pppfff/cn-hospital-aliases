@@ -1,0 +1,15 @@
+id: CNH-53-0008
+name: 安宁市第一人民医院
+province: 云南省
+city: 安宁市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000486
+  status: filed
+  cfdi_company_id: BF620FB7C0A803336A176D8497FE4564
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bf620fb7c0a803336a176d8497fe4564

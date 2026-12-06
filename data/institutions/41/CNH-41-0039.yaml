@@ -1,0 +1,15 @@
+id: CNH-41-0039
+name: 郑州市第二人民医院
+province: 河南省
+city: 郑州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000648
+  status: filed
+  cfdi_company_id: 5535AEAFC0A803335AEE079BDD72E937
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5535aeafc0a803335aee079bdd72e937

@@ -1,0 +1,27 @@
+id: CNH-31-0068
+name: 上海市儿童医院
+province: 上海市
+city: 上海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000165
+  status: filed
+  cfdi_company_id: 12CCB55BC0A80333400CFCF6FC52306B
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-12ccb55bc0a80333400cfcf6fc52306b
+  ror: https://ror.org/05pea1m70
+aliases:
+- name: Shanghai Children's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/05pea1m70
+    accessed: '2026-09-05'
+- name: Underprivileged Children's Hospital
+  status: rejected
+  reason: 冷僻历史英文名，误匹配风险高
+english_name: Shanghai Children's Hospital

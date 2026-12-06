@@ -1,0 +1,15 @@
+id: CNH-41-0051
+name: 河南大学第一附属医院
+province: 河南省
+city: 开封市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000908
+  status: filed
+  cfdi_company_id: 0C86ED29C0A803331941ED600715BA90
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0c86ed29c0a803331941ed600715ba90

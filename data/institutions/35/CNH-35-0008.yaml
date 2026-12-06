@@ -1,0 +1,24 @@
+id: CNH-35-0008
+name: 福建医科大学附属第一医院
+province: 福建省
+city: 福州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000331
+  status: filed
+  cfdi_company_id: A9E58D41C0A803334712A9FDD252FFD2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+english_name: The First Affiliated Hospital of Fujian Medical University
+identifiers:
+  legacy_v04: cnha-cfdi-a9e58d41c0a803334712a9fdd252ffd2
+  ror: https://ror.org/030e09f60
+aliases:
+- name: The First Affiliated Hospital of Fujian Medical University
+  kind: english
+  grade: B
+  evidence:
+  - url: https://www.gov.uk/government/publications/list-of-hospitals-in-china/list-of-medical-facilities-in-china
+    accessed: '2026-09-05'

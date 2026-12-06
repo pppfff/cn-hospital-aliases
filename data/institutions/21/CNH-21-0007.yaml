@@ -1,0 +1,15 @@
+id: CNH-21-0007
+name: 沈阳医学院附属中心医院
+province: 辽宁省
+city: 沈阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000224
+  status: filed
+  cfdi_company_id: 59367339C0A8033346873E39A4DABD9A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-59367339c0a8033346873e39a4dabd9a

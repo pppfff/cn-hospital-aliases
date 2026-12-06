@@ -1,0 +1,15 @@
+id: CNH-32-0149
+name: 邳州市中医院
+province: 江苏省
+city: 邳州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000029
+  status: filed
+  cfdi_company_id: F5F28E60C0A803335BA8A72B76A0AA74
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f5f28e60c0a803335ba8a72b76a0aa74

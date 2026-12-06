@@ -1,0 +1,26 @@
+id: CNH-44-0069
+name: 粤北人民医院
+province: 广东省
+city: 韶关市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000742
+  status: filed
+  cfdi_company_id: 8DD7B9B9C0A80333785F0D8E2E12854D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8dd7b9b9c0a80333785f0d8e2e12854d
+  ror: https://ror.org/0149pmh27
+aliases:
+- name: People's Hospital of Shantou University
+  status: rejected
+  reason: 机构张冠李戴：粤北人民医院在韶关，非汕头大学
+- name: Yue Bei People's Hospital
+  kind: english_variant
+  grade: B
+  evidence:
+  - url: https://ror.org/0149pmh27
+    accessed: '2026-09-05'

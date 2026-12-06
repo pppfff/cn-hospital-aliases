@@ -1,0 +1,15 @@
+id: CNH-35-0009
+name: 复旦大学附属中山医院厦门医院
+province: 福建省
+city: 厦门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000381
+  status: filed
+  cfdi_company_id: E9D3037EC0A803336319F216C9AB47AD
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-e9d3037ec0a803336319f216c9ab47ad

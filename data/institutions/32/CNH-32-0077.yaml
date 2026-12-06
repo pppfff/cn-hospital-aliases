@@ -1,0 +1,15 @@
+id: CNH-32-0077
+name: 张家港市中医医院
+province: 江苏省
+city: 张家港市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000066
+  status: filed
+  cfdi_company_id: 89EED52EC0A803334B78C449B9472460
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-89eed52ec0a803334b78c449b9472460

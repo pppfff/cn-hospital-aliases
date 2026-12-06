@@ -1,0 +1,22 @@
+id: CNH-33-0093
+name: 三门县人民医院（三门县人民医院医疗卫生服务共同体）
+province: 浙江省
+city: 台州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2024000082
+  status: filed
+  cfdi_company_id: 076AA611C0A803330A764CB7D6874B80
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-076aa611c0a803330a764cb7d6874b80
+aliases:
+- name: 三门县人民医院
+  kind: official_variant
+  grade: A
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'

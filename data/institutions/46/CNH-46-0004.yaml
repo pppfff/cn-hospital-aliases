@@ -1,0 +1,24 @@
+id: CNH-46-0004
+name: 海南省人民医院
+province: 海南省
+city: 海口市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000187
+  status: filed
+  cfdi_company_id: 8411957AC0A803331E837FF978318CF4
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-8411957ac0a803331e837ff978318cf4
+  ror: https://ror.org/030sr2v21
+aliases:
+- name: Hainan General Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/030sr2v21
+    accessed: '2026-09-05'
+english_name: Hainan General Hospital

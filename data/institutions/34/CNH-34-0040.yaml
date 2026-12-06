@@ -1,0 +1,15 @@
+id: CNH-34-0040
+name: 芜湖市第二人民医院
+province: 安徽省
+city: 芜湖市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000131
+  status: filed
+  cfdi_company_id: 7FFEB1EAC0A8033362835F0842DE6693
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-7ffeb1eac0a8033362835f0842de6693

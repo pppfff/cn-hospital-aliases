@@ -1,0 +1,16 @@
+id: CNH-61-0037
+name: 咸阳市第一人民医院
+province: 陕西省
+city: 咸阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000025
+  status: filed
+  cfdi_company_id: 58E6F846C0A803330889B4AC03B6BD5F
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-58e6f846c0a803330889b4ac03b6bd5f
+  ror: https://ror.org/0171pkj22

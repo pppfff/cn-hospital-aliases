@@ -1,0 +1,15 @@
+id: CNH-32-0055
+name: 无锡市精神卫生中心
+province: 江苏省
+city: 无锡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000768
+  status: filed
+  cfdi_company_id: D6894B1DC0A80333178B234B78326892
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d6894b1dc0a80333178b234b78326892

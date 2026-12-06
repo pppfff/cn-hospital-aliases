@@ -1,0 +1,16 @@
+id: CNH-44-0043
+name: 广州医科大学附属肿瘤医院
+province: 广东省
+city: 广州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000305
+  status: filed
+  cfdi_company_id: DB5C4B7EC0A80333477F440D3257D8FE
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-db5c4b7ec0a80333477f440d3257d8fe
+  ror: https://ror.org/046c18a90

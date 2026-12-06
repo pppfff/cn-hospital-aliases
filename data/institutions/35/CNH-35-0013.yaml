@@ -1,0 +1,15 @@
+id: CNH-35-0013
+name: 厦门大学附属心血管病医院
+province: 福建省
+city: 厦门市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000580
+  status: filed
+  cfdi_company_id: BA7DB4FFC0A80333354197FAC474A809
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ba7db4ffc0a80333354197fac474a809

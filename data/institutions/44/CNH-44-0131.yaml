@@ -1,0 +1,15 @@
+id: CNH-44-0131
+name: 中山大学附属第三医院粤东医院
+province: 广东省
+city: 梅州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2023000184
+  status: filed
+  cfdi_company_id: 32CA0E2FC0A8033315508C30B05B0871
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-32ca0e2fc0a8033315508c30b05b0871

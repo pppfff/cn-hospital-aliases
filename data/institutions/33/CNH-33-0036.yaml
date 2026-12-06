@@ -1,0 +1,24 @@
+id: CNH-33-0036
+name: 金华市中心医院
+province: 浙江省
+city: 金华市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000623
+  status: filed
+  cfdi_company_id: 91AE13E4C0A803334363B0261C5172C2
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-91ae13e4c0a803334363b0261c5172c2
+  ror: https://ror.org/04z13ha89
+aliases:
+- name: Jinhua Central Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/04z13ha89
+    accessed: '2026-09-05'
+english_name: Jinhua Central Hospital

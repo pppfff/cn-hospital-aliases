@@ -1,0 +1,15 @@
+id: CNH-52-0024
+name: 安顺市人民医院
+province: 贵州省
+city: 安顺市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000252
+  status: filed
+  cfdi_company_id: 5E3433CCC0A80333602EB74651AD2F23
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-5e3433ccc0a80333602eb74651ad2f23

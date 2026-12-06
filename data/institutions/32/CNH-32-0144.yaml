@@ -1,0 +1,15 @@
+id: CNH-32-0144
+name: 南通市通州区人民医院
+province: 江苏省
+city: 南通市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000236
+  status: filed
+  cfdi_company_id: B7900740C0A80333138A55666FC8B400
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b7900740c0a80333138a55666fc8b400

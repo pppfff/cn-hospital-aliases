@@ -1,0 +1,15 @@
+id: CNH-33-0003
+name: 浙江中医药大学附属第三医院
+province: 浙江省
+city: 杭州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2019000087
+  status: filed
+  cfdi_company_id: 0998E327C0A8033359C2F335C7AFD77D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-0998e327c0a8033359c2f335c7afd77d

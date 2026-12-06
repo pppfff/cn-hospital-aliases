@@ -1,0 +1,15 @@
+id: CNH-52-0006
+name: 贵州医科大学附属肿瘤医院
+province: 贵州省
+city: 贵阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000220
+  status: filed
+  cfdi_company_id: F74B0977C0A8033331C6F39484A44938
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-f74b0977c0a8033331c6f39484a44938

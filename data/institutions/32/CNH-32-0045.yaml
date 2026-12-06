@@ -1,0 +1,15 @@
+id: CNH-32-0045
+name: 镇江市精神卫生中心
+province: 江苏省
+city: 镇江市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000727
+  status: filed
+  cfdi_company_id: BA179D3BC0A80333229669D635D19A13
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-ba179d3bc0a80333229669d635d19a13

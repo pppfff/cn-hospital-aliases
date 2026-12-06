@@ -1,0 +1,15 @@
+id: CNH-32-0089
+name: 无锡市妇幼保健院
+province: 江苏省
+city: 无锡市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2022000018
+  status: filed
+  cfdi_company_id: 1CBAD98DC0A80333000721552813A6D8
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-1cbad98dc0a80333000721552813a6d8

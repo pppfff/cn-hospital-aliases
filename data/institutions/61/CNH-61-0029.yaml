@@ -1,0 +1,15 @@
+id: CNH-61-0029
+name: 西安市儿童医院
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000923
+  status: filed
+  cfdi_company_id: EEBEC009C0A8033352473444EE6501EB
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-eebec009c0a8033352473444ee6501eb

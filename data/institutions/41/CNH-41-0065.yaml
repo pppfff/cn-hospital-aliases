@@ -1,0 +1,15 @@
+id: CNH-41-0065
+name: 汝阳县人民医院
+province: 河南省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2021000153
+  status: filed
+  cfdi_company_id: B12CEA66C0A80333112DF9095F3A2E9D
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-b12cea66c0a80333112df9095f3a2e9d

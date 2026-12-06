@@ -1,0 +1,15 @@
+id: CNH-37-0105
+name: 山东省文登整骨医院
+province: 山东省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2025000232
+  status: filed
+  cfdi_company_id: BFABB015C0A80333515E8E21B72F0334
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-bfabb015c0a80333515e8e21b72f0334

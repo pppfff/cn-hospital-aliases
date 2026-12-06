@@ -1,0 +1,24 @@
+id: CNH-37-0053
+name: 聊城市人民医院
+province: 山东省
+city: 聊城市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2020000868
+  status: filed
+  cfdi_company_id: D624272DC0A80333145E4FBAF6F26C0A
+  first_seen: '2026-09-05'
+  last_seen: '2026-09-05'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+identifiers:
+  legacy_v04: cnha-cfdi-d624272dc0a80333145e4fbaf6f26c0a
+  ror: https://ror.org/052vn2478
+aliases:
+- name: Liaocheng People's Hospital
+  kind: english
+  grade: B
+  evidence:
+  - url: https://ror.org/052vn2478
+    accessed: '2026-09-05'
+english_name: Liaocheng People's Hospital
