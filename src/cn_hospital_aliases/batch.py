@@ -50,19 +50,21 @@ _PROVINCE_COL_CANDIDATES = ("省份", "省", "省/直辖市", "province", "state
 _CITY_COL_CANDIDATES = ("城市", "市", "city")
 
 
-def _find_col(headers: list[str], explicit: str | None, candidates: tuple[str, ...]) -> int | None:
+def _find_col(
+    headers: list[str], explicit: str | None, candidates: tuple[str, ...], flag: str,
+) -> int | None:
     norm_headers = [unicodedata.normalize("NFKC", h).strip().casefold() for h in headers]
     if explicit:
         target = unicodedata.normalize("NFKC", explicit).strip().casefold()
         for i, h in enumerate(norm_headers):
             if h == target:
                 return i
-        raise ValueError(f"Column {explicit!r} not found in headers: {headers}")
-    for cand in candidates:
-        c_low = cand.lower()
-        for i, h in enumerate(norm_headers):
-            if h == c_low:
-                return i
+        raise ValueError(f"Column not found. Check {flag}.")
+    exact = [i for i, h in enumerate(norm_headers) if h in candidates]
+    if len(exact) > 1:
+        raise ValueError(f"Multiple matching columns. Select one explicitly with {flag}.")
+    if exact:
+        return exact[0]
     # Substring fallback for Chinese headers like "参研医院名称"
     for cand in candidates:
         if len(cand) >= 2:
@@ -91,17 +93,14 @@ def detect_columns(
         raise ValueError("Duplicate column header")
     if set(keys).intersection(APPEND_COLUMNS):
         raise ValueError("Input contains existing cnh_ output columns. Use the original input.")
-    name_idx = _find_col(headers, column, _NAME_COL_CANDIDATES)
+    name_idx = _find_col(headers, column, _NAME_COL_CANDIDATES, "--column")
     if name_idx is None:
         if len(headers) == 1:
             name_idx = 0
         else:
-            raise ValueError(
-                f"Cannot auto-detect hospital name column from {headers}. "
-                f"Pass --column explicitly."
-            )
-    prov_idx = _find_col(headers, province_column, _PROVINCE_COL_CANDIDATES)
-    city_idx = _find_col(headers, city_column, _CITY_COL_CANDIDATES)
+            raise ValueError("Cannot auto-detect hospital name column. Pass --column explicitly.")
+    prov_idx = _find_col(headers, province_column, _PROVINCE_COL_CANDIDATES, "--province-column")
+    city_idx = _find_col(headers, city_column, _CITY_COL_CANDIDATES, "--city-column")
     selected = [idx for idx in (name_idx, prov_idx, city_idx) if idx is not None]
     if len(selected) != len(set(selected)):
         raise ValueError("Name, province and city must be distinct columns. Select columns explicitly.")
@@ -122,7 +121,7 @@ def read_tabular_bytes(
 ) -> tuple[list[str], list[list[str]]]:
     lower = filename.lower()
     if lower.endswith(".xlsx"):
-        rows = read_xlsx_bytes(data, sheet=sheet)
+        rows = read_xlsx_bytes(data, sheet=sheet, reject_formulas=True)
     elif lower.endswith(".csv") or lower.endswith(".tsv"):
         if sheet is not None:
             raise ValueError("The sheet argument only applies to XLSX files")

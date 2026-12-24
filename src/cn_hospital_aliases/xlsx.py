@@ -73,7 +73,9 @@ def _read_shared_strings(zf: zipfile.ZipFile) -> list[str]:
     return strings
 
 
-def read_xlsx_bytes(data: bytes, *, sheet: str | None = None) -> list[list[str]]:
+def read_xlsx_bytes(
+    data: bytes, *, sheet: str | None = None, reject_formulas: bool = False,
+) -> list[list[str]]:
     """Read one worksheet. Multi-sheet workbooks require an exact sheet name."""
     try:
         with zipfile.ZipFile(io.BytesIO(data), "r") as zf:
@@ -93,6 +95,11 @@ def read_xlsx_bytes(data: bytes, *, sheet: str | None = None) -> list[list[str]]
         row_cells: dict[int, str] = {}
         fallback_col = 0
         for c_el in row_el.findall(f"{{{_MAIN_NS}}}c"):
+            if reject_formulas and c_el.find(f"{{{_MAIN_NS}}}f") is not None:
+                raise ValueError(
+                    "The selected worksheet contains formulas. Recalculate, paste as values "
+                    "into a values-only copy, verify the text fields and retry."
+                )
             ref = c_el.attrib.get("r", "")
             m = _COL_RE.match(ref)
             col_idx = _col_letters_to_index(m.group(1)) if m else fallback_col
