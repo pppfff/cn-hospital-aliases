@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
-from cn_hospital_aliases.normalize import normalize, province_code  # noqa: E402
+from cn_hospital_aliases.normalize import normalize, normalize_city, province_code  # noqa: E402
 from tools.migrate_v04 import dump_yaml, extract_city  # noqa: E402
 from tools.sync_cfdi import validate_snapshot  # noqa: E402
 
@@ -166,6 +166,19 @@ def apply_cfdi_snapshot(
                     raise ValueError(f"Out-of-order CFDI observation for {cid}")
                 if observed and observed["province"] != rec["province"]:
                     raise ValueError(f"CFDI province change for {cid} requires manual review")
+                renamed = observed is not None and observed["name"] != rec["name"]
+                renumbered = observed is not None and observed["filing_number"] != f["number"]
+                if observed and (renamed or renumbered):
+                    # A reused source key must not silently transfer an unrelated
+                    # filing or turn the former owner into a historical alias.
+                    if renamed and renumbered:
+                        raise ValueError(f"CFDI name and filing number both changed for {cid}. Review identity.")
+                    province = rec["province"]
+                    stored = normalize_city(rec.get("city"), province=province)
+                    city = extract_city(province, observed.get("address") or "", "", "")
+                    reported = normalize_city(city, province=province)
+                    if stored and reported and stored != reported:
+                        raise ValueError(f"CFDI identity change conflicts with the stored city for {cid}. Review identity.")
                 existing_by_cid[cid] = (path, rec)
 
     history_path = data_dir / "sources/cfdi/id_changes.csv"

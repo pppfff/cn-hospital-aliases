@@ -76,6 +76,65 @@ class TestIdentityRemap(unittest.TestCase):
             self._apply()
         self.assertEqual(self._all_files(), before)
 
+    def test_company_id_reuse_cannot_turn_one_hospital_into_another(self) -> None:
+        replacement = {
+            **self.new, "cfdi_company_id": self.old["cfdi_company_id"],
+            "name": "乙医院", "address": "湖南省衡阳市示例路2号",
+            "filing_number": "药临床机构备字2026000002",
+        }
+        unrelated = {
+            **self.new, "cfdi_company_id": "EXTRA", "name": "丙医院",
+            "filing_number": "药临床机构备字2026000003",
+        }
+        _snapshot(self.current, unrelated, replacement)
+        for dry in (True, False):
+            for prior in (None, self.previous):
+                with self.subTest(previous=bool(prior), dry_run=dry):
+                    before = self._all_files()
+                    with self.assertRaisesRegex(ValueError, "OLD-01"):
+                        apply_cfdi_snapshot(
+                            snapshot_csv=self.current, data_dir=self.data,
+                            previous_snapshot=prior, dry_run=dry,
+                        )
+                    self.assertEqual(self._all_files(), before)
+
+    def test_rename_cannot_keep_a_conflicting_city(self) -> None:
+        _snapshot(self.current, {
+            **self.new, "cfdi_company_id": self.old["cfdi_company_id"],
+            "name": "乙医院", "address": "湖南省衡阳市示例路2号",
+        })
+        self._assert_blocked()
+
+    def test_same_city_does_not_justify_a_new_name_and_filing_number(self) -> None:
+        _snapshot(self.current, {
+            **self.new, "cfdi_company_id": self.old["cfdi_company_id"],
+            "name": "同址乙医院", "filing_number": "药临床机构备字2026000002",
+        })
+        self._assert_blocked()
+
+    def test_new_number_cannot_keep_a_conflicting_city(self) -> None:
+        _snapshot(self.current, {
+            **self.new, "cfdi_company_id": self.old["cfdi_company_id"],
+            "filing_number": "药临床机构备字2026000002", "address": "湖南省衡阳市示例路2号",
+        })
+        self._assert_blocked()
+
+    def test_number_only_change_preserves_owner(self) -> None:
+        revised = {
+            **self.new, "cfdi_company_id": self.old["cfdi_company_id"],
+            "filing_number": "药临床机构备字2026000002",
+        }
+        _snapshot(self.current, revised)
+        owner = _read(self.ledger)
+        result = self._apply()
+        self.assertEqual(_read(self.ledger), owner)
+        self.assertEqual(len(result["filing_number_changed"]), 1)
+        self.assertEqual(result["renamed"], [])
+        self.assertEqual(result["remapped"], [])
+        record = yaml.safe_load(self.path.read_text(encoding="utf-8"))
+        self.assertEqual(record["id"], owner[0]["id"])
+        self.assertEqual(record["filings"][0]["number"], revised["filing_number"])
+
     def test_reused_number_requires_prior_snapshot(self) -> None:
         before = self._all_files()
         with self.assertRaises(ValueError):
