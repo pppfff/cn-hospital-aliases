@@ -55,6 +55,9 @@ class ResolveResult:
     matched_alias: MatchedAlias | None
     candidates: tuple[Candidate, ...]
     data_version: str
+    location_check: str = "not_provided"
+    match_reason: str = ""
+    cfdi_snapshot_date: str = ""
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -64,6 +67,9 @@ class ResolveResult:
             "matched_alias": self.matched_alias.to_dict() if self.matched_alias else None,
             "candidates": [c.to_dict() for c in self.candidates],
             "data_version": self.data_version,
+            "location_check": self.location_check,
+            "match_reason": self.match_reason,
+            "cfdi_snapshot_date": self.cfdi_snapshot_date,
         }
 
 
@@ -87,25 +93,6 @@ def _entry_rank(entry: _IndexEntry) -> tuple[int, int, str]:
     if entry.alias is None:
         return (0, 0, entry.institution.id)
     return (1, _GRADE_PRIORITY.get(entry.alias.grade, 9), entry.institution.id)
-
-
-def _location_matches(
-    inst: Institution,
-    q_pcode: str,
-    q_city: str,
-    *,
-    strict_empty_city: bool = False,
-) -> bool:
-    if q_pcode and inst.province_code != q_pcode:
-        return False
-    if q_city:
-        inst_city = inst.normalized_city
-        if inst_city:
-            if inst_city != q_city:
-                return False
-        elif strict_empty_city:
-            return False
-    return True
 
 
 def _fuzzy_score(q_norm: str, cand_norm: str) -> float:
@@ -142,157 +129,88 @@ def resolve_name(
     Fuzzy candidates are returned as status='suggested' with institution=None.
     """
     raw_query = query.strip() if isinstance(query, str) else ""
-    if not raw_query:
-        return ResolveResult(
-            query=raw_query,
-            status="unmatched",
-            institution=None,
-            matched_alias=None,
-            candidates=(),
-            data_version=registry.version,
-        )
-
     q_norm = normalize(raw_query)
-    if not q_norm:
+    province = (province or "").strip()
+    city = (city or "").strip()
+    q_pcode = province_code(province)
+    q_city = normalize_city(city, province=province)
+    unchecked = "unknown" if province or city else "not_provided"
+
+    def location(inst: Institution) -> str:
+        if not province and not city:
+            return "not_provided"
+        if q_pcode and inst.province_code and inst.province_code != q_pcode:
+            return "conflict"
+        if q_city and inst.normalized_city and inst.normalized_city != q_city:
+            return "conflict"
+        if province and (not q_pcode or not inst.province_code):
+            return "unknown"
+        if city and (not q_city or not inst.normalized_city):
+            return "unknown"
+        return "consistent"
+
+    def result(
+        status: str,
+        reason: str,
+        check: str,
+        *,
+        entry: _IndexEntry | None = None,
+        candidates: tuple[Candidate, ...] = (),
+    ) -> ResolveResult:
         return ResolveResult(
             query=raw_query,
-            status="unmatched",
-            institution=None,
-            matched_alias=None,
-            candidates=(),
+            status=status,
+            institution=entry.institution if entry else None,
+            matched_alias=_entry_to_matched_alias(entry) if entry else None,
+            candidates=candidates,
             data_version=registry.version,
+            location_check=check,
+            match_reason=reason,
+            cfdi_snapshot_date=registry.cfdi_snapshot_date,
         )
 
-    q_pcode = province_code(province) if province else ""
-    q_city = normalize_city(city) if city else ""
+    if not q_norm:
+        return result("unmatched", "no_match", unchecked)
 
-    # 1. Exact index lookup
+    # Deduplicate exact names before comparing locations. Missing data cannot
+    # rule out a competing institution, even when one other location agrees.
     exact_entries = registry._exact_index.get(q_norm, [])
     if exact_entries:
-        # Deduplicate by institution id, preferring canonical then higher grade
         best_by_inst: dict[str, _IndexEntry] = {}
         for entry in sorted(exact_entries, key=_entry_rank):
             best_by_inst.setdefault(entry.institution.id, entry)
-        unique_entries = list(best_by_inst.values())
+        checked = [(e, location(e.institution)) for e in best_by_inst.values()]
+        if len(checked) == 1:
+            only, check = checked[0]
+            if check in {"unknown", "conflict"}:
+                reason = "location_" + check
+                candidate = Candidate(only.institution, _entry_to_matched_alias(only), 0.95, reason)
+                return result("suggested", reason, check, candidates=(candidate,))
+            reason = "exact_alias" if only.alias else "exact_name"
+            return result("matched", reason, check, entry=only)
 
-        if len(unique_entries) == 1:
-            only = unique_entries[0]
-            # Protect against silent cross-province false match when caller specifies province
-            if q_pcode and only.institution.province_code != q_pcode:
-                cand = Candidate(
-                    institution=only.institution,
-                    matched_alias=_entry_to_matched_alias(only),
-                    score=0.95,
-                    reason="location_conflict",
-                )
-                return ResolveResult(
-                    query=raw_query,
-                    status="suggested",
-                    institution=None,
-                    matched_alias=None,
-                    candidates=(cand,),
-                    data_version=registry.version,
-                )
-            if q_city and only.institution.normalized_city and only.institution.normalized_city != q_city:
-                cand = Candidate(
-                    institution=only.institution,
-                    matched_alias=_entry_to_matched_alias(only),
-                    score=0.95,
-                    reason="location_conflict",
-                )
-                return ResolveResult(
-                    query=raw_query,
-                    status="suggested",
-                    institution=None,
-                    matched_alias=None,
-                    candidates=(cand,),
-                    data_version=registry.version,
-                )
-            return ResolveResult(
-                query=raw_query,
-                status="matched",
-                institution=only.institution,
-                matched_alias=_entry_to_matched_alias(only),
-                candidates=(),
-                data_version=registry.version,
-            )
+        possible = [(e, c) for e, c in checked if c != "conflict"]
+        if len(possible) == 1 and possible[0][1] == "consistent":
+            return result("matched", "location_disambiguated", "consistent", entry=possible[0][0])
 
-        # Multiple exact matches -> attempt disambiguation by province/city
-        if q_pcode or q_city:
-            loc_matched = [
-                e for e in unique_entries if _location_matches(e.institution, q_pcode, q_city)
-            ]
-            if len(loc_matched) == 1:
-                chosen = loc_matched[0]
-                return ResolveResult(
-                    query=raw_query,
-                    status="matched",
-                    institution=chosen.institution,
-                    matched_alias=_entry_to_matched_alias(chosen),
-                    candidates=(),
-                    data_version=registry.version,
-                )
-            # Still multiple (or 0 after location filter): never pick arbitrarily, return all exact
-            # candidates (ordered with location-compatible ones first)
-            ordered = sorted(
-                unique_entries,
-                key=lambda e: (
-                    0 if _location_matches(e.institution, q_pcode, q_city) else 1,
-                    _entry_rank(e),
-                ),
-            )
-            cands = tuple(
-                Candidate(
-                    institution=e.institution,
-                    matched_alias=_entry_to_matched_alias(e),
-                    score=1.0,
-                    reason="ambiguous_exact",
-                )
-                for e in ordered
-            )
-            return ResolveResult(
-                query=raw_query,
-                status="ambiguous",
-                institution=None,
-                matched_alias=None,
-                candidates=cands,
-                data_version=registry.version,
-            )
-
-        cands = tuple(
-            Candidate(
-                institution=e.institution,
-                matched_alias=_entry_to_matched_alias(e),
-                score=1.0,
-                reason="ambiguous_exact",
-            )
-            for e in unique_entries
+        order = {"consistent": 0, "not_provided": 0, "unknown": 1, "conflict": 2}
+        checked.sort(key=lambda pair: order[pair[1]])
+        overall = "conflict" if not possible else max(possible, key=lambda pair: order[pair[1]])[1]
+        candidates = tuple(
+            Candidate(e.institution, _entry_to_matched_alias(e), 1.0, "ambiguous_exact")
+            for e, _ in checked
         )
-        return ResolveResult(
-            query=raw_query,
-            status="ambiguous",
-            institution=None,
-            matched_alias=None,
-            candidates=cands,
-            data_version=registry.version,
-        )
+        return result("ambiguous", "ambiguous_exact", overall, candidates=candidates)
 
     # 2. Fuzzy candidate retrieval via bigram inverted index
     q_bgs = _bigrams(q_norm)
     hit_counts: Counter[int] = Counter()
-    for bg in q_bgs:
+    for bg in sorted(q_bgs):
         for idx in registry._bigram_index.get(bg, ()):
             hit_counts[idx] += 1
 
     if not hit_counts:
-        return ResolveResult(
-            query=raw_query,
-            status="unmatched",
-            institution=None,
-            matched_alias=None,
-            candidates=(),
-            data_version=registry.version,
-        )
+        return result("unmatched", "no_match", unchecked)
 
     # Pre-filter top 250 entries by bigram overlap for speed
     shortlist = [idx for idx, _ in hit_counts.most_common(250)]
@@ -318,14 +236,7 @@ def resolve_name(
             best_fuzzy[entry.institution.id] = (score, entry)
 
     if not best_fuzzy:
-        return ResolveResult(
-            query=raw_query,
-            status="unmatched",
-            institution=None,
-            matched_alias=None,
-            candidates=(),
-            data_version=registry.version,
-        )
+        return result("unmatched", "no_match", unchecked)
 
     ranked = sorted(
         best_fuzzy.values(),
@@ -341,14 +252,7 @@ def resolve_name(
         )
         for score, entry in ranked
     )
-    return ResolveResult(
-        query=raw_query,
-        status="suggested",
-        institution=None,
-        matched_alias=None,
-        candidates=cands,
-        data_version=registry.version,
-    )
+    return result("suggested", "fuzzy", unchecked, candidates=cands)
 
 
 def suggest_names(
@@ -372,7 +276,7 @@ def suggest_names(
         cand_indices = range(len(registry._entries))
     else:
         hit_counts: Counter[int] = Counter()
-        for bg in _bigrams(q_norm):
+        for bg in sorted(_bigrams(q_norm)):
             for idx in registry._bigram_index.get(bg, ()):
                 hit_counts[idx] += 1
         cand_indices = [idx for idx, _ in hit_counts.most_common(300)]

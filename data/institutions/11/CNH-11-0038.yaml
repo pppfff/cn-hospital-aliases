@@ -40,14 +40,25 @@ aliases:
   reason: 跨机构同名（京/汉/闽协和），裸名不可解析，须登记歧义后亦不宜收录
 - name: 北京协和医院东单院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.pumch.cn/nosocomial.html
+    accessed: '2026-12-24'
+    note: 北京协和医院就医指南分别列出东单院区和西单院区及其地址。
   campus: 东单院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
   note: 主院区常用院区表述，建议核对官网升级A级
 - name: 北京协和医院西单院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.pumch.cn/nosocomial.html
+    accessed: '2026-12-24'
+    note: 北京协和医院就医指南分别列出东单院区和西单院区及其地址。
+  - url: https://www.pumch.cn/xhxy/detail/28634.html
+    accessed: '2026-12-24'
+    note: 医院官网交通指南标题完整使用北京协和医院西单院区名称。
   campus: 西单院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'

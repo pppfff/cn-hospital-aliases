@@ -86,21 +86,33 @@ aliases:
   note: 临床试验同行常用简称
 - name: 华西医院温江院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.wchscu.cn/public/about/476.html
+    accessed: '2026-12-24'
+    note: 院区简介首段同时使用四川大学华西医院温江院区和华西医院温江院区，说明与主院区一体化管理。
   campus: 温江院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
   note: 常用院区表述，建议核对官网升级A级
 - name: 四川大学华西医院温江院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.wchscu.cn/public/about/476.html
+    accessed: '2026-12-24'
+    note: 院区简介首段同时使用四川大学华西医院温江院区和华西医院温江院区，说明与主院区一体化管理。
   campus: 温江院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
   note: 常用院区表述
 - name: 四川大学华西医院锦江院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.wchscu.cn/comprehensive/84613.html
+    accessed: '2026-12-24'
+    note: 四川大学华西医院2025年2月19日发布锦江院区启用消息，列明院区全称及直属关系。
   campus: 锦江院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'

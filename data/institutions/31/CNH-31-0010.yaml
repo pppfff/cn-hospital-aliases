@@ -48,14 +48,22 @@ aliases:
   note: 行业常用简称
 - name: 复旦大学附属肿瘤医院徐汇院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.shca.org.cn/Home/news/info/id/323.shtml
+    accessed: '2026-12-24'
+    note: 医院简介的基本情况列明徐汇、浦东两个院区。
   campus: 徐汇院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
   note: 院区表述
 - name: 复旦大学附属肿瘤医院浦东院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.shca.org.cn/Home/news/info/id/323.shtml
+    accessed: '2026-12-24'
+    note: 医院简介的基本情况列明徐汇、浦东两个院区。
   campus: 浦东院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'

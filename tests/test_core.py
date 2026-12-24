@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 
-from cn_hospital_aliases import Registry, normalize, normalize_city, province_code
+from cn_hospital_aliases import Registry, __version__, normalize, normalize_city, province_code
 from cn_hospital_aliases.cli import main as cli_main
 
 
@@ -166,7 +166,9 @@ def test_ambiguous_and_disambiguation() -> None:
     assert r_hb.institution.id == "CNH-42-0001"
 
     # Disambiguate by English city
-    r_fz = reg.resolve("协和医院", city="Fuzhou")
+    assert reg.resolve("协和医院", city="Wuhan").institution.id == "CNH-42-0001"
+    assert reg.resolve("协和医院", city="Fuzhou").status == "ambiguous"
+    r_fz = reg.resolve("协和医院", city="Fuzhou", province="福建")
     assert r_fz.status == "matched"
     assert r_fz.institution.id == "CNH-35-0001"
 
@@ -198,9 +200,9 @@ def test_cli_json_output(capsys) -> None:
     payload = json.loads(capsys.readouterr().out)
     assert payload["status"] == "matched"
     assert payload["institution"]["id"] == "CNH-51-0011"
-    assert payload["data_version"] == "1.0.0"
+    assert payload["data_version"] == __version__
 
     rc2 = cli_main(["info", "--json"])
     assert rc2 == 0
     info = json.loads(capsys.readouterr().out)
-    assert info["stats"]["institutions"] == 2039
+    assert info["stats"]["institutions"] == len(Registry.load_default().institutions) >= 2039

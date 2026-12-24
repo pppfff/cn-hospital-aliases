@@ -60,14 +60,25 @@ aliases:
   note: 行业常用简称
 - name: 中山大学肿瘤防治中心越秀院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://sthjj.gz.gov.cn/attachment/7/7599/7599530/9401291.pdf#page=7
+    accessed: '2026-12-24'
+    note: 广州市生态环境局公示的天河院区项目环评报告书，概述之项目背景列明中山大学肿瘤防治中心设越秀、黄埔两个院区。
+  - url: https://sthjj.gz.gov.cn/attachment/7/7172/7172242/8313054.pdf#page=77
+    accessed: '2026-12-24'
+    note: 广州市生态环境局公开文件附件2所附中山大学肿瘤防治中心辐射安全许可证分别列明越秀院区及黄埔院区的部门。仅用于名称核对。
   campus: 越秀院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
   note: 院区表述
 - name: 中山大学肿瘤防治中心黄埔院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.hp.gov.cn/gzjg/qzfgwhgzbm/qwsjkj/tzgg/content/post_11157156.html
+    accessed: '2026-12-24'
+    note: 黄埔区政府2026年12月诊疗信息表第1项列中山大学肿瘤防治中心（黄埔院区）。
   campus: 黄埔院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
