@@ -287,3 +287,75 @@ def test_evidence_requires_real_access_date(tmp_path: Path) -> None:
         with unittest.TestCase().assertRaises(ValueError):
             apply_review_file(review_path=review, data_dir=data, reviewer="maintainer")
         assert path.read_bytes() == original
+
+
+def _setup_english_record(tmp_path: Path) -> tuple[Path, Path]:
+    data = _setup_mini_data(tmp_path)
+    path = data / "institutions/43/CNH-43-0001.yaml"
+    rec = yaml.safe_load(path.read_text(encoding="utf-8"))
+    rec["english_name"] = "Test Hospital"
+    rec["aliases"] = [
+        {
+            "name": "Test Hospital", "kind": "english", "grade": "C",
+            "reviewed_by": "original-reviewer", "reviewed_at": "2026-01-15",
+            "valid_from": "2001", "valid_to": "2025",
+            "evidence": [{"url": "https://example.org/ref", "accessed": "2026-01-14", "note": "original"}],
+        },
+        {"name": "Alternate Hospital", "kind": "english_variant", "grade": "B",
+         "evidence": [{"url": "https://example.org/other", "accessed": "2026-09-01"}]},
+    ]
+    path.write_text(yaml.safe_dump(rec), encoding="utf-8")
+    return data, path
+
+
+def test_upgrade_primary_english_preserves_original_history(tmp_path: Path) -> None:
+    data, path = _setup_english_record(tmp_path)
+    review = tmp_path / "review.csv"
+    upgrade = (
+        "id,candidate_alias,kind,suggested_grade,evidence_url,accessed,decision\n"
+        "CNH-43-0001,Test Hospital,english,B,https://example.org/ref,2026-06-01,Y\n"
+    )
+    review.write_text(upgrade, encoding="utf-8")
+    apply_review_file(review_path=review, data_dir=data, reviewer="importer")
+    upgraded = yaml.safe_load(path.read_text(encoding="utf-8"))["aliases"][0]
+    assert (upgraded["kind"], upgraded["grade"]) == ("english", "B")
+    review.write_text(
+        upgrade
+        + "CNH-43-0001,Test Hospital,english,A,https://example.org/official,2026-11-01,Y\n"
+        "CNH-43-0001,Other Hospital,english,B,https://example.org/new,2026-11-01,Y\n",
+        encoding="utf-8",
+    )
+    for _ in range(2):
+        apply_review_file(review_path=review, data_dir=data, reviewer="importer")
+        rec = yaml.safe_load(path.read_text(encoding="utf-8"))
+        primary = [a for a in rec["aliases"] if a["kind"] == "english"]
+        assert len(primary) == 1
+        entry = primary[0]
+        assert entry["name"] == rec["english_name"] == "Test Hospital"
+        assert entry["grade"] == "A"
+        assert entry["reviewed_by"] == "original-reviewer"
+        assert entry["reviewed_at"] == "2026-01-15"
+        assert (entry["valid_from"], entry["valid_to"]) == ("2001", "2025")
+        assert entry["evidence"] == [
+            {"url": "https://example.org/ref", "accessed": "2026-01-14", "note": "original"},
+            {"url": "https://example.org/ref", "accessed": "2026-06-01"},
+            {"url": "https://example.org/official", "accessed": "2026-11-01"},
+        ]
+        assert len(rec["aliases"]) == 3
+        assert rec["aliases"][-1]["kind"] == "english_variant"
+        assert "reviewed_by" not in rec["aliases"][-1]
+
+
+def test_reject_primary_english_clears_display_name_without_promoting_variant(tmp_path: Path) -> None:
+    data, path = _setup_english_record(tmp_path)
+    review = tmp_path / "review.csv"
+    review.write_text(
+        "id,candidate_alias,kind,decision,note\n"
+        "CNH-43-0001,Test Hospital,english,N,invalid\n",
+        encoding="utf-8",
+    )
+    apply_review_file(review_path=review, data_dir=data, reviewer="importer")
+    rec = yaml.safe_load(path.read_text(encoding="utf-8"))
+    assert "english_name" not in rec
+    assert rec["aliases"][0]["status"] == "rejected"
+    assert rec["aliases"][1]["kind"] == "english_variant"
