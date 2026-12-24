@@ -89,6 +89,7 @@ def _cmd_resolve(args: argparse.Namespace) -> int:
         return 0
 
     print(f"查询: {payload['query']} | 状态: {payload['status']} | 版本: {payload['data_version']} ({source_mode})")
+    print(f"CFDI 快照 {payload.get('cfdi_snapshot_date') or '未提供'}")
     if payload["status"] == "matched" and payload.get("institution"):
         inst = payload["institution"]
         ma = payload["matched_alias"]
@@ -99,7 +100,14 @@ def _cmd_resolve(args: argparse.Namespace) -> int:
         campus_txt = f" | 院区: {ma['campus']}" if ma.get("campus") else ""
         print(f"  命中名称: {ma['name']} [{ma['kind']} / 等级 {ma['grade']}]{campus_txt}")
     elif payload.get("candidates"):
-        label = "歧义候选（请补充省市）" if payload["status"] == "ambiguous" else "模糊候选（仅供参考，未填标准ID）"
+        if payload["status"] == "ambiguous":
+            label = "歧义候选（请补充省市）"
+        elif payload.get("match_reason") == "location_conflict":
+            label = "地区冲突（请核对省市，未填标准 ID）"
+        elif payload.get("match_reason") == "location_unknown":
+            label = "地区无法核实（请补充省市全称，未填标准 ID）"
+        else:
+            label = "模糊候选（仅供参考，未填标准 ID）"
         print(f"  {label}:")
         for c in payload["candidates"]:
             inst = c["institution"]
@@ -128,7 +136,7 @@ def _cmd_batch(args: argparse.Namespace) -> int:
             f"总计 {summary['total']} 行 | matched={summary['matched']} "
             f"({summary['matched_rate'] * 100:.1f}%) | ambiguous={summary['ambiguous']} | "
             f"suggested={summary['suggested']} | unmatched={summary['unmatched']} | "
-            f"版本={summary['data_version']}"
+            f"版本={summary['data_version']} | CFDI 快照={summary['cfdi_snapshot_date'] or '未提供'}"
         )
     return 0
 

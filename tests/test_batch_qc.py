@@ -121,6 +121,14 @@ class BatchSafetyTests(unittest.TestCase):
             bundle.write_text(json.dumps(BUNDLE), encoding="utf-8")
             skill = ROOT / "skills/workbuddy/cn-hospital-aliases/scripts/cnh.py"
             for label, command in [("cli", ["-m", "cn_hospital_aliases"]), ("skill", ["-I", str(skill)])]:
+                for city, explanation in [("上海市", "地区冲突"), ("Beijng", "地区无法核实")]:
+                    args = [sys.executable, "-B", *command, "--data", str(bundle),
+                            "resolve", "模拟旧名", "--city", city]
+                    review = subprocess.run(args, cwd=ROOT / "src", capture_output=True, check=True)
+                    message = review.stdout.decode("utf-8")
+                    self.assertIn(explanation, message)
+                    self.assertIn("2026-09-05", message)
+                    self.assertNotIn("模糊候选", message)
                 target = folder / f"{label}.csv"
                 args = [sys.executable, "-B", *command, "--data", str(bundle), "batch",
                         str(source), str(target), "--json"]
