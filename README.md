@@ -79,7 +79,7 @@ print(res.status, res.institution.id, res.institution.name, res.matched_alias.gr
 - **基准范围（v1.0）**：NMPA/CFDI 药物临床试验备案机构（当前 **2,039** 家；schema 已预留 `filing_type: device`，v1.1 并入医疗器械备案机构）。
 - **主键设计**：`CNH-<省码2位>-<4位序号>`（永不复用），CFDI 内部 ID、备案号、ROR、USCC 及 v0.4 旧 ID 均保留在 `filings` / `identifiers` 中。
 - **院区与分院**：同法人下的院区作为 `kind: campus` 别名挂到所属备案机构；独立备案分院/托管医院保持独立，通过 `related` 关联。
-- **持续更新**：每月自动同步 CFDI 公开列表并提交差异 PR；合并数据 PR 后自动递增修订号、发版、更新 PyPI / 技能包并部署线上服务。
+- **持续更新**：仓库提供月度同步、差异审阅、打包和部署配置。数据时点见快照日期。PyPI 发布与线上部署分别以实际运行记录为准。
 
 ## 如何贡献
 
