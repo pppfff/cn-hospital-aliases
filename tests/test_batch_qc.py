@@ -69,6 +69,15 @@ class BatchSafetyTests(unittest.TestCase):
             with self.subTest(header=header), self.assertRaises(ValueError):
                 resolve_table(self.reg, ["name", header], [["A", "B"]])
 
+    def test_metadata_and_empty_rows_do_not_change_results(self) -> None:
+        raw = "site_name,enrollment_capacity,statement\n模拟旧名,200,no\n,,\n  , , \n".encode()
+        _, summary, headers, rows = resolve_bytes(self.reg, raw, "sites.csv")
+        self.assertEqual(summary["total"], 1)
+        self.assertEqual(rows[0][headers.index("cnh_location_check")], "not_provided")
+        self.assertEqual(rows[0][headers.index("cnh_status")], "matched")
+        _, _, summary = resolve_table(self.reg, ["site_name", "site_city"], [["模拟旧名", "上海"]])
+        self.assertEqual(summary["suggested"], 1)
+
     def test_invalid_csv(self) -> None:
         for row in [b"a", b"a,b,c", b'"broken,b', b",,", b"a,\xff"]:
             with self.subTest(row=row), self.assertRaises(ValueError):

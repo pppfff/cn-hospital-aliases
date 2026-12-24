@@ -45,7 +45,7 @@ def load_institutions(data_dir: Path) -> list[dict]:
     return records
 
 
-def _package_filing(filing: dict, snapshot: dict[str, dict]) -> dict:
+def _package_filing(filing: dict, record: dict, snapshot: dict[str, dict], snapshot_date: str) -> dict:
     """Expose missing drug filings without rewriting their last verified evidence."""
     item = {**filing, "last_observed_status": filing["status"]}
     if filing["type"] != "drug":
@@ -53,8 +53,12 @@ def _package_filing(filing: dict, snapshot: dict[str, dict]) -> dict:
     cid = filing["cfdi_company_id"]
     row = snapshot.get(cid)
     if row is None:
+        if filing["last_seen"] > snapshot_date:
+            raise ValueError(f"CFDI snapshot predates the last observation for missing drug filing {cid}")
         if filing["status"] == "filed":
             item["status"] = "missing_pending_review"
+    elif (record["name"], record["province"]) != (row["name"], row["province"]):
+        raise ValueError(f"CFDI name or province mismatch for drug filing {cid}. Review before packaging.")
     elif (filing["status"], filing["number"], filing["last_seen"]) != (
         row["filing_status"], row["filing_number"], row["accessed_at"]
     ):
@@ -67,7 +71,14 @@ def build_bundle(data_dir: Path, version: str = __version__) -> dict:
         rows = list(csv.DictReader(fh))
     validate_snapshot(rows)
     snapshot = {r["cfdi_company_id"]: r for r in rows}
+    snapshot_date = max(r["accessed_at"] for r in rows)
     records = load_institutions(data_dir)
+    drug_ids = Counter(
+        f["cfdi_company_id"] for rec in records for f in rec["filings"] if f["type"] == "drug"
+    )
+    for cid in snapshot:
+        if drug_ids[cid] != 1:
+            raise ValueError(f"Expected exactly one drug YAML filing for {cid}, found {drug_ids[cid]}")
     grade_counts: Counter[str] = Counter()
     kind_counts: Counter[str] = Counter()
     missing_count = 0
@@ -75,7 +86,9 @@ def build_bundle(data_dir: Path, version: str = __version__) -> dict:
     total_approved_aliases = 0
 
     for rec in records:
-        filings = [_package_filing(f, snapshot) for f in rec["filings"]]
+        filings = [_package_filing(f, rec, snapshot, snapshot_date) for f in rec["filings"]]
+        # The first exported filing supplies the institution summary and CSV identifiers.
+        filings.sort(key=lambda f: f["type"] != "drug")
         missing_count += sum(f["status"] == "missing_pending_review" for f in filings)
 
         approved_aliases = []
@@ -129,7 +142,7 @@ def build_bundle(data_dir: Path, version: str = __version__) -> dict:
         "schema_version": "1.0",
         "version": version,
         "built_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "cfdi_snapshot_date": max(r["accessed_at"] for r in rows),
+        "cfdi_snapshot_date": snapshot_date,
         "stats": {
             "institutions": len(packaged_institutions),
             "approved_aliases": total_approved_aliases,

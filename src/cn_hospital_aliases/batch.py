@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import io
+import re
 import unicodedata
 from collections import Counter
 from pathlib import Path
@@ -50,9 +51,9 @@ _CITY_COL_CANDIDATES = ("城市", "市", "city")
 
 
 def _find_col(headers: list[str], explicit: str | None, candidates: tuple[str, ...]) -> int | None:
-    norm_headers = [h.strip().lower() for h in headers]
+    norm_headers = [unicodedata.normalize("NFKC", h).strip().casefold() for h in headers]
     if explicit:
-        target = explicit.strip().lower()
+        target = unicodedata.normalize("NFKC", explicit).strip().casefold()
         for i, h in enumerate(norm_headers):
             if h == target:
                 return i
@@ -67,7 +68,11 @@ def _find_col(headers: list[str], explicit: str | None, candidates: tuple[str, .
         if len(cand) >= 2:
             c_low = cand.lower()
             for i, h in enumerate(norm_headers):
-                if c_low in h:
+                if c_low.isascii():
+                    # "site_city" can be a city column. "capacity" cannot.
+                    if re.search(rf"(?<![a-z0-9]){re.escape(c_low)}(?![a-z0-9])", h):
+                        return i
+                elif c_low in h:
                     return i
     return None
 
@@ -97,6 +102,9 @@ def detect_columns(
             )
     prov_idx = _find_col(headers, province_column, _PROVINCE_COL_CANDIDATES)
     city_idx = _find_col(headers, city_column, _CITY_COL_CANDIDATES)
+    selected = [idx for idx in (name_idx, prov_idx, city_idx) if idx is not None]
+    if len(selected) != len(set(selected)):
+        raise ValueError("Name, province and city must be distinct columns. Select columns explicitly.")
     return name_idx, prov_idx, city_idx
 
 
@@ -129,7 +137,14 @@ def read_tabular_bytes(
     if not rows:
         raise ValueError("Input file is empty")
     headers = [c.strip() for c in rows[0]]
-    data_rows = [r for r in rows[1:] if r]
+    data_rows = []
+    for number, row in enumerate(rows[1:], start=2):
+        if not row:
+            continue
+        if len(row) != len(headers):
+            raise ValueError(f"Row {number}: expected {len(headers)} columns, got {len(row)}")
+        if any(cell.strip() for cell in row):
+            data_rows.append(row)
     return headers, data_rows
 
 
@@ -228,7 +243,7 @@ def _summary_sheet_rows(summary: dict[str, Any]) -> list[list[object]]:
         ["总行数", summary["total"], "100.0%"],
         ["精确匹配 (matched)", summary["matched"], f"{summary['matched'] / total * 100:.1f}%"],
         ["存在歧义 (ambiguous)", summary["ambiguous"], f"{summary['ambiguous'] / total * 100:.1f}%"],
-        ["模糊候选 (suggested，未填标准ID)", summary["suggested"], f"{summary['suggested'] / total * 100:.1f}%"],
+        ["待核候选 (suggested，未填标准ID)", summary["suggested"], f"{summary['suggested'] / total * 100:.1f}%"],
         ["未匹配 (unmatched)", summary["unmatched"], f"{summary['unmatched'] / total * 100:.1f}%"],
         ["", "", ""],
         ["数据版本", summary["data_version"], ""],

@@ -136,3 +136,64 @@ class TestFilingPresence(unittest.TestCase):
         self.first.write_text(yaml.safe_dump(raw), encoding="utf-8")
         write_latest_csv([_row("B")], self.snapshot)
         self.assertEqual(build_bundle(self.data)["institutions"][0]["filing_status"], "filed")
+
+    def test_snapshot_row_requires_matching_drug_record(self) -> None:
+        write_latest_csv([_row("A"), _row("B"), _row("NEW")], self.snapshot)
+        with self.assertRaisesRegex(ValueError, "NEW"):
+            build_bundle(self.data)
+
+        # A device filing with the same ID cannot fill the gap in the drug snapshot.
+        raw = yaml.safe_load(self.first.read_text(encoding="utf-8"))
+        raw["filings"][0]["type"] = "device"
+        self.first.write_text(yaml.safe_dump(raw), encoding="utf-8")
+        write_latest_csv([_row("A"), _row("B")], self.snapshot)
+        with self.assertRaisesRegex(ValueError, "A"):
+            build_bundle(self.data)
+
+    def test_unapplied_name_or_province_changes_block_packaging(self) -> None:
+        for field, value in [("name", "待审更名"), ("province", "湖北省")]:
+            with self.subTest(field=field):
+                write_latest_csv([{**_row("A"), field: value}, _row("B")], self.snapshot)
+                with self.assertRaisesRegex(ValueError, "A"):
+                    build_bundle(self.data)
+
+    def test_outdated_or_cross_province_snapshot_cannot_mutate_data(self) -> None:
+        self.sync([_row("A", day="03"), _row("B")])
+        stale = [_row("B"), _row("NEW")]
+        moved = [_row("NEW", day="04"), {**_row("A", day="04"), "province": "湖北省"}]
+        for rows in (stale, moved):
+            with self.subTest(rows=rows):
+                write_latest_csv(rows, self.snapshot)
+                before = {p: p.read_bytes() for p in self.data.rglob("*") if p.is_file()}
+                with self.assertRaisesRegex(ValueError, "A"):
+                    apply_cfdi_snapshot(data_dir=self.data, snapshot_csv=self.snapshot)
+                self.assertEqual(before, {p: p.read_bytes() for p in self.data.rglob("*") if p.is_file()})
+        # A stale snapshot is unsafe even when every row it contains has matching YAML.
+        write_latest_csv([_row("B")], self.snapshot)
+        with self.assertRaisesRegex(ValueError, "A"):
+            build_bundle(self.data)
+
+    def test_mixed_drug_and_device_exports_use_the_drug_filing(self) -> None:
+        raw = yaml.safe_load(self.first.read_text(encoding="utf-8"))
+        device = {
+            **raw["filings"][0], "type": "device", "number": "DEVICE-99",
+            "cfdi_company_id": "DEVICE", "status": "cancelled", "last_seen": "2026-12-05",
+        }
+        raw["filings"].insert(0, device)
+        self.first.write_text(yaml.safe_dump(raw), encoding="utf-8")
+        self.sync([_row("B", day="02")])
+        bundle = build_bundle(self.data)
+        first = bundle["institutions"][0]
+        self.assertEqual(first["filing_number"], "TEST-A")
+        self.assertEqual(first["filing_status"], "missing_pending_review")
+        self.assertEqual([f["type"] for f in first["filings"]], ["drug", "device"])
+        self.assertEqual(first["filings"][1]["status"], "cancelled")
+        write_csv_exports(bundle, self.root, "mixed")
+        with (self.root / "cnh-institutions-mixed.csv").open(encoding="utf-8-sig") as fh:
+            row = next(csv.DictReader(fh))
+        self.assertEqual(row["cfdi_company_id"], "A")
+        self.assertEqual(row["filing_number"], "TEST-A")
+        self.assertEqual(row["filing_status"], "missing_pending_review")
+        self.assertEqual(row["filing_last_observed_status"], "filed")
+        self.assertEqual(row["filing_last_seen"], "2026-12-01")
+        self.assertEqual(row["cfdi_snapshot_date"], "2026-12-02")

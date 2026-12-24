@@ -76,3 +76,11 @@ def test_real_xianxian_city_and_wrong_city():
     wrong = reg.resolve("献县中医医院", city="上海")
     assert wrong.status == "suggested" and wrong.institution is None
     assert wrong.match_reason == "location_conflict"
+
+
+def test_unmapped_pinyin_is_unknown_not_a_conflict():
+    reg = _sites(("测试机构", "河北", "沧州市"))
+    assert reg.resolve("测试机构", city="Cangzhou City").status == "matched"
+    typo = reg.resolve("测试机构", city="Cangzho")
+    assert typo.location_check == "unknown" and typo.institution is None
+    assert reg.resolve("测试机构", city="Changzhou").location_check == "conflict"

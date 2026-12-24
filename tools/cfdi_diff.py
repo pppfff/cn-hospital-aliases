@@ -56,6 +56,7 @@ def apply_cfdi_snapshot(
         snap_rows = list(csv.DictReader(fh))
     validate_snapshot(snap_rows)
     snap_by_cid = {r["cfdi_company_id"]: r for r in snap_rows}
+    snapshot_date = max(r["accessed_at"] for r in snap_rows)
 
     inst_dir = data_dir / "institutions"
     ledger_path = data_dir / "id_ledger.csv"
@@ -69,8 +70,12 @@ def apply_cfdi_snapshot(
                 cid = f["cfdi_company_id"]
                 if cid in existing_by_cid:
                     raise ValueError(f"Duplicate existing drug filing ID {cid}")
-                if cid in snap_by_cid and snap_by_cid[cid]["accessed_at"] < f["last_seen"]:
+                observed = snap_by_cid.get(cid)
+                as_of = observed["accessed_at"] if observed else snapshot_date
+                if as_of < f["last_seen"]:
                     raise ValueError(f"Out-of-order CFDI observation for {cid}")
+                if observed and observed["province"] != rec["province"]:
+                    raise ValueError(f"CFDI province change for {cid} requires manual review")
                 existing_by_cid[cid] = (path, rec)
 
     diff = {

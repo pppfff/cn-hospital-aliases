@@ -134,6 +134,7 @@ _CITY_EN_TO_ZH: dict[str, str] = {
     "xuzhou": "徐州",
     "nantong": "南通",
     "changzhou": "常州",
+    "cangzhou": "沧州",
     "foshan": "佛山",
     "dongguan": "东莞",
     "zhuhai": "珠海",
@@ -219,6 +220,8 @@ def normalize_city(value: str | None, *, province: str | None = None) -> str:
         return _CITY_BY_PROVINCE[key].get(province_code(province), "")
     if key in _CITY_EN_TO_ZH:
         return _CITY_EN_TO_ZH[key]
+    if key.isascii():
+        return ""  # Unsupported romanization is unknown, not a proven conflict.
     for suffix in ("市", "地区", "自治州", "盟"):
         if len(key) > len(suffix) + 1 and key.endswith(suffix):
             key = key[: -len(suffix)]
