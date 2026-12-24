@@ -35,12 +35,19 @@ def diff_bundles(old: dict | None, new: dict) -> str:
         lines.append("- 首次发布（无上一版本对照）。")
         return "\n".join(lines) + "\n"
 
+    old_date = old.get("cfdi_snapshot_date") or "未记录"
+    new_date = new.get("cfdi_snapshot_date") or "未记录"
+    if old_date != new_date:
+        lines.append(f"- CFDI 快照日期变更 `{old_date}` → `{new_date}`")
+
     old_insts = {i["id"]: i for i in old["institutions"]}
     added_insts = [new_insts[k] for k in sorted(new_insts.keys() - old_insts.keys())]
     removed_insts = [old_insts[k] for k in sorted(old_insts.keys() - new_insts.keys())]
 
     renamed = []
     status_changed = []
+    city_changed = []
+    grade_changed = []
     added_aliases: list[tuple[str, str, dict]] = []
     removed_aliases: list[tuple[str, str, dict]] = []
 
@@ -48,10 +55,18 @@ def diff_bundles(old: dict | None, new: dict) -> str:
         o, n = old_insts[inst_id], new_insts[inst_id]
         if o["name"] != n["name"]:
             renamed.append((inst_id, o["name"], n["name"]))
+        old_city, new_city = o.get("city") or "", n.get("city") or ""
+        if old_city != new_city:
+            city_changed.append((inst_id, n["name"], old_city, new_city))
         if o["status"] != n["status"] or o["filing_status"] != n["filing_status"]:
             status_changed.append((inst_id, n["name"], o["filing_status"], n["filing_status"]))
         o_al = {a["name"]: a for a in o.get("aliases", [])}
         n_al = {a["name"]: a for a in n.get("aliases", [])}
+        for k in sorted(o_al.keys() & n_al.keys()):
+            old_grade = o_al[k].get("grade") or "未记录"
+            new_grade = n_al[k].get("grade") or "未记录"
+            if old_grade != new_grade:
+                grade_changed.append((inst_id, n["name"], k, old_grade, new_grade))
         for k in sorted(n_al.keys() - o_al.keys()):
             added_aliases.append((inst_id, n["name"], n_al[k]))
         for k in sorted(o_al.keys() - n_al.keys()):
@@ -67,6 +82,8 @@ def diff_bundles(old: dict | None, new: dict) -> str:
         f"新增机构 **+{len(added_insts)}**，"
         f"更名 **{len(renamed)}**，"
         f"状态变更 **{len(status_changed)}**，"
+        f"城市变更 **{len(city_changed)}**，"
+        f"别名证据等级变更 **{len(grade_changed)}**，"
         f"新增别名 **+{len(added_aliases)}**（A={added_grades['A']}/B={added_grades['B']}/C={added_grades['C']}），"
         f"移除别名 **-{len(removed_aliases)}**",
         "",
@@ -88,6 +105,20 @@ def diff_bundles(old: dict | None, new: dict) -> str:
         lines.append("### 备案状态变更")
         for iid, name, old_s, new_s in status_changed[:30]:
             lines.append(f"- `{iid}` {name}: `{old_s}` → `{new_s}`")
+        lines.append("")
+    if city_changed:
+        lines.append("### 机构城市变更")
+        for iid, name, before, after in city_changed[:30]:
+            lines.append(f"- `{iid}` {name}（{before or '未填写'} → {after or '未填写'}）")
+        if len(city_changed) > 30:
+            lines.append(f"- 仅展示前 30 家，共 {len(city_changed)} 家。")
+        lines.append("")
+    if grade_changed:
+        lines.append("### 别名证据等级变更")
+        for iid, name, alias, before, after in grade_changed[:40]:
+            lines.append(f"- `{iid}` {name}「{alias}」（{before} → {after}）")
+        if len(grade_changed) > 40:
+            lines.append(f"- 仅展示前 40 条，共 {len(grade_changed)} 条。")
         lines.append("")
     if added_aliases:
         lines.append("### 新增别名")

@@ -31,33 +31,35 @@ def _index_to_col_letters(idx: int) -> str:
     return "".join(reversed(chars))
 
 
-def _first_sheet_path(zf: zipfile.ZipFile) -> str:
+def _sheet_path(zf: zipfile.ZipFile, sheet: str | None) -> str:
     names = set(zf.namelist())
-    if "xl/workbook.xml" in names and "xl/_rels/workbook.xml.rels" in names:
-        wb = ET.fromstring(zf.read("xl/workbook.xml"))
-        rels = ET.fromstring(zf.read("xl/_rels/workbook.xml.rels"))
-        rel_map = {
-            el.attrib["Id"]: el.attrib["Target"]
-            for el in rels.findall(f"{{{_PKG_REL_NS}}}Relationship")
-            if "Id" in el.attrib and "Target" in el.attrib
-        }
-        sheets = wb.find(f"{{{_MAIN_NS}}}sheets")
-        if sheets is not None:
-            first = sheets.find(f"{{{_MAIN_NS}}}sheet")
-            if first is not None:
-                rid = first.attrib.get(f"{{{_REL_NS}}}id")
-                if rid and rid in rel_map:
-                    target = rel_map[rid].lstrip("/")
-                    if not target.startswith("xl/"):
-                        target = "xl/" + target
-                    if target in names:
-                        return target
-    if "xl/worksheets/sheet1.xml" in names:
-        return "xl/worksheets/sheet1.xml"
-    for name in sorted(names):
-        if name.startswith("xl/worksheets/") and name.endswith(".xml"):
-            return name
-    raise ValueError("No worksheet found in XLSX archive")
+    if "xl/workbook.xml" not in names:
+        # A single-sheet archive without workbook metadata cannot be selected by name.
+        paths = [n for n in names if n.startswith("xl/worksheets/") and n.endswith(".xml")]
+        if len(paths) == 1 and sheet is None:
+            return paths[0]
+        raise ValueError("Missing workbook metadata for worksheet selection")
+
+    workbook = ET.fromstring(zf.read("xl/workbook.xml"))
+    sheets = workbook.findall(f"{{{_MAIN_NS}}}sheets/{{{_MAIN_NS}}}sheet")
+    if not sheets:
+        raise ValueError("No worksheet found in XLSX archive")
+    if sheet is None and len(sheets) > 1:
+        raise ValueError("Multiple worksheets found. Select one by name with --sheet.")
+    selected = [s for s in sheets if sheet is None or s.get("name") == sheet]
+    if len(selected) != 1:
+        raise ValueError("Worksheet name not found or not unique. Check --sheet.")
+    rid = selected[0].get(f"{{{_REL_NS}}}id")
+    rels_path = "xl/_rels/workbook.xml.rels"
+    if rid and rels_path in names:
+        rels = ET.fromstring(zf.read(rels_path))
+        for rel in rels.findall(f"{{{_PKG_REL_NS}}}Relationship"):
+            if rel.get("Id") == rid and rel.get("TargetMode") != "External":
+                target = rel.get("Target", "").lstrip("/")
+                path = target if target.startswith("xl/") else "xl/" + target
+                if path in names and rel.get("Type", "").endswith("/worksheet"):
+                    return path
+    raise ValueError("Selected XLSX worksheet has no valid worksheet relationship")
 
 
 def _read_shared_strings(zf: zipfile.ZipFile) -> list[str]:
@@ -71,14 +73,17 @@ def _read_shared_strings(zf: zipfile.ZipFile) -> list[str]:
     return strings
 
 
-def read_xlsx_bytes(data: bytes) -> list[list[str]]:
-    """Read the first worksheet of an XLSX file into a list of string rows."""
-    with zipfile.ZipFile(io.BytesIO(data), "r") as zf:
-        shared = _read_shared_strings(zf)
-        sheet_path = _first_sheet_path(zf)
-        sheet = ET.fromstring(zf.read(sheet_path))
+def read_xlsx_bytes(data: bytes, *, sheet: str | None = None) -> list[list[str]]:
+    """Read one worksheet. Multi-sheet workbooks require an exact sheet name."""
+    try:
+        with zipfile.ZipFile(io.BytesIO(data), "r") as zf:
+            sheet_path = _sheet_path(zf, sheet)
+            shared = _read_shared_strings(zf)
+            worksheet = ET.fromstring(zf.read(sheet_path))
+    except (zipfile.BadZipFile, ET.ParseError) as exc:
+        raise ValueError("Invalid XLSX archive or XML content") from exc
 
-    sheet_data = sheet.find(f"{{{_MAIN_NS}}}sheetData")
+    sheet_data = worksheet.find(f"{{{_MAIN_NS}}}sheetData")
     if sheet_data is None:
         return []
 
@@ -126,8 +131,8 @@ def read_xlsx_bytes(data: bytes) -> list[list[str]]:
     return rows
 
 
-def read_xlsx(path: str | Path) -> list[list[str]]:
-    return read_xlsx_bytes(Path(path).read_bytes())
+def read_xlsx(path: str | Path, *, sheet: str | None = None) -> list[list[str]]:
+    return read_xlsx_bytes(Path(path).read_bytes(), sheet=sheet)
 
 
 def _sanitize_xml_text(value: object) -> str:
@@ -194,6 +199,7 @@ def write_xlsx_bytes(sheets: list[tuple[str, list[list[object]]]]) -> bytes:
 
         for idx, (title, rows) in enumerate(sheets, start=1):
             safe_title = escape(re.sub(r"[\[\]:*?/\\]", "_", title)[:31] or f"Sheet{idx}")
+            safe_title = safe_title.replace('"', "&quot;")
             overrides.append(
                 f'<Override PartName="/xl/worksheets/sheet{idx}.xml" '
                 f'ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>'
@@ -272,4 +278,6 @@ def write_xlsx_bytes(sheets: list[tuple[str, list[list[object]]]]) -> bytes:
 def write_xlsx(path: str | Path, sheets: list[tuple[str, list[list[object]]]]) -> None:
     out = Path(path)
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_bytes(write_xlsx_bytes(sheets))
+    data = write_xlsx_bytes(sheets)
+    with out.open("xb") as handle:
+        handle.write(data)

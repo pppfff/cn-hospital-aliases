@@ -36,14 +36,22 @@ aliases:
   note: 行业常用简称
 - name: 中山大学附属第一医院东院
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.fahsysu.org.cn/home
+    accessed: '2026-12-24'
+    note: 医院官网院区导航中将中山大学附属第一医院东院与院本部、南沙院区并列。仅核对导航用名。
   campus: 东院
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
   note: 院区表述
 - name: 中山大学附属第一医院南沙院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://nansha.fahsysu.org.cn/basic/31261
+    accessed: '2026-12-24'
+    note: 院区介绍明确列出中山大学附属第一医院南沙院区全称及与中山一院的关系。
   campus: 南沙院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'

@@ -19,8 +19,12 @@ def test_xlsx_roundtrip_unicode_and_sparse_cells() -> None:
         ["2", "", "空名称测试"],
     ]
     raw = write_xlsx_bytes([("测试表", rows), ("第二页", [["汇总", 2]])])
-    parsed = read_xlsx_bytes(raw)
-    assert parsed == rows
+    with pytest.raises(ValueError, match="--sheet"):
+        read_xlsx_bytes(raw)
+    with pytest.raises(ValueError, match="--sheet"):
+        read_xlsx_bytes(raw, sheet="不存在")
+    assert read_xlsx_bytes(raw, sheet="测试表") == rows
+    assert read_xlsx_bytes(raw, sheet="第二页") == [["汇总", "2"]]
 
 
 def test_batch_xlsx_file(tmp_path: Path) -> None:
@@ -34,7 +38,7 @@ def test_batch_xlsx_file(tmp_path: Path) -> None:
     assert summary["unmatched"] == 1
     assert summary["detected_columns"]["name"] == "中心名称"
 
-    parsed = read_xlsx_bytes(out.read_bytes())
+    parsed = read_xlsx_bytes(out.read_bytes(), sheet="归一化结果")
     assert parsed[0][:4] == ["中心编号", "中心名称", "省份", "城市"]
     assert "cnh_id" in parsed[0]
     assert "cnh_grade" in parsed[0]

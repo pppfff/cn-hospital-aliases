@@ -39,6 +39,7 @@ class Filing:
     first_seen: str
     last_seen: str
     source_url: str = ""
+    last_observed_status: str = ""
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> Filing:
@@ -50,6 +51,7 @@ class Filing:
             first_seen=data["first_seen"],
             last_seen=data["last_seen"],
             source_url=data.get("source_url", ""),
+            last_observed_status=data.get("last_observed_status", data["status"]),
         )
 
 
@@ -118,7 +120,7 @@ class Institution:
 
     @property
     def normalized_city(self) -> str:
-        return normalize_city(self.city)
+        return normalize_city(self.city, province=self.province)
 
     def summary_dict(self) -> dict[str, Any]:
         return {
@@ -306,7 +308,7 @@ class Registry:
         limit: int = 50,
     ) -> tuple[list[Institution], int]:
         pcode = province_code(province) if province else ""
-        ncity = normalize_city(city) if city else ""
+        ncity = normalize_city(city, province=province) if city else ""
         filtered: list[Institution] = []
         for inst in self.institutions:
             if province and (not pcode or inst.province_code != pcode):

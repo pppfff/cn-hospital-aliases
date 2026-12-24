@@ -30,6 +30,7 @@ def _cmd_resolve(args: argparse.Namespace) -> int:
         return 0
 
     print(f"查询: {res.query}  |  状态: {res.status}  |  数据版本: {res.data_version}")
+    print(f"CFDI 快照 {res.cfdi_snapshot_date or '未提供'}")
     if res.status == "matched" and res.institution and res.matched_alias:
         inst = res.institution
         ma = res.matched_alias
@@ -40,7 +41,14 @@ def _cmd_resolve(args: argparse.Namespace) -> int:
         campus_txt = f"  院区: {ma.campus}" if ma.campus else ""
         print(f"  命中名称: {ma.name} [{ma.kind} / 等级 {ma.grade}]{campus_txt}")
     elif res.candidates:
-        label = "歧义候选（请补充省市）" if res.status == "ambiguous" else "模糊候选（仅供参考，未填标准ID）"
+        if res.status == "ambiguous":
+            label = "歧义候选（请补充省市）"
+        elif res.match_reason == "location_conflict":
+            label = "地区冲突（请核对省市，未填标准 ID）"
+        elif res.match_reason == "location_unknown":
+            label = "地区无法核实（请补充省市全称，未填标准 ID）"
+        else:
+            label = "模糊候选（仅供参考，未填标准 ID）"
         print(f"  {label}:")
         for c in res.candidates:
             inst = c.institution
@@ -59,6 +67,7 @@ def _cmd_batch(args: argparse.Namespace) -> int:
         reg,
         args.input,
         args.output,
+        sheet=args.sheet,
         column=args.column,
         province_column=args.province_column,
         city_column=args.city_column,
@@ -73,7 +82,7 @@ def _cmd_batch(args: argparse.Namespace) -> int:
             f"ambiguous={summary['ambiguous']} | "
             f"suggested={summary['suggested']} | "
             f"unmatched={summary['unmatched']} | "
-            f"数据版本={summary['data_version']}"
+            f"数据版本={summary['data_version']} | CFDI 快照={summary['cfdi_snapshot_date'] or '未提供'}"
         )
     return 0
 
@@ -137,6 +146,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_batch = sub.add_parser("batch", help="批量处理 Excel/CSV 中心列表")
     p_batch.add_argument("input", type=Path, help="输入文件 (.xlsx/.csv)")
     p_batch.add_argument("output", type=Path, help="输出文件 (.xlsx/.csv)")
+    p_batch.add_argument("--sheet", help="工作表原名（多表 Excel 必填）")
     p_batch.add_argument("--column", default=None, help="医院名称列名")
     p_batch.add_argument("--province-column", default=None, help="省份列名")
     p_batch.add_argument("--city-column", default=None, help="城市列名")
@@ -158,7 +168,10 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
-    return args.func(args)
+    try:
+        return args.func(args)
+    except (ValueError, OSError) as exc:
+        parser.error(str(exc))
 
 
 if __name__ == "__main__":

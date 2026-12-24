@@ -40,11 +40,14 @@ aliases:
   grade: C
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
-  note: 建议核对英文官网后升A级
+  note: 建议核对英文官网后升A级。该英文署名同时见于北京和深圳，需核对独立备案机构。
+  status: proposed
+  evidence:
+  - url: https://pubmed.ncbi.nlm.nih.gov/41153047/
+    accessed: '2026-12-24'
 - name: Fu Wai Hospital
   kind: english_variant
   grade: B
   evidence:
   - url: https://ror.org/0590dnz19
     accessed: '2026-09-05'
-english_name: Fuwai Hospital, Chinese Academy of Medical Sciences

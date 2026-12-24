@@ -108,7 +108,6 @@ _CITY_EN_TO_ZH: dict[str, str] = {
     "xian": "西安",
     "shenyang": "沈阳",
     "harbin": "哈尔滨",
-    "fuzhou": "福州",
     "xiamen": "厦门",
     "jinan": "济南",
     "qingdao": "青岛",
@@ -128,7 +127,6 @@ _CITY_EN_TO_ZH: dict[str, str] = {
     "yinchuan": "银川",
     "urumqi": "乌鲁木齐",
     "lhasa": "拉萨",
-    "suzhou": "苏州",
     "ningbo": "宁波",
     "wuxi": "无锡",
     "dalian": "大连",
@@ -136,6 +134,7 @@ _CITY_EN_TO_ZH: dict[str, str] = {
     "xuzhou": "徐州",
     "nantong": "南通",
     "changzhou": "常州",
+    "cangzhou": "沧州",
     "foshan": "佛山",
     "dongguan": "东莞",
     "zhuhai": "珠海",
@@ -150,7 +149,6 @@ _CITY_EN_TO_ZH: dict[str, str] = {
     "jiaxing": "嘉兴",
     "shaoxing": "绍兴",
     "jinhua": "金华",
-    "taizhou": "台州",
     "wuhu": "芜湖",
     "bengbu": "蚌埠",
     "yichang": "宜昌",
@@ -204,14 +202,26 @@ def province_code(value: str | None) -> str:
     return _PROVINCE_LOOKUP.get(key, "")
 
 
-def normalize_city(value: str | None) -> str:
+# Pinyin without tones cannot distinguish these prefectures.
+_CITY_BY_PROVINCE = {
+    "taizhou": {"32": "泰州", "33": "台州"},
+    "suzhou": {"32": "苏州", "34": "宿州"},
+    "fuzhou": {"35": "福州", "36": "抚州"},
+}
+
+
+def normalize_city(value: str | None, *, province: str | None = None) -> str:
     """Normalize a Chinese or English city string for location filtering."""
     if not value:
         return ""
     cleaned = _EN_CITY_SUFFIX.sub("", value.strip())
     key = normalize(cleaned)
+    if key in _CITY_BY_PROVINCE:
+        return _CITY_BY_PROVINCE[key].get(province_code(province), "")
     if key in _CITY_EN_TO_ZH:
         return _CITY_EN_TO_ZH[key]
+    if key.isascii():
+        return ""  # Unsupported romanization is unknown, not a proven conflict.
     for suffix in ("市", "地区", "自治州", "盟"):
         if len(key) > len(suffix) + 1 and key.endswith(suffix):
             key = key[: -len(suffix)]

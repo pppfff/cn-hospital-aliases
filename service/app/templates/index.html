@@ -24,6 +24,9 @@
       <option value="{{ p }}" {% if province == p %}selected{% endif %}>{{ p }}</option>
       {% endfor %}
     </select>
+    <div class="search-city">
+      <input type="text" name="city" value="{{ city }}" aria-label="城市筛选" maxlength="60" placeholder="城市（可选）">
+    </div>
     <button type="submit" class="btn btn-primary">查询</button>
   </form>
 
@@ -49,11 +52,9 @@
     <div class="card-head">
       <span class="badge badge-matched">精确匹配 matched</span>
       <span class="badge badge-grade-{{ ma.grade }}">证据等级 {{ ma.grade }}</span>
-      {% if inst.filing_status == 'cancelled' %}
-      <span class="badge badge-warn">已取消备案 cancelled</span>
-      {% else %}
-      <span class="badge badge-filed">已备案 filed</span>
-      {% endif %}
+      <span class="badge {% if inst.filing_status == 'filed' %}badge-filed{% else %}badge-warn{% endif %}">
+        {{ filing_zh.get(inst.filing_status, '备案状态待核实') }}
+      </span>
       {% if ma.campus %}
       <span class="badge badge-campus">院区：{{ ma.campus }}</span>
       {% endif %}
@@ -105,8 +106,14 @@
   {% elif result.status == 'suggested' %}
   <article class="card card-suggested">
     <div class="card-head">
-      <span class="badge badge-suggested">模糊候选 suggested</span>
-      <span class="muted">未精确命中「{{ result.query }}」，以下为相似候选（仅供参考，批量处理不会自动填入标准 ID）：</span>
+      <span class="badge badge-suggested">待核候选 suggested</span>
+      {% if result.match_reason == 'location_conflict' %}
+      <span class="muted">输入地区与机构记录冲突，请核对省市。批量处理不会填入标准 ID。</span>
+      {% elif result.match_reason == 'location_unknown' %}
+      <span class="muted">无法核实地区，请核对省市全称与机构地址。批量处理不会填入标准 ID。</span>
+      {% else %}
+      <span class="muted">未精确命中「{{ result.query }}」，以下为相似候选（仅供参考，批量处理不会自动填入标准 ID）。</span>
+      {% endif %}
     </div>
     <ul class="cand-list">
       {% for c in result.candidates %}
@@ -115,12 +122,19 @@
           <a class="cand-name" href="/h/{{ c.institution.id }}">{{ c.institution.name }}</a>
           <span class="muted">{{ c.institution.province }} {{ c.institution.city }}</span>
           {% if c.reason == 'location_conflict' %}
-          <span class="badge badge-warn">地区不符</span>
+          <span class="badge badge-warn">地区冲突</span>
+          {% elif c.reason == 'location_unknown' %}
+          <span class="badge badge-warn">地区待核实</span>
           {% endif %}
         </div>
         <div class="cand-meta">
-          <code>{{ c.institution.id }}</code> · 相似名：{{ c.matched_alias.name }} · 相似度 {{ "%.0f"|format(c.score * 100) }}%
+          <code>{{ c.institution.id }}</code>
+          {% if c.reason in ('location_conflict', 'location_unknown') %}
+          · 待核名称 {{ c.matched_alias.name }}
+          {% else %}
+          · 相似名 {{ c.matched_alias.name }} · 相似度 {{ "%.0f"|format(c.score * 100) }}%
           · <a href="/feedback?type=alias&institution={{ c.institution.id }}&alias={{ result.query|urlencode }}">提交为该机构别名</a>
+          {% endif %}
         </div>
       </li>
       {% endfor %}

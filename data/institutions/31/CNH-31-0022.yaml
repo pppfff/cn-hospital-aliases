@@ -51,7 +51,14 @@ aliases:
   note: 2005年并入上海交大前曾用名
 - name: 瑞金医院北部院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://rsj.sh.gov.cn/tzpgg_17408/20211020/t0035_1403230.html
+    accessed: '2026-12-24'
+    note: 上海市人社局发布的瑞金医院公告说明北部院区位于嘉定区，采用单体多院区运行模式。
+  - url: https://news.sjtu.edu.cn/jdyw/20211015/159971.html
+    accessed: '2026-12-24'
+    note: 上海交通大学介绍瑞金医院北部院区于2020年9月并入瑞金医院。
   campus: 北部院区（嘉定）
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'

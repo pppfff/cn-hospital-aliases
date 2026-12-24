@@ -43,5 +43,10 @@ aliases:
   grade: C
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
-  note: CTG 常见英文名，建议核对官网
-english_name: Chinese PLA General Hospital
+  note: CTG 常见英文名，建议核对官网。仅凭总院名称无法确定具体医学中心。
+  status: proposed
+  evidence:
+  - url: https://pubmed.ncbi.nlm.nih.gov/41260247/
+    accessed: '2026-12-24'
+  - url: https://pubmed.ncbi.nlm.nih.gov/41734583/
+    accessed: '2026-12-24'

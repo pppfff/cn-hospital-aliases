@@ -60,7 +60,9 @@ def _base_inst(inst_id: str, name: str, prov: str, cid: str, aliases: list | Non
 def test_real_repo_passes_validation() -> None:
     errors, _, stats = validate_repo(data_dir=ROOT / "data", schema_path=SCHEMA)
     assert errors == []
-    assert stats["institutions"] == 2039
+    with (ROOT / "data" / "id_ledger.csv").open(encoding="utf-8-sig") as fh:
+        ids = {row["id"] for row in csv.DictReader(fh)}
+    assert stats["institutions"] == len(ids) >= 2039
 
 
 def test_unregistered_ambiguity_fails(tmp_path: Path) -> None:

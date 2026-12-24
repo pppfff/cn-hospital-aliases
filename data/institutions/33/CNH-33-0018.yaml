@@ -43,14 +43,22 @@ aliases:
   note: 行业常用简称
 - name: 浙大二院解放路院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://zp.z2hospital.com/app/noticeInfo.action?keycode=4bc49142-d525-4ca1-aa96-4bc0e4a8c5ff
+    accessed: '2026-12-24'
+    note: 医院官网2024年第三批招聘公告的单位简介明确列出浙大二院解放路院区和滨江院区两大综合院区。
   campus: 解放路院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
   note: 院区表述
 - name: 浙大二院滨江院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://zp.z2hospital.com/app/noticeInfo.action?keycode=4bc49142-d525-4ca1-aa96-4bc0e4a8c5ff
+    accessed: '2026-12-24'
+    note: 医院官网2024年第三批招聘公告的单位简介明确列出浙大二院解放路院区和滨江院区两大综合院区。
   campus: 滨江院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'

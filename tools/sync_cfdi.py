@@ -14,7 +14,7 @@ import hashlib
 import json
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -29,6 +29,32 @@ PUBLIC_URL = "https://beian.cfdi.org.cn/CTMDS/apps/pub/drugPublic1.jsp"
 LIST_URL = "https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do"
 FIELDS = ("companyId", "compName", "areaName", "address", "recordNo", "recordStatus")
 STATUS_MAP = {"8": "filed", "9": "cancelled"}
+
+
+def validate_snapshot(rows: list[dict]) -> None:
+    """Validate both collected rows and offline CSV imports before publishing changes."""
+    if not rows:
+        raise ValueError("Empty CFDI snapshot")
+    seen: set[str] = set()
+    numbers: set[str] = set()
+    for i, row in enumerate(rows, start=2):
+        for field in ("cfdi_company_id", "name", "province", "filing_number", "filing_status", "source_url", "accessed_at"):
+            if not isinstance(row.get(field), str) or not row[field].strip():
+                raise ValueError(f"CFDI row {i}: missing {field}")
+        cid = row["cfdi_company_id"]
+        if cid != cid.strip() or cid in seen:
+            raise ValueError(f"CFDI row {i}: invalid or duplicate cfdi_company_id {cid!r}")
+        seen.add(cid)
+        number = row["filing_number"]
+        if number.strip() != number or number in numbers:
+            raise ValueError(f"CFDI row {i}: invalid or duplicate filing_number {number!r}")
+        numbers.add(number)
+        if not province_code(row["province"]) or row["filing_status"] not in STATUS_MAP.values():
+            raise ValueError(f"CFDI row {i}: unknown province or filing status")
+        if not row["source_url"].startswith(("https://", "http://")):
+            raise ValueError(f"CFDI row {i}: invalid source_url")
+        if date.fromisoformat(row["accessed_at"]).isoformat() != row["accessed_at"]:
+            raise ValueError(f"CFDI row {i}: expected accessed_at in YYYY-MM-DD format")
 
 
 def fetch_pages(raw_dir: Path, *, delay: float = 15.0) -> list[dict]:
@@ -81,8 +107,12 @@ def fetch_pages(raw_dir: Path, *, delay: float = 15.0) -> list[dict]:
         if page["totalRows"] != expected_total:
             raise RuntimeError("CFDI total changed mid-run; retry in a fresh snapshot directory.")
 
+        if expected_total <= 0 or not page.get("data"):
+            raise RuntimeError("Empty CFDI page or invalid total")
         accessed_at = page["retrieved_at"][:10]
         for row in page["data"]:
+            if not all(key in row for key in FIELDS if key != "address"):
+                raise RuntimeError(f"Incomplete CFDI record on page {page_number}")
             cid = row["companyId"]
             if not cid or cid in institutions:
                 raise RuntimeError(f"Empty or duplicate companyId on page {page_number}")
@@ -101,10 +131,11 @@ def fetch_pages(raw_dir: Path, *, delay: float = 15.0) -> list[dict]:
         print(f"CFDI page {page_number}: {len(institutions)}/{expected_total}", flush=True)
         if len(institutions) == expected_total:
             break
-        if not page["data"] or len(institutions) > expected_total:
+        if len(institutions) > expected_total:
             raise RuntimeError("CFDI pagination did not reconcile to declared total.")
         page_number += 1
 
+    validate_snapshot(list(institutions.values()))
     manifest = {
         "complete": True,
         "source": "CFDI public drug-trial institution filings",
@@ -124,8 +155,10 @@ def fetch_pages(raw_dir: Path, *, delay: float = 15.0) -> list[dict]:
 
 
 def write_latest_csv(rows: list[dict], out_csv: Path) -> None:
+    validate_snapshot(rows)
     out_csv.parent.mkdir(parents=True, exist_ok=True)
-    with out_csv.open("w", encoding="utf-8", newline="") as fh:
+    tmp = out_csv.with_suffix(".csv.tmp")
+    with tmp.open("w", encoding="utf-8", newline="") as fh:
         writer = csv.DictWriter(
             fh,
             fieldnames=[
@@ -141,6 +174,7 @@ def write_latest_csv(rows: list[dict], out_csv: Path) -> None:
         )
         writer.writeheader()
         writer.writerows(rows)
+    tmp.replace(out_csv)
 
 
 def main() -> int:

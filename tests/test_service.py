@@ -14,7 +14,8 @@ sys.path.insert(0, str(ROOT / "service"))
 
 from app.main import create_app  # noqa: E402
 
-from cn_hospital_aliases.xlsx import read_xlsx_bytes  # noqa: E402
+from cn_hospital_aliases import Registry, __version__  # noqa: E402
+from cn_hospital_aliases.xlsx import read_xlsx_bytes, write_xlsx_bytes  # noqa: E402
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
 
@@ -33,11 +34,11 @@ def test_healthz_and_meta(client: TestClient) -> None:
     assert r.status_code == 200
     body = r.json()
     assert body["status"] == "ok"
-    assert body["institutions"] == 2039
+    assert body["institutions"] == len(Registry.load_default().institutions) >= 2039
 
     m = client.get("/v1/meta")
     assert m.status_code == 200
-    assert m.json()["version"] == "1.0.0"
+    assert m.json()["version"] == __version__
 
 
 def test_api_resolve_suggest_and_institutions(client: TestClient) -> None:
@@ -47,6 +48,9 @@ def test_api_resolve_suggest_and_institutions(client: TestClient) -> None:
     assert d["status"] == "matched"
     assert d["institution"]["id"] == "CNH-51-0011"
     assert d["matched_alias"]["grade"] == "A"
+    assert d["match_reason"] == "exact_alias"
+    assert d["location_check"] == "not_provided"
+    assert d["cfdi_snapshot_date"] == client.get("/v1/meta").json()["cfdi_snapshot_date"]
 
     s = client.get("/v1/suggest", params={"q": "协和"})
     assert s.status_code == 200
@@ -58,7 +62,8 @@ def test_api_resolve_suggest_and_institutions(client: TestClient) -> None:
 
     lst = client.get("/v1/institutions", params={"province": "北京", "limit": 5})
     assert lst.status_code == 200
-    assert lst.json()["total"] == 97
+    beijing = sum(i.province == "北京市" for i in Registry.load_default().institutions)
+    assert lst.json()["total"] == beijing >= 97
     assert len(lst.json()["items"]) == 5
 
     missing = client.get("/v1/institutions/CNH-99-9999")
@@ -76,6 +81,9 @@ def test_api_batch_requires_api_key(client: TestClient) -> None:
     assert body["total"] == 3
     assert body["summary"]["matched"] == 2
     assert body["summary"]["unmatched"] == 1
+    assert body["results"][0]["match_reason"] == "exact_alias"
+    assert body["results"][0]["location_check"] == "not_provided"
+    assert body["results"][2]["match_reason"] == "no_match"
 
 
 def test_web_pages_and_in_memory_batch_upload(client: TestClient) -> None:
@@ -103,8 +111,68 @@ def test_web_pages_and_in_memory_batch_upload(client: TestClient) -> None:
     )
     assert dl.status_code == 200
     assert "attachment;" in dl.headers["content-disposition"]
-    parsed = read_xlsx_bytes(dl.content)
+    parsed = read_xlsx_bytes(dl.content, sheet="归一化结果")
     assert len(parsed) == 7  # header + 6 rows
+
+
+def test_batch_sheet_selection_and_preview(client: TestClient) -> None:
+    assert 'name="sheet"' in client.get("/batch").text
+    workbook = write_xlsx_bytes([
+        ("说明", [["请勿处理这张表"]]),
+        ("中心清单", [["机构列", "城市列"], ["华西医院", "上海市"]]),
+    ])
+    files = {"file": ("list.xlsx", workbook)}
+    form = {"column": "机构列", "city_column": "城市列"}
+    for data in (form, {**form, "sheet": "不存在"}):
+        fail = client.post("/batch", files=files, data=data)
+        assert fail.status_code == 400
+        assert "--sheet" in fail.text
+    form["sheet"] = "中心清单"
+    preview = client.post("/batch", files=files, data={**form, "mode": "preview"})
+    assert preview.status_code == 200
+    assert 'value="中心清单"' in preview.text
+    assert 'value="机构列"' in preview.text
+    assert "请勿处理这张表" not in preview.text
+    assert "location_conflict" in preview.text
+    download = client.post("/batch", files=files, data=form)
+    assert download.status_code == 200
+    headers, record = read_xlsx_bytes(download.content, sheet="归一化结果")
+    row = dict(zip(headers, record, strict=True))
+    assert row["cnh_status"] == "suggested"
+    assert row["cnh_id"] == ""
+    assert row["cnh_location_check"] == "conflict"
+    assert row["cnh_match_reason"] == "location_conflict"
+    assert row["cnh_snapshot_date"] == client.get("/v1/meta").json()["cfdi_snapshot_date"]
+
+
+def test_pending_and_location_messages() -> None:
+    reg = Registry.from_dict({
+        "cfdi_snapshot_date": "2026-09-05",
+        "institutions": [{
+            "id": "CNH-13-9999", "name": "模拟机构", "province": "河北省", "city": "",
+            "filing_status": "missing_pending_review",
+        }],
+    })
+    with TestClient(create_app(registry=reg)) as client:
+        for page in (client.get("/", params={"q": "模拟机构"}), client.get("/h/CNH-13-9999")):
+            assert page.status_code == 200
+            assert "本期快照未见，待核实" in page.text
+            assert "已备案 filed" not in page.text
+            assert "已取消备案 cancelled" not in page.text
+        for fields, check, message in (
+            ({"city": "石家庄市"}, "unknown", "无法核实地区"),
+            ({"province": "北京市"}, "conflict", "输入地区与机构记录冲突"),
+        ):
+            params = {"q": "模拟机构", **fields}
+            data = client.get("/v1/resolve", params=params).json()
+            assert data["status"] == "suggested"
+            assert data["institution"] is None
+            assert data["location_check"] == check
+            assert data["match_reason"] == f"location_{check}"
+            html = client.get("/", params=params).text
+            assert message in html
+            assert "提交为该机构别名" not in html
+            assert "相似度" not in html
 
 
 def test_feedback_manual_fallback_and_honeypot(client: TestClient) -> None:

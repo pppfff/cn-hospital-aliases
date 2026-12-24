@@ -43,21 +43,33 @@ aliases:
   note: 行业常用简称
 - name: 浙大一院庆春院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.zy91.com/about/location_info/194/9
+    accessed: '2026-12-24'
+    note: 医院官网介绍浙大一院庆春院区位于上城区庆春路79号。
   campus: 庆春院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
   note: 院区表述
 - name: 浙大一院之江院区
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.zy91.com/about/location_info/194/8
+    accessed: '2026-12-24'
+    note: 医院官网的之江院区介绍明确使用浙大一院之江院区这一名称。
   campus: 之江院区
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'
   note: 院区表述
 - name: 浙大一院总部一期
   kind: campus
-  grade: C
+  grade: A
+  evidence:
+  - url: https://www.zy91.com/content/default2/63/4149
+    accessed: '2026-12-24'
+    note: 医院官网启用公告明确列出浙大一院总部一期名称及杭州市余杭区文一西路1367号地址。
   campus: 总部一期（余杭）
   reviewed_by: pppfff
   reviewed_at: '2026-12-06'

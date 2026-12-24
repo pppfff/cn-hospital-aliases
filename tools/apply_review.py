@@ -13,7 +13,7 @@ import argparse
 import csv
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 import yaml
@@ -30,9 +30,13 @@ _HAS_CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 _GRADE_RANK = {"A": 0, "B": 1, "C": 2}
 
 
-def _read_rows(path: Path) -> list[dict[str, str]]:
+def _read_rows(path: Path, sheet: str | None = None) -> list[dict[str, str]]:
     if path.suffix.lower() == ".xlsx":
-        raw = read_xlsx(path)
+        # Follow the generated review template, never silently pick the instructions tab.
+        batch = re.fullmatch(r"proposed-batch(\d+)", path.stem)
+        if sheet is None and batch:
+            sheet = f"待审候选_批次{batch[1]}"
+        raw = read_xlsx(path, sheet=sheet)
         if not raw:
             return []
         headers = [h.strip() for h in raw[0]]
@@ -45,9 +49,11 @@ def _read_rows(path: Path) -> list[dict[str, str]]:
         return [{k.strip(): (v or "").strip() for k, v in row.items()} for row in csv.DictReader(fh)]
 
 
-def _has_approved_english(aliases: list[dict]) -> bool:
+def _has_other_approved_english(aliases: list[dict], name: str) -> bool:
+    key = normalize(name)
     return any(
         al.get("status", "approved") == "approved" and al.get("kind") == "english"
+        and normalize(al["name"]) != key
         for al in aliases
     )
 
@@ -58,8 +64,9 @@ def apply_review_file(
     data_dir: Path,
     reviewer: str,
     dry_run: bool = False,
+    sheet: str | None = None,
 ) -> dict[str, int]:
-    rows = _read_rows(review_path)
+    rows = _read_rows(review_path, sheet)
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     counts = {"approved": 0, "rejected": 0, "skipped": 0, "rewritten": 0}
 
@@ -75,6 +82,7 @@ def apply_review_file(
             continue
         grouped.setdefault(inst_id, []).append(row)
 
+    pending: dict[Path, str] = {}
     for inst_id, items in sorted(grouped.items()):
         pcode = inst_id.split("-")[1]
         yaml_path = data_dir / "institutions" / pcode / f"{inst_id}.yaml"
@@ -92,7 +100,7 @@ def apply_review_file(
             grade = row.get("suggested_grade", "C").strip().upper() or "C"
             campus = row.get("campus", "").strip()
             ev_url = row.get("evidence_url", "").strip() or row.get("source_url", "").strip()
-            accessed = row.get("accessed", "").strip() or today
+            accessed = row.get("accessed", "").strip()
             note = row.get("note", "").strip()
 
             if dec_up in {"N", "NO", "REJECT", "REJECTED"}:
@@ -120,20 +128,23 @@ def apply_review_file(
 
             # Fix Latin-only entries that were tagged official_variant due to smart quotes
             if kind == "official_variant" and not _HAS_CJK_RE.search(alias_name):
-                kind = "english_variant" if _has_approved_english(aliases) else "english"
+                kind = "english"
 
             # Enforce at most one approved kind='english' per institution
-            if kind == "english" and _has_approved_english(aliases):
+            if kind == "english" and _has_other_approved_english(aliases, alias_name):
                 kind = "english_variant"
 
-            # Fall back to C if A/B lacks URL
-            if grade in {"A", "B"} and not (ev_url.startswith("http://") or ev_url.startswith("https://")):
-                grade = "C"
+            # Review time is not the date a source was checked. Require explicit evidence.
+            if grade in {"A", "B"} or ev_url:
+                if not ev_url.startswith(("https://", "http://")):
+                    raise ValueError(f"{inst_id} {alias_name}: valid evidence URL required")
+                if not accessed or date.fromisoformat(accessed).isoformat() != accessed:
+                    raise ValueError(f"{inst_id} {alias_name}: accessed date required (YYYY-MM-DD)")
 
             entry = {"name": alias_name, "kind": kind, "grade": grade}
             if kind == "campus":
                 entry["campus"] = campus or alias_name
-            if ev_url.startswith("http://") or ev_url.startswith("https://"):
+            if ev_url:
                 entry["evidence"] = [{"url": ev_url, "accessed": accessed}]
             if grade == "C":
                 entry["reviewed_by"] = reviewer
@@ -142,8 +153,6 @@ def apply_review_file(
                 entry["note"] = note
 
             _upsert_alias(aliases, cand_name, entry)
-            if kind == "english" and not rec.get("english_name"):
-                rec["english_name"] = alias_name
             counts["approved"] += 1
             modified = True
 
@@ -155,7 +164,12 @@ def apply_review_file(
             )
             if primary_en:
                 rec["english_name"] = primary_en
-            yaml_path.write_text(dump_yaml(rec), encoding="utf-8")
+            else:
+                rec.pop("english_name", None)
+            pending[yaml_path] = dump_yaml(rec)
+
+    for path, text in pending.items():
+        path.write_text(text, encoding="utf-8")
 
     return counts
 
@@ -177,14 +191,27 @@ def _upsert_alias(aliases: list[dict], orig_name: str, new_entry: dict) -> None:
             if al.get("status", "approved") == "approved" and new_entry.get("status", "approved") == "approved":
                 old_rank = _GRADE_RANK.get(al.get("grade", "C"), 9)
                 new_rank = _GRADE_RANK.get(new_entry.get("grade", "C"), 9)
-                if old_rank <= new_rank:
-                    # Merge any new evidence URLs onto existing approved entry
-                    old_ev = al.setdefault("evidence", [])
-                    old_urls = {e["url"] for e in old_ev}
-                    for ev in new_entry.get("evidence", []):
-                        if ev["url"] not in old_urls:
-                            old_ev.append(ev)
-                    return
+                # An evidence upgrade does not change the primary English spelling or
+                # create a new human review. Keep dated observations across re-imports.
+                merged = al
+                if new_rank < old_rank:
+                    merged = new_entry
+                    if al.get("kind") == "english":
+                        merged.update(name=al["name"], kind="english")
+                    for field in ("reviewed_by", "reviewed_at", "valid_from", "valid_to"):
+                        if field in al:
+                            merged[field] = al[field]
+                evidence = list(al.get("evidence", []))
+                seen = {(ev["url"], ev["accessed"]) for ev in evidence}
+                for ev in new_entry.get("evidence", []):
+                    key = (ev["url"], ev["accessed"])
+                    if key not in seen:
+                        evidence.append(ev)
+                        seen.add(key)
+                if evidence:
+                    merged["evidence"] = evidence
+                aliases[i] = merged
+                return
             aliases[i] = new_entry
             return
     aliases.append(new_entry)
@@ -194,6 +221,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("review_file", type=Path)
     parser.add_argument("--reviewer", default="pppfff")
+    parser.add_argument("--sheet", help="Name of the review worksheet for multi-sheet XLSX")
     parser.add_argument("--data-dir", type=Path, default=ROOT / "data")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
@@ -202,6 +230,7 @@ def main() -> int:
         review_path=args.review_file,
         data_dir=args.data_dir,
         reviewer=args.reviewer,
+        sheet=args.sheet,
         dry_run=args.dry_run,
     )
     print(f"Review applied: {counts}")

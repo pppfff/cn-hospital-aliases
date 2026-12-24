@@ -15,7 +15,7 @@
 | `short_name` | 通用简称、口语俗称或英文缩写 | 华西医院、湘雅二院、PUMCH、SYSUCC |
 | `historical` | 历史曾用名（可选 `valid_from` / `valid_to`） | 广慈医院、华西医科大学附属第一医院 |
 | `campus` | 同法人下的院区名称（必填 `campus` 标签） | 北京协和医院西单院区 (`campus: 西单院区`) |
-| `english` | 官方英文名（每家机构最多 1 条，与顶层 `english_name` 一致） | Peking Union Medical College Hospital |
+| `english` | 首选英文显示名（每家机构最多 1 条，与顶层 `english_name` 一致）。仅在证据明确支持时称为官方英文名，使用时同时核对等级与来源。 | Peking Union Medical College Hospital |
 | `english_variant` | 常见英文变体（如 ClinicalTrials.gov 写法） | West China Hospital, Sichuan University |
 
 ## 3. 证据等级 (`grade`)
@@ -36,6 +36,6 @@
 
 ## 5. 歧义与拒收原则
 
-- **严禁跨机构静默抢占**：如果一条别名规范化后同时命中多家机构，CI 会报错阻断，除非维护者核实为合法同名并显式登记在 `data/known_ambiguities.yaml`（如“协和医院”同时指向北京协和、武汉协和、福建协和）。查询时返回 `ambiguous` 与全部候选。
+- **严禁跨机构静默抢占**：如果一条别名规范化后同时命中多家机构，CI 会报错阻断，除非维护者核实为合法同名并显式登记在 `data/known_ambiguities.yaml`。已登记且仍无法消歧的多重精确匹配返回 `ambiguous` 和全部候选。v1.0.0 未收录裸名“协和医院”为精确别名，该例返回 `suggested`，不填标准 ID。
 - **严禁别名撞车他院正式名称**：任何机构的别名不得与另一家机构的备案正式名称（`name`）相同，CI 强制报错。
 - **拒收项**：单独的学院/研究所/科室/实验室名（除非与医院一体化官方挂牌并经审核）、互联网医院后缀单独拆出、过于宽泛无指向性的称谓（如单独的“一院”“省医”“肿瘤医院”）。

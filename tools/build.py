@@ -21,9 +21,11 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT))
 
 from cn_hospital_aliases import __version__  # noqa: E402
 from cn_hospital_aliases.normalize import normalize  # noqa: E402
+from tools.sync_cfdi import validate_snapshot  # noqa: E402
 
 
 def write_gzip_json(path: Path, payload: dict) -> None:
@@ -43,19 +45,51 @@ def load_institutions(data_dir: Path) -> list[dict]:
     return records
 
 
+def _package_filing(filing: dict, record: dict, snapshot: dict[str, dict], snapshot_date: str) -> dict:
+    """Expose missing drug filings without rewriting their last verified evidence."""
+    item = {**filing, "last_observed_status": filing["status"]}
+    if filing["type"] != "drug":
+        return item
+    cid = filing["cfdi_company_id"]
+    row = snapshot.get(cid)
+    if row is None:
+        if filing["last_seen"] > snapshot_date:
+            raise ValueError(f"CFDI snapshot predates the last observation for missing drug filing {cid}")
+        if filing["status"] == "filed":
+            item["status"] = "missing_pending_review"
+    elif (record["name"], record["province"]) != (row["name"], row["province"]):
+        raise ValueError(f"CFDI name or province mismatch for drug filing {cid}. Review before packaging.")
+    elif (filing["status"], filing["number"], filing["last_seen"]) != (
+        row["filing_status"], row["filing_number"], row["accessed_at"]
+    ):
+        raise ValueError(f"CFDI snapshot does not match filing {cid}. Run cfdi_diff.py before packaging.")
+    return item
+
+
 def build_bundle(data_dir: Path, version: str = __version__) -> dict:
+    with (data_dir / "sources/cfdi/latest.csv").open(encoding="utf-8-sig", newline="") as fh:
+        rows = list(csv.DictReader(fh))
+    validate_snapshot(rows)
+    snapshot = {r["cfdi_company_id"]: r for r in rows}
+    snapshot_date = max(r["accessed_at"] for r in rows)
     records = load_institutions(data_dir)
+    drug_ids = Counter(
+        f["cfdi_company_id"] for rec in records for f in rec["filings"] if f["type"] == "drug"
+    )
+    for cid in snapshot:
+        if drug_ids[cid] != 1:
+            raise ValueError(f"Expected exactly one drug YAML filing for {cid}, found {drug_ids[cid]}")
     grade_counts: Counter[str] = Counter()
     kind_counts: Counter[str] = Counter()
-    snapshot_dates: set[str] = set()
+    missing_count = 0
     packaged_institutions = []
     total_approved_aliases = 0
 
     for rec in records:
-        filings = rec.get("filings", [])
-        for f in filings:
-            if f.get("last_seen"):
-                snapshot_dates.add(f["last_seen"])
+        filings = [_package_filing(f, rec, snapshot, snapshot_date) for f in rec["filings"]]
+        # The first exported filing supplies the institution summary and CSV identifiers.
+        filings.sort(key=lambda f: f["type"] != "drug")
+        missing_count += sum(f["status"] == "missing_pending_review" for f in filings)
 
         approved_aliases = []
         for al in rec.get("aliases", []):
@@ -108,10 +142,11 @@ def build_bundle(data_dir: Path, version: str = __version__) -> dict:
         "schema_version": "1.0",
         "version": version,
         "built_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "cfdi_snapshot_date": max(snapshot_dates) if snapshot_dates else "",
+        "cfdi_snapshot_date": snapshot_date,
         "stats": {
             "institutions": len(packaged_institutions),
             "approved_aliases": total_approved_aliases,
+            "missing_pending_review": missing_count,
             "grades": {"A": grade_counts["A"], "B": grade_counts["B"], "C": grade_counts["C"]},
             "kinds": dict(sorted(kind_counts.items())),
         },
@@ -139,6 +174,9 @@ def write_csv_exports(bundle: dict, release_dir: Path, version: str) -> None:
                 "ror",
                 "uscc",
                 "legacy_v04",
+                "filing_last_seen",
+                "filing_last_observed_status",
+                "cfdi_snapshot_date",
             ],
         )
         writer.writeheader()
@@ -158,6 +196,9 @@ def write_csv_exports(bundle: dict, release_dir: Path, version: str) -> None:
                 "ror": idents.get("ror", ""),
                 "uscc": idents.get("uscc", ""),
                 "legacy_v04": idents.get("legacy_v04", ""),
+                "filing_last_seen": filings[0]["last_seen"] if filings else "",
+                "filing_last_observed_status": filings[0]["last_observed_status"] if filings else "",
+                "cfdi_snapshot_date": bundle["cfdi_snapshot_date"],
             })
 
     with alias_csv.open("w", encoding="utf-8-sig", newline="") as fh:
@@ -233,7 +274,8 @@ def write_sqlite_export(bundle: dict, release_dir: Path, version: str) -> None:
                 cfdi_company_id TEXT NOT NULL,
                 first_seen TEXT NOT NULL,
                 last_seen TEXT NOT NULL,
-                source_url TEXT NOT NULL
+                source_url TEXT NOT NULL,
+                last_observed_status TEXT NOT NULL
             );
             CREATE TABLE aliases (
                 institution_id TEXT NOT NULL REFERENCES institutions(id),
@@ -292,7 +334,7 @@ def write_sqlite_export(bundle: dict, release_dir: Path, version: str) -> None:
             )
             for f in inst.get("filings", []):
                 conn.execute(
-                    "INSERT INTO filings VALUES (?,?,?,?,?,?,?,?)",
+                    "INSERT INTO filings VALUES (?,?,?,?,?,?,?,?,?)",
                     (
                         inst["id"],
                         f["type"],
@@ -302,6 +344,7 @@ def write_sqlite_export(bundle: dict, release_dir: Path, version: str) -> None:
                         f["first_seen"],
                         f["last_seen"],
                         f.get("source_url", ""),
+                        f["last_observed_status"],
                     ),
                 )
             for al in inst.get("aliases", []):
