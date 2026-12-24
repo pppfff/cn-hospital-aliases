@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2023000016
   status: filed
-  cfdi_company_id: D19C4E19C0A803335262224A25945248
+  cfdi_company_id: EBE7FBF8C0A803333E4C1B0E68EB13AD
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=13&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-d19c4e19c0a803335262224a25945248

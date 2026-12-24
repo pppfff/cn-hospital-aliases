@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000866
   status: filed
-  cfdi_company_id: B5CD6543C0A803330D96755E77D8DAA5
+  cfdi_company_id: 65772033C0A803337495A176715E635E
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
 english_name: The First Affiliated Hospital of Soochow University
 identifiers:

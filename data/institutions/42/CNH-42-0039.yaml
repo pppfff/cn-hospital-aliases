@@ -9,7 +9,7 @@ filings:
   status: filed
   cfdi_company_id: 5BAB55C5C0A80333610579AD125F6AC3
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-5bab55c5c0a80333610579ad125f6ac3

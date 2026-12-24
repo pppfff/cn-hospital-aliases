@@ -9,8 +9,8 @@ filings:
   status: filed
   cfdi_company_id: 5AD1B2A0C0A80333080D1AAB88C441D8
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
-  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-5ad1b2a0c0a80333080d1aab88c441d8
 aliases:

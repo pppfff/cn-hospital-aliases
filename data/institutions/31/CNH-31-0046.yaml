@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000628
   status: filed
-  cfdi_company_id: FD54BFF1C0A803330407365647D0FCEA
+  cfdi_company_id: 52F40296C0A803335303A51797113D97
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
 english_name: Huadong Hospital Affiliated to Fudan University
 identifiers:

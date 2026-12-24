@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2019000017
   status: filed
-  cfdi_company_id: 214A1071C0A8033329DECD493FE7EC5E
+  cfdi_company_id: 7DE8B1F2C0A8033308A906B7A67DEBE4
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
 english_name: Tianjin Medical University General Hospital
 identifiers:

@@ -1,0 +1,13 @@
+id: CNH-46-0024
+name: 海南海控乐城医院（四川大学华西乐城医院）
+province: 海南省
+city: 琼海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000188
+  status: filed
+  cfdi_company_id: 55AB4E03C0A80333262F5BEA9DB7E33E
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

@@ -1,0 +1,13 @@
+id: CNH-61-0057
+name: 兵器工业总医院
+province: 陕西省
+city: 西安市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000206
+  status: filed
+  cfdi_company_id: 44DF1019C0A803336C7FBD8E7BFEB1E2
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

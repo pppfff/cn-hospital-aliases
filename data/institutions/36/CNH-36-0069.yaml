@@ -1,0 +1,13 @@
+id: CNH-36-0069
+name: 兴国县人民医院
+province: 江西省
+city: 赣州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000195
+  status: filed
+  cfdi_company_id: 7EA7A50EC0A803334D0596F8E405F876
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

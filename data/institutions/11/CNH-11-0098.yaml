@@ -1,0 +1,13 @@
+id: CNH-11-0098
+name: 北京市大兴区中西医结合医院
+province: 北京市
+city: 北京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000196
+  status: filed
+  cfdi_company_id: D1B87762C0A803332E6608F49C348CC8
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

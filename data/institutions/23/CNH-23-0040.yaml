@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2025000179
   status: filed
-  cfdi_company_id: 8D16574DC0A80333081E320220E93B12
+  cfdi_company_id: 7D4E2DA3C0A803330086CB43FA2098E3
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
-  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=18&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-8d16574dc0a80333081e320220e93b12

@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000314
   status: filed
-  cfdi_company_id: D9FC6752C0A8033353AB9A1CFB4D52FE
+  cfdi_company_id: 628A5E3FC0A80333590D20CC19AF4CE9
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
 english_name: Fujian Medical University Union Hospital
 identifiers:

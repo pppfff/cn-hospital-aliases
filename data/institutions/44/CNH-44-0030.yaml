@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000194
   status: filed
-  cfdi_company_id: 3BBE3CEEC0A803331320F715D583EF2C
+  cfdi_company_id: 237A4BF2C0A803337F2C5F87BDF70AE9
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 english_name: The First Affiliated Hospital of Guangzhou Medical University
 identifiers:

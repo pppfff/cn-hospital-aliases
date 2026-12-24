@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000334
   status: filed
-  cfdi_company_id: 5BC5271CC0A80333216D3EB98F39844F
+  cfdi_company_id: 2F41811DC0A803334390EBC15C1E48BF
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
 english_name: Hubei Cancer Hospital
 identifiers:

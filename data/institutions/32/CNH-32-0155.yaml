@@ -9,7 +9,7 @@ filings:
   status: filed
   cfdi_company_id: ED4299ACC0A8033334C60AC1439148D5
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-ed4299acc0a8033334c60ac1439148d5

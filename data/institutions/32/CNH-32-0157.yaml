@@ -1,0 +1,13 @@
+id: CNH-32-0157
+name: 张家港澳洋医院
+province: 江苏省
+city: 张家港市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000185
+  status: filed
+  cfdi_company_id: A78D1108C0A8033300CA00070B4C45E1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

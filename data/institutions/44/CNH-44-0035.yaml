@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000213
   status: filed
-  cfdi_company_id: 5AADE771C0A803334595B5C3428D53C9
+  cfdi_company_id: 78C05DEBC0A803332454D149E3A3610D
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 english_name: Sun Yat-sen University Cancer Center
 identifiers:

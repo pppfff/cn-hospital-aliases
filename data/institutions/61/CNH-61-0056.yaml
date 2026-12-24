@@ -1,0 +1,13 @@
+id: CNH-61-0056
+name: 杨凌示范区医院
+province: 陕西省
+city: ''
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000180
+  status: filed
+  cfdi_company_id: 77955895C0A8033318D0B20AE229F023
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

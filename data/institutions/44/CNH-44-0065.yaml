@@ -9,8 +9,8 @@ filings:
   status: filed
   cfdi_company_id: 92A1054FC0A80333278F78EACADEB58C
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
-  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=8&pageSize=100
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=7&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-92a1054fc0a80333278f78eacadeb58c
 aliases:

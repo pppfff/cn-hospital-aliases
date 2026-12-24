@@ -9,8 +9,8 @@ filings:
   status: filed
   cfdi_company_id: A47ED180C0A8033378B54C5FC15A2892
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
-  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=20&pageSize=100
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=19&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-a47ed180c0a8033378b54c5fc15a2892
 aliases:

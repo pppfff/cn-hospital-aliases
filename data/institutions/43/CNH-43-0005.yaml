@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000125
   status: filed
-  cfdi_company_id: 3BB0A3B4C0A803332A9F6FC83950B0B0
+  cfdi_company_id: 6B82DFC5C0A8033337C3AFEB10C8616C
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
 english_name: Xiangya Hospital Central South University
 identifiers:

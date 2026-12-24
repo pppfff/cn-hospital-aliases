@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000172
   status: filed
-  cfdi_company_id: 0EB581DEC0A80333092F49DD1BD60215
+  cfdi_company_id: 5A49C75DC0A803337092515969E462DF
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 english_name: Henan Cancer Hospital
 identifiers:

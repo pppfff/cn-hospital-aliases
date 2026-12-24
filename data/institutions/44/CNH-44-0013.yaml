@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000044
   status: filed
-  cfdi_company_id: 6142322CC0A80333778027A05E997A2F
+  cfdi_company_id: 5D7AEA52C0A803336F14657C06361296
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
 english_name: Guangdong Provincial People's Hospital
 identifiers:

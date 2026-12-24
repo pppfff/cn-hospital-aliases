@@ -9,8 +9,8 @@ filings:
   status: filed
   cfdi_company_id: B2779D0BC0A80333060A0020985B123B
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
-  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=12&pageSize=100
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=11&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-b2779d0bc0a80333060a0020985b123b
   ror: https://ror.org/03cst3c12

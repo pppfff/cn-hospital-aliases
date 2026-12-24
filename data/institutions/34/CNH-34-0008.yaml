@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000476
   status: filed
-  cfdi_company_id: 85EB4B82C0A803331DF18FB4918E3BF6
+  cfdi_company_id: C8AA2C73C0A803335DDE8BA028F79C3A
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
 english_name: Anhui Provincial Hospital
 identifiers:

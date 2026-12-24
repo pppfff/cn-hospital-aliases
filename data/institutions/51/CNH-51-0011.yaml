@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000142
   status: filed
-  cfdi_company_id: 1EE7CBACC0A803333781C82AE9B72A5D
+  cfdi_company_id: 3EEC300DC0A80333135D09DA685A9077
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 english_name: West China Hospital of Sichuan University
 identifiers:

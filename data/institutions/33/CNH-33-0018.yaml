@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000192
   status: filed
-  cfdi_company_id: 17BADD7FC0A8033348429F2C890AE1F6
+  cfdi_company_id: 5E73C18CC0A8033300F3A8CD7D00FA66
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 english_name: The Second Affiliated Hospital Zhejiang University School of Medicine
 identifiers:

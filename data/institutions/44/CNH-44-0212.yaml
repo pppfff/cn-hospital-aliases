@@ -1,0 +1,13 @@
+id: CNH-44-0212
+name: 广东省人民医院珠海医院（珠海市金湾中心医院）
+province: 广东省
+city: 珠海市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000181
+  status: filed
+  cfdi_company_id: A94F810AC0A80333455BA5AD6178A790
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

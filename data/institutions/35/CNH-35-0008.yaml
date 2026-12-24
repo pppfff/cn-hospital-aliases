@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000331
   status: filed
-  cfdi_company_id: A9E58D41C0A803334712A9FDD252FFD2
+  cfdi_company_id: 879FE0FEC0A803330947E15A55FB6CDF
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
 english_name: The First Affiliated Hospital of Fujian Medical University
 identifiers:
