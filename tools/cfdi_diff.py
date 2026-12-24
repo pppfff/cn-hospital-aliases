@@ -45,12 +45,102 @@ def _load_ledger(ledger_path: Path) -> tuple[list[dict], dict[str, int]]:
     return rows, max_seq
 
 
+_CHANGE_FIELDS = [
+    "id", "filing_number", "old_company_id", "new_company_id", "old_date", "new_date",
+    "basis", "old_url", "new_url",
+]
+
+
+def _corroboration(before: dict, after: dict) -> str:
+    """Require a second, exact identity signal beyond filing number and province."""
+    if before["name"] == after["name"]:
+        return "same_name"
+    old_addr = (before.get("address") or "").strip()
+    new_addr = (after.get("address") or "").strip()
+    if old_addr and old_addr == new_addr:
+        return "same_address"
+    old_addr = old_addr.removeprefix(before["province"])
+    if old_addr and old_addr == new_addr.removeprefix(after["province"]):
+        return "same_address_without_province_prefix"
+    suffix = "药物临床试验机构"
+    old_name = before["name"].removesuffix(suffix)
+    if old_name and old_name == after["name"].removesuffix(suffix):
+        return "same_name_without_drug_filing_suffix"
+    raise ValueError(f"Uncorroborated change to filing {before['filing_number']}. Manual review required.")
+
+
+def _reconcile_ids(
+    existing: dict, current: dict, previous_path: Path | None, history_path: Path, ledger: list[dict],
+) -> list[dict]:
+    # CNH IDs and the initial assignment ledger are immutable. A CFDI companyId
+    # can change when a filing is revised. Never infer a remap from a name alone.
+    prior = {}
+    if previous_path:
+        with previous_path.open(encoding="utf-8-sig", newline="") as fh:
+            rows = list(csv.DictReader(fh))
+        validate_snapshot(rows)
+        prior = {r["cfdi_company_id"]: r for r in rows}
+    by_number = {}
+    owners = {r["cfdi_company_id"]: r["id"] for r in ledger if r["cfdi_company_id"]}
+    if history_path.exists():
+        with history_path.open(encoding="utf-8-sig", newline="") as fh:
+            table = csv.DictReader(fh)
+            if table.fieldnames != _CHANGE_FIELDS:
+                raise ValueError("Invalid CFDI identity history header")
+            for row in table:
+                for key in ("old_company_id", "new_company_id"):
+                    if owners.setdefault(row[key], row["id"]) != row["id"]:
+                        raise ValueError("Conflicting ownership in CFDI identity history")
+    for cid, (_, rec) in existing.items():
+        drug = next(f for f in rec["filings"] if f["type"] == "drug" and f["cfdi_company_id"] == cid)
+        if drug["number"] in by_number:
+            raise ValueError(f"Duplicate previous filing number {drug['number']}")
+        by_number[drug["number"]] = cid
+        if owners.setdefault(cid, rec["id"]) != rec["id"]:
+            raise ValueError("CFDI identifier belongs to a different CNH institution")
+
+    changes = []
+    for cid, snap in current.items():
+        before_id = by_number.get(snap["filing_number"])
+        if before_id == cid:
+            continue
+        if not before_id:
+            if cid not in existing and cid in owners:
+                raise ValueError(f"Previously assigned CFDI ID {cid} requires review")
+            continue
+        if before_id in current or cid in existing or cid in owners:
+            raise ValueError(f"Conflicting CFDI identifiers for {snap['filing_number']}")
+        path, rec = existing[before_id]
+        drug = next(f for f in rec["filings"] if f["type"] == "drug" and f["cfdi_company_id"] == before_id)
+        old = prior.get(before_id)
+        if not old:
+            raise ValueError(f"Company ID changed for {drug['number']}. Supply --previous-snapshot for review.")
+        if (
+            old["filing_number"] != drug["number"] or old["province"] != rec["province"]
+            or old["name"] != rec["name"] or old["accessed_at"] != drug["last_seen"]
+            or old["filing_status"] != drug["status"] or snap["province"] != rec["province"]
+            or snap["accessed_at"] < drug["last_seen"] or cid in prior
+        ):
+            raise ValueError(f"Inconsistent identity evidence for {drug['number']}")
+        changes.append({
+            "id": rec["id"], "filing_number": drug["number"],
+            "old_company_id": before_id, "new_company_id": cid,
+            "old_date": old["accessed_at"], "new_date": snap["accessed_at"],
+            "basis": _corroboration(old, snap), "old_url": old["source_url"], "new_url": snap["source_url"],
+        })
+        del existing[before_id]
+        drug["cfdi_company_id"] = cid
+        existing[cid] = (path, rec)
+    return changes
+
+
 def apply_cfdi_snapshot(
     *,
     snapshot_csv: Path,
     data_dir: Path,
     dry_run: bool = False,
     previous_snapshot_ids: set[str] | None = None,
+    previous_snapshot: Path | None = None,
 ) -> dict:
     with snapshot_csv.open(encoding="utf-8-sig", newline="") as fh:
         snap_rows = list(csv.DictReader(fh))
@@ -78,7 +168,11 @@ def apply_cfdi_snapshot(
                     raise ValueError(f"CFDI province change for {cid} requires manual review")
                 existing_by_cid[cid] = (path, rec)
 
+    history_path = data_dir / "sources/cfdi/id_changes.csv"
+    remaps = _reconcile_ids(existing_by_cid, snap_by_cid, previous_snapshot, history_path, ledger_rows)
+    remapped = {row["new_company_id"] for row in remaps}
     diff = {
+        "remapped": remaps,
         "added": [],
         "renamed": [],
         "status_changed": [],
@@ -132,11 +226,11 @@ def apply_cfdi_snapshot(
             continue
 
         path, rec = existing_by_cid[cid]
-        changed = False
+        changed = cid in remapped
         drug_filing = next(f for f in rec["filings"] if f["type"] == "drug" and f["cfdi_company_id"] == cid)
 
         if (
-            previous_snapshot_ids is not None and cid not in previous_snapshot_ids
+            previous_snapshot_ids is not None and cid not in previous_snapshot_ids and cid not in remapped
             and drug_filing["status"] == snap["filing_status"] == "filed"
         ):
             diff["reappeared"].append({"id": rec["id"], "name": snap["name"]})
@@ -147,6 +241,9 @@ def apply_cfdi_snapshot(
             old_url = drug_filing.get("source_url")
             old_seen = drug_filing["last_seen"]
             aliases = rec.setdefault("aliases", [])
+            for alias in aliases:
+                if alias.get("status", "approved") == "approved" and normalize(alias["name"]) == normalize(snap["name"]):
+                    alias.update(status="proposed", reason="Now represented by the current CFDI name")
             existing_norms = {normalize(a["name"]) for a in aliases if a.get("status", "approved") == "approved"}
             if normalize(old_name) not in existing_norms and normalize(old_name) != normalize(snap["name"]):
                 if not old_url:
@@ -214,6 +311,14 @@ def apply_cfdi_snapshot(
             writer.writeheader()
             writer.writerows(ledger_rows)
 
+    if remaps and not dry_run:
+        history_path.parent.mkdir(parents=True, exist_ok=True)
+        with history_path.open("a", encoding="utf-8", newline="") as fh:
+            writer = csv.DictWriter(fh, fieldnames=_CHANGE_FIELDS)
+            if fh.tell() == 0:
+                writer.writeheader()
+            writer.writerows(remaps)
+
     return diff
 
 
@@ -224,6 +329,8 @@ def format_markdown(diff: dict, date_str: str) -> str:
     lines.append(f"- 备案状态变更：**{len(diff['status_changed'])}**")
     lines.append(f"- 备案号变更：**{len(diff['filing_number_changed'])}**")
     lines.append("")
+    if diff["remapped"]:
+        lines.append(f"CFDI 系统编号更新 **{len(diff['remapped'])}** 条，保留原 CNH ID。详见 data/sources/cfdi/id_changes.csv。")
     if diff["missing_pending_review"]:
         lines.append(f"### 快照缺失，待核实（保留原备案状态，共 {len(diff['missing_pending_review'])} 条）")
         for item in diff["missing_pending_review"]:
@@ -290,6 +397,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshot", type=Path, default=ROOT / "data/sources/cfdi/latest.csv")
     parser.add_argument("--data-dir", type=Path, default=ROOT / "data")
+    parser.add_argument("--previous-snapshot", type=Path, help="Verified previous CSV for company ID reconciliation")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--summary-out", type=Path, default=None)
     parser.add_argument("--open-pr", action="store_true")
@@ -314,7 +422,7 @@ def main() -> int:
 
     diff = apply_cfdi_snapshot(
         snapshot_csv=args.snapshot, data_dir=args.data_dir, dry_run=args.dry_run,
-        previous_snapshot_ids=previous_ids,
+        previous_snapshot_ids=previous_ids, previous_snapshot=args.previous_snapshot,
     )
     md = format_markdown(diff, date_str)
     print(md)
@@ -323,7 +431,7 @@ def main() -> int:
 
     has_substantive = bool(
         diff["added"] or diff["renamed"] or diff["status_changed"] or diff["filing_number_changed"]
-        or diff["missing_pending_review"] or diff["reappeared"]
+        or diff["missing_pending_review"] or diff["reappeared"] or diff["remapped"]
     )
     if args.open_pr and has_substantive and not args.dry_run:
         token = os.environ.get("GITHUB_TOKEN", "")

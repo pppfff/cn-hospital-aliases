@@ -36,6 +36,7 @@ def validate_snapshot(rows: list[dict]) -> None:
     if not rows:
         raise ValueError("Empty CFDI snapshot")
     seen: set[str] = set()
+    numbers: set[str] = set()
     for i, row in enumerate(rows, start=2):
         for field in ("cfdi_company_id", "name", "province", "filing_number", "filing_status", "source_url", "accessed_at"):
             if not isinstance(row.get(field), str) or not row[field].strip():
@@ -44,6 +45,10 @@ def validate_snapshot(rows: list[dict]) -> None:
         if cid != cid.strip() or cid in seen:
             raise ValueError(f"CFDI row {i}: invalid or duplicate cfdi_company_id {cid!r}")
         seen.add(cid)
+        number = row["filing_number"]
+        if number.strip() != number or number in numbers:
+            raise ValueError(f"CFDI row {i}: invalid or duplicate filing_number {number!r}")
+        numbers.add(number)
         if not province_code(row["province"]) or row["filing_status"] not in STATUS_MAP.values():
             raise ValueError(f"CFDI row {i}: unknown province or filing status")
         if not row["source_url"].startswith(("https://", "http://")):
