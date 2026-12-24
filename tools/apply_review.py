@@ -13,7 +13,7 @@ import argparse
 import csv
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 import yaml
@@ -30,9 +30,13 @@ _HAS_CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 _GRADE_RANK = {"A": 0, "B": 1, "C": 2}
 
 
-def _read_rows(path: Path) -> list[dict[str, str]]:
+def _read_rows(path: Path, sheet: str | None = None) -> list[dict[str, str]]:
     if path.suffix.lower() == ".xlsx":
-        raw = read_xlsx(path)
+        # Follow the generated review template, never silently pick the instructions tab.
+        batch = re.fullmatch(r"proposed-batch(\d+)", path.stem)
+        if sheet is None and batch:
+            sheet = f"待审候选_批次{batch[1]}"
+        raw = read_xlsx(path, sheet=sheet)
         if not raw:
             return []
         headers = [h.strip() for h in raw[0]]
@@ -58,8 +62,9 @@ def apply_review_file(
     data_dir: Path,
     reviewer: str,
     dry_run: bool = False,
+    sheet: str | None = None,
 ) -> dict[str, int]:
-    rows = _read_rows(review_path)
+    rows = _read_rows(review_path, sheet)
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     counts = {"approved": 0, "rejected": 0, "skipped": 0, "rewritten": 0}
 
@@ -75,6 +80,7 @@ def apply_review_file(
             continue
         grouped.setdefault(inst_id, []).append(row)
 
+    pending: dict[Path, str] = {}
     for inst_id, items in sorted(grouped.items()):
         pcode = inst_id.split("-")[1]
         yaml_path = data_dir / "institutions" / pcode / f"{inst_id}.yaml"
@@ -92,7 +98,7 @@ def apply_review_file(
             grade = row.get("suggested_grade", "C").strip().upper() or "C"
             campus = row.get("campus", "").strip()
             ev_url = row.get("evidence_url", "").strip() or row.get("source_url", "").strip()
-            accessed = row.get("accessed", "").strip() or today
+            accessed = row.get("accessed", "").strip()
             note = row.get("note", "").strip()
 
             if dec_up in {"N", "NO", "REJECT", "REJECTED"}:
@@ -126,14 +132,17 @@ def apply_review_file(
             if kind == "english" and _has_approved_english(aliases):
                 kind = "english_variant"
 
-            # Fall back to C if A/B lacks URL
-            if grade in {"A", "B"} and not (ev_url.startswith("http://") or ev_url.startswith("https://")):
-                grade = "C"
+            # Review time is not the date a source was checked. Require explicit evidence.
+            if grade in {"A", "B"} or ev_url:
+                if not ev_url.startswith(("https://", "http://")):
+                    raise ValueError(f"{inst_id} {alias_name}: valid evidence URL required")
+                if not accessed or date.fromisoformat(accessed).isoformat() != accessed:
+                    raise ValueError(f"{inst_id} {alias_name}: accessed date required (YYYY-MM-DD)")
 
             entry = {"name": alias_name, "kind": kind, "grade": grade}
             if kind == "campus":
                 entry["campus"] = campus or alias_name
-            if ev_url.startswith("http://") or ev_url.startswith("https://"):
+            if ev_url:
                 entry["evidence"] = [{"url": ev_url, "accessed": accessed}]
             if grade == "C":
                 entry["reviewed_by"] = reviewer
@@ -155,7 +164,10 @@ def apply_review_file(
             )
             if primary_en:
                 rec["english_name"] = primary_en
-            yaml_path.write_text(dump_yaml(rec), encoding="utf-8")
+            pending[yaml_path] = dump_yaml(rec)
+
+    for path, text in pending.items():
+        path.write_text(text, encoding="utf-8")
 
     return counts
 
@@ -194,6 +206,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("review_file", type=Path)
     parser.add_argument("--reviewer", default="pppfff")
+    parser.add_argument("--sheet", help="Name of the review worksheet for multi-sheet XLSX")
     parser.add_argument("--data-dir", type=Path, default=ROOT / "data")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
@@ -202,6 +215,7 @@ def main() -> int:
         review_path=args.review_file,
         data_dir=args.data_dir,
         reviewer=args.reviewer,
+        sheet=args.sheet,
         dry_run=args.dry_run,
     )
     print(f"Review applied: {counts}")

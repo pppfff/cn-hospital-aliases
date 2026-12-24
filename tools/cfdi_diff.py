@@ -3,7 +3,7 @@
 Handles:
 - New institutions: allocates next sequential `CNH-<prov>-<seq>` in `data/id_ledger.csv`
 - Renamed institutions: updates literal `name`, records previous name as grade-A `historical` alias
-- Cancelled / missing filings: marks filing `cancelled` and updates institution `status` (never deletes)
+- Explicit cancellations update status. Missing records retain their last observation for review.
 - Optional `--open-pr`: creates branch, commits, pushes, and opens a GitHub PR via REST API.
 """
 
@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import io
 import json
 import os
 import subprocess
@@ -28,6 +29,7 @@ sys.path.insert(0, str(ROOT))
 
 from cn_hospital_aliases.normalize import normalize, province_code  # noqa: E402
 from tools.migrate_v04 import dump_yaml, extract_city  # noqa: E402
+from tools.sync_cfdi import validate_snapshot  # noqa: E402
 
 
 def _load_ledger(ledger_path: Path) -> tuple[list[dict], dict[str, int]]:
@@ -48,9 +50,11 @@ def apply_cfdi_snapshot(
     snapshot_csv: Path,
     data_dir: Path,
     dry_run: bool = False,
+    previous_snapshot_ids: set[str] | None = None,
 ) -> dict:
-    with snapshot_csv.open(encoding="utf-8") as fh:
+    with snapshot_csv.open(encoding="utf-8-sig", newline="") as fh:
         snap_rows = list(csv.DictReader(fh))
+    validate_snapshot(snap_rows)
     snap_by_cid = {r["cfdi_company_id"]: r for r in snap_rows}
 
     inst_dir = data_dir / "institutions"
@@ -62,24 +66,30 @@ def apply_cfdi_snapshot(
         rec = yaml.safe_load(path.read_text(encoding="utf-8"))
         for f in rec.get("filings", []):
             if f.get("type") == "drug" and f.get("cfdi_company_id"):
-                existing_by_cid[f["cfdi_company_id"]] = (path, rec)
+                cid = f["cfdi_company_id"]
+                if cid in existing_by_cid:
+                    raise ValueError(f"Duplicate existing drug filing ID {cid}")
+                if cid in snap_by_cid and snap_by_cid[cid]["accessed_at"] < f["last_seen"]:
+                    raise ValueError(f"Out-of-order CFDI observation for {cid}")
+                existing_by_cid[cid] = (path, rec)
 
     diff = {
         "added": [],
         "renamed": [],
         "status_changed": [],
+        "missing_pending_review": [],
+        "reappeared": [],
         "filing_number_changed": [],
         "unchanged": 0,
     }
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
+    # Stage all record edits so a late validation failure cannot partially update the dataset.
+    pending: dict[Path, str] = {}
     # 1. Process institutions present in snapshot
     for cid, snap in snap_by_cid.items():
-        snap_date = snap.get("accessed_at") or today
+        snap_date = snap["accessed_at"]
         if cid not in existing_by_cid:
             pcode = province_code(snap["province"])
-            if not pcode:
-                raise ValueError(f"Unknown province {snap['province']!r} for {cid}")
             max_seq[pcode] += 1
             new_id = f"CNH-{pcode}-{max_seq[pcode]:04d}"
             city = extract_city(snap["province"], snap.get("address", ""), snap["name"], "")
@@ -97,15 +107,16 @@ def apply_cfdi_snapshot(
                         "cfdi_company_id": cid,
                         "first_seen": snap_date,
                         "last_seen": snap_date,
-                        "source_url": snap.get("source_url", ""),
+                        "source_url": snap["source_url"],
                     }
                 ],
             }
             diff["added"].append({"id": new_id, "name": snap["name"], "province": snap["province"], "filing_number": snap["filing_number"]})
             if not dry_run:
                 out_path = inst_dir / pcode / f"{new_id}.yaml"
-                out_path.parent.mkdir(parents=True, exist_ok=True)
-                out_path.write_text(dump_yaml(rec), encoding="utf-8")
+                if out_path.exists():
+                    raise ValueError(f"Ledger collision for {new_id}")
+                pending[out_path] = dump_yaml(rec)
                 ledger_rows.append({
                     "id": new_id,
                     "cfdi_company_id": cid,
@@ -119,14 +130,22 @@ def apply_cfdi_snapshot(
         changed = False
         drug_filing = next(f for f in rec["filings"] if f["type"] == "drug" and f["cfdi_company_id"] == cid)
 
+        if (
+            previous_snapshot_ids is not None and cid not in previous_snapshot_ids
+            and drug_filing["status"] == snap["filing_status"] == "filed"
+        ):
+            diff["reappeared"].append({"id": rec["id"], "name": snap["name"]})
+
         # Rename handling: preserve old literal name as grade-A historical alias
         if rec["name"] != snap["name"]:
             old_name = rec["name"]
-            old_url = drug_filing.get("source_url") or snap.get("source_url", "")
-            old_seen = drug_filing.get("last_seen", snap_date)
+            old_url = drug_filing.get("source_url")
+            old_seen = drug_filing["last_seen"]
             aliases = rec.setdefault("aliases", [])
             existing_norms = {normalize(a["name"]) for a in aliases if a.get("status", "approved") == "approved"}
             if normalize(old_name) not in existing_norms and normalize(old_name) != normalize(snap["name"]):
+                if not old_url:
+                    raise ValueError(f"Missing prior source for historical name of {cid}")
                 aliases.append({
                     "name": old_name,
                     "kind": "historical",
@@ -159,33 +178,30 @@ def apply_cfdi_snapshot(
             rec["status"] = "active" if any(f["status"] == "filed" for f in rec["filings"]) else "inactive"
             changed = True
 
-        if drug_filing.get("last_seen") != snap_date:
+        if drug_filing["last_seen"] != snap_date or drug_filing.get("source_url") != snap["source_url"]:
             drug_filing["last_seen"] = snap_date
-            if snap.get("source_url"):
-                drug_filing["source_url"] = snap["source_url"]
+            drug_filing["source_url"] = snap["source_url"]
             changed = True
 
         if changed and not dry_run:
-            path.write_text(dump_yaml(rec), encoding="utf-8")
+            pending[path] = dump_yaml(rec)
         if not changed:
             diff["unchanged"] += 1
 
-    # 2. Institutions absent from new snapshot -> mark drug filing cancelled
-    for cid, (path, rec) in existing_by_cid.items():
+    # Absence alone cannot establish cancellation. Preserve the last verified state.
+    for cid, (_, rec) in existing_by_cid.items():
         if cid in snap_by_cid:
             continue
-        drug_filing = next(f for f in rec["filings"] if f["type"] == "drug" and f["cfdi_company_id"] == cid)
-        if drug_filing["status"] != "cancelled":
-            diff["status_changed"].append({
-                "id": rec["id"],
-                "name": rec["name"],
-                "old_status": drug_filing["status"],
-                "new_status": "cancelled (removed from public list)",
+        filing = next(f for f in rec["filings"] if f["type"] == "drug" and f["cfdi_company_id"] == cid)
+        if filing["status"] != "cancelled":
+            diff["missing_pending_review"].append({
+                "id": rec["id"], "name": rec["name"], "cfdi_company_id": cid,
+                "last_seen": filing["last_seen"], "last_status": filing["status"],
             })
-            drug_filing["status"] = "cancelled"
-            rec["status"] = "active" if any(f["status"] == "filed" for f in rec["filings"]) else "inactive"
-            if not dry_run:
-                path.write_text(dump_yaml(rec), encoding="utf-8")
+
+    for path, text in pending.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
 
     if not dry_run and diff["added"]:
         with ledger_path.open("w", encoding="utf-8", newline="") as fh:
@@ -203,6 +219,16 @@ def format_markdown(diff: dict, date_str: str) -> str:
     lines.append(f"- 备案状态变更：**{len(diff['status_changed'])}**")
     lines.append(f"- 备案号变更：**{len(diff['filing_number_changed'])}**")
     lines.append("")
+    if diff["missing_pending_review"]:
+        lines.append(f"### 快照缺失，待核实（保留原备案状态，共 {len(diff['missing_pending_review'])} 条）")
+        for item in diff["missing_pending_review"]:
+            lines.append(f"- `{item['id']}` {item['name']}（上次观察 {item['last_seen']}，{item['last_status']}）")
+        lines.append("")
+    if diff["reappeared"]:
+        lines.append("### 上期缺失，本期重新出现")
+        for item in diff["reappeared"]:
+            lines.append(f"- `{item['id']}` {item['name']}")
+        lines.append("")
     if diff["added"]:
         lines.append("### 新增机构")
         for item in diff["added"][:50]:
@@ -266,7 +292,25 @@ def main() -> int:
     args = parser.parse_args()
 
     date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    diff = apply_cfdi_snapshot(snapshot_csv=args.snapshot, data_dir=args.data_dir, dry_run=args.dry_run)
+    previous_ids = None
+    if (
+        args.open_pr and not args.dry_run
+        and args.data_dir.resolve() == ROOT / "data"
+        and args.snapshot.resolve() == ROOT / "data/sources/cfdi/latest.csv"
+    ):
+        # The collector has already replaced latest.csv. Only HEAD tells us whether a
+        # formerly filed record was missing in the previous committed snapshot.
+        previous = subprocess.check_output(
+            ["git", "show", "HEAD:data/sources/cfdi/latest.csv"], cwd=ROOT, encoding="utf-8-sig"
+        )
+        rows = list(csv.DictReader(io.StringIO(previous)))
+        validate_snapshot(rows)
+        previous_ids = {row["cfdi_company_id"] for row in rows}
+
+    diff = apply_cfdi_snapshot(
+        snapshot_csv=args.snapshot, data_dir=args.data_dir, dry_run=args.dry_run,
+        previous_snapshot_ids=previous_ids,
+    )
     md = format_markdown(diff, date_str)
     print(md)
     if args.summary_out:
@@ -274,6 +318,7 @@ def main() -> int:
 
     has_substantive = bool(
         diff["added"] or diff["renamed"] or diff["status_changed"] or diff["filing_number_changed"]
+        or diff["missing_pending_review"] or diff["reappeared"]
     )
     if args.open_pr and has_substantive and not args.dry_run:
         token = os.environ.get("GITHUB_TOKEN", "")

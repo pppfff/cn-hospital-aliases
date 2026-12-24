@@ -6,7 +6,7 @@
 <article class="card">
   <div class="card-head">
     <span class="badge {% if inst.filing_status == 'filed' %}badge-filed{% else %}badge-warn{% endif %}">
-      {% if inst.filing_status == 'filed' %}已备案 filed{% else %}已取消备案 cancelled{% endif %}
+      {{ filing_zh.get(inst.filing_status, '备案状态待核实') }}
     </span>
     <span class="muted">机构状态：{{ inst.status }}</span>
   </div>
@@ -51,7 +51,7 @@
         <tr>
           <td>{{ '药物' if f.type == 'drug' else '器械' }} (<code>{{ f.type }}</code>)</td>
           <td><code>{{ f.number }}</code></td>
-          <td>{{ f.status }}</td>
+          <td>{{ filing_zh.get(f.status, '备案状态待核实') }}</td>
           <td>{{ f.first_seen }}</td>
           <td>{{ f.last_seen }}</td>
           <td>{% if f.source_url %}<a href="{{ f.source_url }}" target="_blank" rel="noopener">CFDI 公开列表</a>{% else %}-{% endif %}</td>

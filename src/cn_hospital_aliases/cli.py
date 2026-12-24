@@ -59,6 +59,7 @@ def _cmd_batch(args: argparse.Namespace) -> int:
         reg,
         args.input,
         args.output,
+        sheet=args.sheet,
         column=args.column,
         province_column=args.province_column,
         city_column=args.city_column,
@@ -137,6 +138,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_batch = sub.add_parser("batch", help="批量处理 Excel/CSV 中心列表")
     p_batch.add_argument("input", type=Path, help="输入文件 (.xlsx/.csv)")
     p_batch.add_argument("output", type=Path, help="输出文件 (.xlsx/.csv)")
+    p_batch.add_argument("--sheet", help="工作表原名（多表 Excel 必填）")
     p_batch.add_argument("--column", default=None, help="医院名称列名")
     p_batch.add_argument("--province-column", default=None, help="省份列名")
     p_batch.add_argument("--city-column", default=None, help="城市列名")
@@ -158,7 +160,10 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
-    return args.func(args)
+    try:
+        return args.func(args)
+    except (ValueError, OSError) as exc:
+        parser.error(str(exc))
 
 
 if __name__ == "__main__":

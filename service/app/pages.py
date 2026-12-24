@@ -39,6 +39,12 @@ RELATION_ZH = {
     "formerly_part_of": "历史隶属",
 }
 
+FILING_ZH = {
+    "filed": "已备案 filed",
+    "cancelled": "已取消备案 cancelled",
+    "missing_pending_review": "本期快照未见，待核实",
+}
+
 PROVINCES_LIST = list(PROVINCE_BY_CODE.values())
 
 
@@ -49,6 +55,7 @@ def _base_ctx(request: Request, **extra) -> dict:
         "info": reg.info(),
         "kind_zh": KIND_ZH,
         "relation_zh": RELATION_ZH,
+        "filing_zh": FILING_ZH,
         "provinces": PROVINCES_LIST,
         **extra,
     }
@@ -116,6 +123,7 @@ async def batch_upload(
     city_column: str = Form(default=""),
     output_format: str = Form(default="xlsx"),
     mode: str = Form(default="download"),
+    sheet: str = Form(default="", max_length=31),
 ):
     if not _web_batch_limiter.allow(client_ip(request)):
         raise HTTPException(status_code=429, detail="批量上传限流：每小时最多 10 次。")
@@ -129,7 +137,7 @@ async def batch_upload(
             status_code=400,
         )
 
-    # Read strictly in memory with hard 2 MB cap
+    # Bound the application read. Multipart parsing may already have spooled the upload.
     raw = await file.read(MAX_WEB_UPLOAD_BYTES + 1)
     if len(raw) > MAX_WEB_UPLOAD_BYTES:
         return request.app.state.templates.TemplateResponse(
@@ -141,12 +149,20 @@ async def batch_upload(
 
     reg = request.app.state.registry
     fmt = "csv" if output_format.lower() == "csv" else "xlsx"
+    form_values = {
+        "sheet": sheet,
+        "column": column,
+        "province_column": province_column,
+        "city_column": city_column,
+        "output_format": fmt,
+    }
     try:
         out_bytes, summary, out_headers, out_rows = resolve_bytes(
             reg,
             raw,
             filename,
             output_format=fmt,
+            sheet=sheet or None,
             column=column.strip() or None,
             province_column=province_column.strip() or None,
             city_column=city_column.strip() or None,
@@ -156,7 +172,7 @@ async def batch_upload(
         return request.app.state.templates.TemplateResponse(
             request,
             "batch.html",
-            _base_ctx(request, nav="batch", error=str(exc)),
+            _base_ctx(request, nav="batch", error=str(exc), **form_values),
             status_code=400,
         )
 
@@ -170,6 +186,7 @@ async def batch_upload(
                 summary=summary,
                 preview={"headers": out_headers, "rows": out_rows[:50], "truncated": len(out_rows) > 50},
                 error=None,
+                **form_values,
             ),
         )
 
