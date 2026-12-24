@@ -1,0 +1,13 @@
+id: CNH-43-0104
+name: 长沙市望城区人民医院
+province: 湖南省
+city: 长沙市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000204
+  status: filed
+  cfdi_company_id: CA9A68A9C0A803330DCC6E37992074EB
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

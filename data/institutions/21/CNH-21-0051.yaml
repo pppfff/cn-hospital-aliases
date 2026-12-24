@@ -1,5 +1,5 @@
 id: CNH-21-0051
-name: 大连市皮肤病医院
+name: 大连市皮肤病医院(大连市中西医结合皮肤病医院）
 province: 辽宁省
 city: 大连市
 status: active
@@ -7,10 +7,19 @@ filings:
 - type: drug
   number: 药临床机构备字2023000178
   status: filed
-  cfdi_company_id: 0DD597E5C0A803331A246EA40E5A4354
+  cfdi_company_id: D64D6D68C0A8033325155974FA6481E1
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-0dd597e5c0a803331a246ea40e5a4354
   ror: https://ror.org/01ta56j94
+aliases:
+- name: 大连市皮肤病医院
+  kind: historical
+  grade: A
+  valid_to: '2026-12-24'
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=14&pageSize=100
+    accessed: '2026-09-05'
+    note: Previous CFDI literal filing name

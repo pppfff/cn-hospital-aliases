@@ -1,0 +1,13 @@
+id: CNH-35-0044
+name: 福建中医药大学附属第二人民医院
+province: 福建省
+city: 福州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000198
+  status: filed
+  cfdi_company_id: 988EB5FEFD822800E050A8C03202DE0F
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

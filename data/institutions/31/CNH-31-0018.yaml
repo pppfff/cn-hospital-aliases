@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000197
   status: filed
-  cfdi_company_id: 3B82DF51C0A80333106DD738C8BD4964
+  cfdi_company_id: 8C69AB96C0A803330B7C3162A373F4C9
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 english_name: Eye & ENT Hospital of Fudan University
 identifiers:

@@ -1,0 +1,13 @@
+id: CNH-15-0028
+name: 包钢集团第三职工医院(包头妇产医院；包头钢铁集团公司妇产医院；包头医学院附属包钢第三职工医院；)
+province: 内蒙古自治区
+city: 包头市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000190
+  status: filed
+  cfdi_company_id: 3F8FC106C0A80333758C302D884D0D75
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

@@ -9,7 +9,7 @@ filings:
   status: filed
   cfdi_company_id: 9C6D29EAC0A80333366CBC5275DADDA3
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-9c6d29eac0a80333366cbc5275dadda3

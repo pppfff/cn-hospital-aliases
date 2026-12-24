@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000824
   status: filed
-  cfdi_company_id: 382BA8B0C0A803335B4CE03A0DBA2371
+  cfdi_company_id: 5E055A14C0A8033374A9A5C39BFA0EBD
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
 english_name: Jiangsu Province Hospital
 identifiers:

@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000204
   status: filed
-  cfdi_company_id: 4AB33E0BC0A8033302630A51547A45F3
+  cfdi_company_id: 62D1A446C0A8033341FD179D449A3353
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 english_name: Harbin Medical University Cancer Hospital
 identifiers:

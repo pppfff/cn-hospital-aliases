@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2019000031
   status: filed
-  cfdi_company_id: 3CA9EE0FC0A803331E2817E89DD297D8
+  cfdi_company_id: 7264C080C0A803335BBC487DC60482E6
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
 english_name: Qilu Hospital of Shandong University
 identifiers:

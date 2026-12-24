@@ -1,0 +1,13 @@
+id: CNH-45-0058
+name: 广西柳钢医疗有限公司医院药物临床试验机构
+province: 广西壮族自治区
+city: 柳州市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000197
+  status: filed
+  cfdi_company_id: 78FB7B78C0A8033335E463FD25DBDA19
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

@@ -1,5 +1,5 @@
 id: CNH-44-0153
-name: 深圳市坪山区人民医院
+name: 南方医科大学深圳坪山医院（深圳市坪山区人民医院）
 province: 广东省
 city: 深圳市
 status: active
@@ -7,9 +7,18 @@ filings:
 - type: drug
   number: 药临床机构备字2024000130
   status: filed
-  cfdi_company_id: 329152FDC0A80333739A4563C8D0A3E8
+  cfdi_company_id: 4F734138C0A803331F9E91CC96DCFD9E
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-329152fdc0a80333739a4563c8d0a3e8
+aliases:
+- name: 深圳市坪山区人民医院
+  kind: historical
+  grade: A
+  valid_to: '2026-12-24'
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=16&pageSize=100
+    accessed: '2026-09-05'
+    note: Previous CFDI literal filing name

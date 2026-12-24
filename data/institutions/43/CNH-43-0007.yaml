@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000150
   status: filed
-  cfdi_company_id: 56DA0C76C0A8033378166121EF596120
+  cfdi_company_id: EE0713AAC0A803330C2D4997E8EAC65C
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 english_name: Hunan Cancer Hospital
 identifiers:

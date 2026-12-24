@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000332
   status: filed
-  cfdi_company_id: 31C61602C0A803336B55426E8E04A4DA
+  cfdi_company_id: 2EDA3147C0A80333673B68215A4E79D2
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
 english_name: Cancer Hospital, Chinese Academy of Medical Sciences
 identifiers:

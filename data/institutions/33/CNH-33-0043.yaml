@@ -1,5 +1,5 @@
 id: CNH-33-0043
-name: 衢州市人民医院（衢州中心医院）
+name: 衢州市人民医院
 province: 浙江省
 city: 衢州市
 status: active
@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000819
   status: filed
-  cfdi_company_id: 5F8823B7C0A8033308B116DA5C770EDC
+  cfdi_company_id: 343A2C23C0A803334ACFECF173573DE6
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-5f8823b7c0a8033308b116da5c770edc
@@ -26,3 +26,13 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
     accessed: '2026-09-05'
+  status: proposed
+  reason: Now represented by the current CFDI name
+- name: 衢州市人民医院（衢州中心医院）
+  kind: historical
+  grade: A
+  valid_to: '2026-12-24'
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+    note: Previous CFDI literal filing name

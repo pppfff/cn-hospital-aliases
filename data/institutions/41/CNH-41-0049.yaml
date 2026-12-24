@@ -1,5 +1,5 @@
 id: CNH-41-0049
-name: 安阳市人民医院（安阳市中心医院）
+name: 安阳市人民医院（安阳市中心医院、安阳市老年医院）
 province: 河南省
 city: 安阳市
 status: active
@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000870
   status: filed
-  cfdi_company_id: 5738159DC0A8033379E0B78359576D9F
+  cfdi_company_id: AEB954C9C0A803332A165AFC1CD5C88D
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-5738159dc0a8033379e0b78359576d9f
@@ -26,3 +26,11 @@ aliases:
   evidence:
   - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
     accessed: '2026-09-05'
+- name: 安阳市人民医院（安阳市中心医院）
+  kind: historical
+  grade: A
+  valid_to: '2026-12-24'
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=9&pageSize=100
+    accessed: '2026-09-05'
+    note: Previous CFDI literal filing name

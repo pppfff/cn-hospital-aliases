@@ -1,5 +1,5 @@
 id: CNH-13-0010
-name: 河北医科大学第四医院（河北省肿瘤医院）
+name: 河北省肿瘤医院（河北医科大学附属肿瘤医院、河北医科大学第四医院）
 province: 河北省
 city: 石家庄市
 status: active
@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000145
   status: filed
-  cfdi_company_id: 72402946C0A80333358E0B3C7B0E665C
+  cfdi_company_id: 10C2ECF2C0A8033333EB03B1B0D9C15A
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 identifiers:
   legacy_v04: cnha-cfdi-72402946c0a80333358e0b3c7b0e665c
@@ -51,4 +51,12 @@ aliases:
   evidence:
   - url: https://ror.org/01mdjbm03
     accessed: '2026-09-05'
+- name: 河北医科大学第四医院（河北省肿瘤医院）
+  kind: historical
+  grade: A
+  valid_to: '2026-12-24'
+  evidence:
+  - url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
+    accessed: '2026-09-05'
+    note: Previous CFDI literal filing name
 english_name: Fourth Hospital of Hebei Medical University

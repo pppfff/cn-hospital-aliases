@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000910
   status: filed
-  cfdi_company_id: 88D3B2B8C0A803331B12A6CC08D63A3F
+  cfdi_company_id: 6AD5A596C0A8033379F5C193264A1D8B
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=10&pageSize=100
 english_name: Peking University First Hospital
 identifiers:

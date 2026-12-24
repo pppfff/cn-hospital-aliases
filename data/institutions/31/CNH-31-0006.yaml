@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000053
   status: filed
-  cfdi_company_id: 4686B560C0A8033305D22575A3C0B576
+  cfdi_company_id: E3176F91C0A8033316E3B5CEE2D5FFA8
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
 english_name: Shanghai Public Health Clinical Center
 identifiers:

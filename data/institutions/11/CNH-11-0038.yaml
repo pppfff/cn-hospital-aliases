@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000347
   status: filed
-  cfdi_company_id: F4272EC5C0A80333460485425A122D1D
+  cfdi_company_id: 7708935DC0A803332C707BE3EB9D5408
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
 english_name: Peking Union Medical College Hospital
 identifiers:

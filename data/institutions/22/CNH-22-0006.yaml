@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000193
   status: filed
-  cfdi_company_id: 28C180C3C0A803337C9A4EAF72B893EA
+  cfdi_company_id: 790F4314C0A803332B030662832C035A
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 english_name: The First Hospital of Jilin University
 identifiers:

@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000298
   status: filed
-  cfdi_company_id: 18E1E4E6C0A8033309DD544AE217CED3
+  cfdi_company_id: 5EA4ACE6C0A8033318CBB9306A6F1AE2
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
 english_name: Jinshan Hospital of Fudan University
 identifiers:

@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000167
   status: filed
-  cfdi_company_id: F4F98652C0A803335F197E2DF8EC0B2E
+  cfdi_company_id: 3ADD4A12C0A803330EEC34466166258E
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=3&pageSize=100
 english_name: The First Affiliated Hospital of Xi'an Jiaotong University
 identifiers:

@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000084
   status: filed
-  cfdi_company_id: BAF67B59C0A8033336A1A7228617E8B5
+  cfdi_company_id: 40105459C0A803332F304710490135EC
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=2&pageSize=100
 english_name: Fudan University Shanghai Cancer Center
 identifiers:

@@ -1,0 +1,13 @@
+id: CNH-14-0060
+name: 曲沃县医疗集团(曲沃县医疗集团人民医院、曲沃县人民医院)
+province: 山西省
+city: 临汾市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000205
+  status: filed
+  cfdi_company_id: 157A8F39C0A8033304CCCEA1DD4D7502
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

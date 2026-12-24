@@ -1,0 +1,13 @@
+id: CNH-62-0022
+name: 天水四零七医院
+province: 甘肃省
+city: 天水市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000193
+  status: filed
+  cfdi_company_id: 09C8495CC0A803334F59C3072B812CC6
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

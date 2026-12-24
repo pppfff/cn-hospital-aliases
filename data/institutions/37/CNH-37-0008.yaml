@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000017
   status: filed
-  cfdi_company_id: 0D6CDCD5C0A803336F896AF4C3B2DE50
+  cfdi_company_id: F1778965C0A8033377CE240DD2ECE89C
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
 english_name: The Affiliated Hospital of QingDao University
 identifiers:

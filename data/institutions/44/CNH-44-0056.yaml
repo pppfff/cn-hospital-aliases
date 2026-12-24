@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000516
   status: filed
-  cfdi_company_id: CF7FAFE0C0A803337C221769696693DC
+  cfdi_company_id: 1AB50183C0A80333108EA8260760AB4F
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
 english_name: Sun Yat-sen Memorial Hospital, Sun Yat-sen University
 identifiers:

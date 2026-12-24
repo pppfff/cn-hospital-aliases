@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000348
   status: filed
-  cfdi_company_id: B409A9E9C0A803333B97A6234872ADF7
+  cfdi_company_id: CDFC4CB1C0A803334169FDF3E28D68DD
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
 english_name: The First Affiliated Hospital, Zhejiang University School of Medicine
 identifiers:

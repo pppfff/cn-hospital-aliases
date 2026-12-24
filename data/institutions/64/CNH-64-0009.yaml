@@ -1,0 +1,13 @@
+id: CNH-64-0009
+name: 宁夏回族自治区宁安医院（宁夏回族自治区精神卫生中心 宁夏回族自治区精神疾病预防康复培训中心）
+province: 宁夏回族自治区
+city: 银川市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000183
+  status: filed
+  cfdi_company_id: 78543BEAC0A8033304E5D74F6AAC5E4C
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

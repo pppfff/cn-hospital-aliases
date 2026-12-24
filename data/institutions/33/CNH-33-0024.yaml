@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000300
   status: filed
-  cfdi_company_id: 877DC8A7C0A803335E9CC239FA3A0B8D
+  cfdi_company_id: 3EC54E90C0A8033313D081F779C23FA7
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=4&pageSize=100
 english_name: Zhejiang Cancer Hospital
 identifiers:

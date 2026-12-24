@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2019000080
   status: filed
-  cfdi_company_id: 5A8DC1ECC0A803333CA44265C4212218
+  cfdi_company_id: 9A44EC60C0A8033374823E248209A3CE
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
 english_name: Shanghai Pulmonary Hospital
 identifiers:

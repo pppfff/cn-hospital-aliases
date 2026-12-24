@@ -1,0 +1,13 @@
+id: CNH-34-0057
+name: 马鞍山十七冶医院
+province: 安徽省
+city: 马鞍山市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000194
+  status: filed
+  cfdi_company_id: CDA24C7DC0A80333125902EE405E0FFD
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

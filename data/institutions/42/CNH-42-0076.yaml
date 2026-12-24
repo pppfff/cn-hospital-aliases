@@ -1,0 +1,13 @@
+id: CNH-42-0076
+name: 谷城县人民医院
+province: 湖北省
+city: 襄阳市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000200
+  status: filed
+  cfdi_company_id: 2A84B105C0A80333159A5DE813F9DBA4
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

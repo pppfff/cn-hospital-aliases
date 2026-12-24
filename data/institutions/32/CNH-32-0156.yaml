@@ -1,0 +1,13 @@
+id: CNH-32-0156
+name: 泰康仙林鼓楼医院
+province: 江苏省
+city: 南京市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000182
+  status: filed
+  cfdi_company_id: 8ADC377EC0A803336F8809FB762C8BCC
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

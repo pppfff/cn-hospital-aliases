@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000419
   status: filed
-  cfdi_company_id: AA1EE30BC0A80333230B8748F2D0263C
+  cfdi_company_id: 54C5127DC0A80333560A48036F5E24A6
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
 english_name: China-Japan Friendship Hospital
 identifiers:

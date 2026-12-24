@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000525
   status: filed
-  cfdi_company_id: DA50E69AC0A8033314C4BE56AC99FA22
+  cfdi_company_id: 9FF1D4C2C0A803333604E9CF4B9BB1A6
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=6&pageSize=100
 english_name: Shengjing Hospital of China Medical University
 identifiers:

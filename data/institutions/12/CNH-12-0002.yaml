@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2019000034
   status: filed
-  cfdi_company_id: 4334524BC0A8033354020BFE4FD76B68
+  cfdi_company_id: 53950877C0A80333457487C32836D2E5
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
 english_name: Tianjin Medical University Eye Hospital
 identifiers:

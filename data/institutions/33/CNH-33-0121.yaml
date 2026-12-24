@@ -1,0 +1,13 @@
+id: CNH-33-0121
+name: 绍兴市上虞人民医院(绍兴市上虞人民医院医共体总院)
+province: 浙江省
+city: 绍兴市
+status: active
+filings:
+- type: drug
+  number: 药临床机构备字2026000201
+  status: filed
+  cfdi_company_id: 1C53E192C0A803334F9D1719012B28A1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+  source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=21&pageSize=100

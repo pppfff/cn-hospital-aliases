@@ -9,7 +9,7 @@ filings:
   status: filed
   cfdi_company_id: 3CE595D2C0A803333ACC798DA7CF0C71
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=1&pageSize=100
 english_name: The First Affiliated Hospital, Sun Yat-sen University
 identifiers:

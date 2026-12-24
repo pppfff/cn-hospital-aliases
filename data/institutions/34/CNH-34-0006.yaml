@@ -7,9 +7,9 @@ filings:
 - type: drug
   number: 药临床机构备字2020000441
   status: filed
-  cfdi_company_id: F9225458C0A8033321F824BBB774A21F
+  cfdi_company_id: 78836185C0A80333548277F38838FA08
   first_seen: '2026-09-05'
-  last_seen: '2026-09-05'
+  last_seen: '2026-12-24'
   source_url: https://beian.cfdi.org.cn/CTMDS/pub/PUB010100.do?method=handle06&curPage=5&pageSize=100
 english_name: The First Affiliated Hospital of Anhui Medical University
 identifiers:
